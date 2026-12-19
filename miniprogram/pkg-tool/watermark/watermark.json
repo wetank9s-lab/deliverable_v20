@@ -1,0 +1,8 @@
+{
+ "usingComponents": {},
+ "navigationStyle": "default",
+ "navigationBarTitleText": "一键解析视频",
+ "navigationBarBackgroundColor": "#ffffff",
+ "navigationBarTextStyle": "black",
+ "disableScroll": false
+}

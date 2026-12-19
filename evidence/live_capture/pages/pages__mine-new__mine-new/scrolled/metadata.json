@@ -1,0 +1,129 @@
+{
+  "id": "pages/mine-new/mine-new#scrolled",
+  "page": "pages/mine-new/mine-new",
+  "state": "scrolled",
+  "label": "我的 tab 滚动至底部",
+  "route": "pages/mine-new/mine-new",
+  "frameId": "E4135947E11DF11D19B2262DFFA89F17",
+  "frameUrl": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+  "frameTitle": "Page-Frame",
+  "appVersion": "416",
+  "capturedAt": "2026-12-13T13:33:26.346Z",
+  "durationMs": 783,
+  "viewport": {
+    "iw": 414,
+    "ih": 781,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 137,
+    "scrollW": 414,
+    "scrollH": 918
+  },
+  "counts": {
+    "wxView": 73,
+    "wxImage": 26,
+    "elements": 172,
+    "visibleElements": 126,
+    "hiddenElements": 46,
+    "textNodesInTree": 37,
+    "cssSheets": 6,
+    "cssRules": 2307,
+    "fontFaces": 12,
+    "assets": 92,
+    "pseudos": 1
+  },
+  "otherFrames": [
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 282
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 282
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    }
+  ],
+  "screenshot": {
+    "file": "screenshot.png",
+    "bytes": 76552,
+    "sha256": "1b22fcbfdf7338df561402779c8edb237a309339fc711e3a240d7d1e80e392f3",
+    "viewport": [
+      414,
+      781
+    ]
+  },
+  "shotFrameBodyIs": "pages/mine-new/mine-new",
+  "shotSource": "windows-gdi（真实画面）",
+  "visibleFrames": [
+    "pages/editor/editor",
+    "pages/editor/editor",
+    "pages/mine-new/mine-new"
+  ],
+  "frameTargetBasis": "top-most（遮挡关系判定）",
+  "frameVerdictChain": [
+    {
+      "marked": true,
+      "level": 1,
+      "index": 2,
+      "frames": 6,
+      "bodyIs": "pages/mine-new/mine-new",
+      "src": "page-frame.html",
+      "rect": [
+        0,
+        0,
+        414,
+        781
+      ],
+      "votes": [
+        [
+          2,
+          6
+        ]
+      ],
+      "hostBodyIs": null
+    },
+    {
+      "marked": false,
+      "reason": "no-iframe",
+      "hostBodyIs": "pages/mine-new/mine-new"
+    }
+  ],
+  "topFrameUnknown": false,
+  "frameConsistent": true,
+  "actions": [
+    {
+      "a": "scroll",
+      "dy": 700,
+      "wait": 1200,
+      "ok": true
+    }
+  ],
+  "provenances": {
+    "tree": "业务 frame 内 DOM 遍历（层级/全属性/文本/内联样式）",
+    "computed": "业务 frame getComputedStyle + getBoundingClientRect（运行时生效值，含 ::before/::after）",
+    "css": "业务 frame CSSOM cssRules.cssText（保留选择器、顺序、@media、@font-face、CSS 变量）",
+    "domSnapshot": "CDP DOMSnapshot（交叉校验）",
+    "screenshot": "Windows GDI 屏幕截取（真实画面）；CDP captureScreenshot 仅作回退并标注可能为旧帧"
+  }
+}

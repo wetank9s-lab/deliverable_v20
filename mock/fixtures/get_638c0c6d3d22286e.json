@@ -1,0 +1,42 @@
+{
+ "key": "GET /tts-web-api/v1/speaker/useHistory2",
+ "fixture": {
+  "data": [
+   {
+    "speed": "1.0",
+    "speakerId": 125,
+    "pitch": "0",
+    "speakerRole": null,
+    "updateAt": "2026-12-13T22:03:44.000+0800",
+    "speakerVO": null,
+    "speaker": "mercury_xiaoxiao_24k",
+    "quality": null,
+    "emotionWeight": "1"
+   },
+   {
+    "speed": "1",
+    "speakerId": 22343,
+    "pitch": "0",
+    "speakerRole": null,
+    "updateAt": "2023-05-23T13:45:08.000+0800",
+    "speakerVO": null,
+    "speaker": "mercury_xiaoxiao_48k",
+    "quality": "true",
+    "emotionWeight": null
+   },
+   {
+    "speed": "1",
+    "speakerId": 22585,
+    "pitch": "0",
+    "speakerRole": null,
+    "updateAt": "2023-04-26T13:24:18.000+0800",
+    "speakerVO": null,
+    "speaker": "yangjingv_meet_24k@cheerful",
+    "quality": "false",
+    "emotionWeight": null
+   }
+  ],
+  "code": 200,
+  "message": "OK"
+ }
+}

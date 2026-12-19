@@ -1,0 +1,32 @@
+/* V17 自建功能页：我的钱包（原创设计） */
+page{background:#f6f6fa}
+.v17-page{min-height:100vh;padding:10px 16px 28px;box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#1c2033}
+.v17-card{background:#fff;border-radius:14px;padding:14px;margin-top:10px;box-shadow:0 4px 16px rgba(28,32,51,.05)}
+.v17-balance{background:linear-gradient(135deg,#5b5bf0,#7c5cff);color:#fff}
+.v17-bal-top{display:flex;justify-content:space-between;align-items:flex-start}
+.v17-bal-label{font-size:12px;opacity:.85}
+.v17-bal-amount{font-size:30px;font-weight:700;margin-top:6px}
+.v17-badge{font-size:11px;background:rgba(255,255,255,.22);border-radius:999px;padding:3px 9px}
+.v17-bal-sub{font-size:11px;opacity:.82;margin-top:10px}
+.v17-grid{display:flex;flex-wrap:wrap}
+.v17-grid-item{width:50%;box-sizing:border-box;padding:10px 6px;text-align:center}
+.v17-grid-name{font-size:14px;font-weight:600}
+.v17-grid-hint{font-size:10px;color:#9aa0b5;margin-top:3px;line-height:1.4}
+.v17-tabs{display:flex;gap:8px;margin-top:12px}
+.v17-tab{flex:1;text-align:center;font-size:13px;padding:8px 0;border-radius:999px;background:#fff;color:#7a8099;border:1px solid #e9ebf3}
+.v17-tab.active{background:#5b5bf0;color:#fff;border-color:#5b5bf0;font-weight:600}
+.v17-listitem{padding:10px 0;border-bottom:1px solid #f1f2f8}
+.v17-listitem:last-child{border-bottom:0}
+.v17-listtop{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.v17-li-title{font-size:13px;font-weight:600}
+.v17-amount{font-size:13px;font-weight:700;color:#5b5bf0}
+.v17-li-sub{font-size:11px;color:#7a8099;margin-top:4px}
+.v17-state{display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px 0;color:#7a8099;font-size:13px}
+.v17-state.err{background:#fff2f2;border-radius:12px;margin-top:12px;color:#d64545;padding:16px 12px}
+.v17-errmsg{font-size:13px;text-align:center}
+.v17-spinner{width:22px;height:22px;border-radius:50%;border:2px solid #e9ebf3;border-top-color:#5b5bf0;animation:v17spin .8s linear infinite}
+@keyframes v17spin{to{transform:rotate(360deg)}}
+.v17-btn{text-align:center;padding:9px 14px;border-radius:10px;font-size:13px;font-weight:600}
+.v17-btn.ghost{background:#f0f1f7;color:#1c2033}
+.v17-btn.small{flex:none;padding:7px 14px;font-size:12px}
+.v17-foot{text-align:center;font-size:11px;color:#9aa0b5;margin-top:14px;line-height:1.5}

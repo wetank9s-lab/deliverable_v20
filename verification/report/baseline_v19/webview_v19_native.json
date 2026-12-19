@@ -1,0 +1,489 @@
+{
+  "at": "2026-12-18T13:09:48.645Z",
+  "version": "V19",
+  "tool": "微信开发者工具官方自动化(miniprogram-automator) + mp.screenshot 整屏设备截图",
+  "conditions": {
+    "urlCheck": false,
+    "h5": "http://127.0.0.1:5180",
+    "note": "仅本地开发条件；生产需配置 web-view 业务域名(https)并在真机预览"
+  },
+  "staticChecks": {
+    "pkg-tool/extract/extract.wxml": {
+      "webviewCount": 1,
+      "textNodes": 0
+    },
+    "pkg-mine/order/order.wxml": {
+      "webviewCount": 1,
+      "textNodes": 0
+    }
+  },
+  "checks": [
+    {
+      "group": "container",
+      "name": "extract_link: 容器状态/模式/h5Url 正确",
+      "ok": true,
+      "detail": {
+        "route": "pkg-tool/extract/extract",
+        "state": "link-extract-panel",
+        "mode": "link",
+        "view": "",
+        "h5Url": "http://127.0.0.1:5180/extract.html?mode=link",
+        "stack": 2
+      }
+    },
+    {
+      "group": "container",
+      "name": "extract_link: 原生导航标题「文案提取」",
+      "ok": true,
+      "detail": {
+        "navTitle": "文案提取"
+      }
+    },
+    {
+      "group": "container",
+      "name": "extract_link: 整屏设备截图（含原生导航栏 + 真实 web-view 渲染）",
+      "ok": true,
+      "detail": {
+        "file": "verification/shots/wv19_native_extract_link.png",
+        "width": 289,
+        "height": 625,
+        "bytes": 22513,
+        "sha256": "4ebf16fb3104b41e"
+      }
+    },
+    {
+      "group": "container",
+      "name": "extract_file: 容器状态/模式/h5Url 正确",
+      "ok": true,
+      "detail": {
+        "route": "pkg-tool/extract/extract",
+        "state": "file-extract-panel",
+        "mode": "file",
+        "view": "",
+        "h5Url": "http://127.0.0.1:5180/extract.html?mode=file",
+        "stack": 3
+      }
+    },
+    {
+      "group": "container",
+      "name": "extract_file: 原生导航标题「文案提取」",
+      "ok": true,
+      "detail": {
+        "navTitle": "文案提取"
+      }
+    },
+    {
+      "group": "container",
+      "name": "extract_file: 整屏设备截图（含原生导航栏 + 真实 web-view 渲染）",
+      "ok": true,
+      "detail": {
+        "file": "verification/shots/wv19_native_extract_file.png",
+        "width": 289,
+        "height": 625,
+        "bytes": 16040,
+        "sha256": "63534fa9e5af7c1f"
+      }
+    },
+    {
+      "group": "container",
+      "name": "extract_history: 容器状态/模式/h5Url 正确",
+      "ok": true,
+      "detail": {
+        "route": "pkg-tool/extract/extract",
+        "state": "history-extract",
+        "mode": "history",
+        "view": "",
+        "h5Url": "http://127.0.0.1:5180/extract.html?mode=history",
+        "stack": 4
+      }
+    },
+    {
+      "group": "container",
+      "name": "extract_history: 原生导航标题「提取历史」",
+      "ok": true,
+      "detail": {
+        "navTitle": "提取历史"
+      }
+    },
+    {
+      "group": "container",
+      "name": "extract_history: 整屏设备截图（含原生导航栏 + 真实 web-view 渲染）",
+      "ok": true,
+      "detail": {
+        "file": "verification/shots/wv19_native_extract_history.png",
+        "width": 289,
+        "height": 625,
+        "bytes": 26702,
+        "sha256": "794f9d9c3ae52f43"
+      }
+    },
+    {
+      "group": "container",
+      "name": "extract_history_detail: 容器状态/模式/h5Url 正确",
+      "ok": true,
+      "detail": {
+        "route": "pkg-tool/extract/extract",
+        "state": "history-extract",
+        "mode": "history",
+        "view": "",
+        "h5Url": "http://127.0.0.1:5180/extract.html?mode=history&id=h-0001",
+        "stack": 5
+      }
+    },
+    {
+      "group": "container",
+      "name": "extract_history_detail: 原生导航标题「提取历史」",
+      "ok": true,
+      "detail": {
+        "navTitle": "提取历史"
+      }
+    },
+    {
+      "group": "container",
+      "name": "extract_history_detail: 整屏设备截图（含原生导航栏 + 真实 web-view 渲染）",
+      "ok": true,
+      "detail": {
+        "file": "verification/shots/wv19_native_extract_history_detail.png",
+        "width": 289,
+        "height": 625,
+        "bytes": 20210,
+        "sha256": "781be9a40a752d89"
+      }
+    },
+    {
+      "group": "container",
+      "name": "order_records: 容器状态/模式/h5Url 正确",
+      "ok": true,
+      "detail": {
+        "route": "pkg-mine/order/order",
+        "state": "records",
+        "mode": "",
+        "view": "",
+        "h5Url": "http://127.0.0.1:5180/order.html",
+        "stack": 6
+      }
+    },
+    {
+      "group": "container",
+      "name": "order_records: 原生导航标题「消费记录」",
+      "ok": true,
+      "detail": {
+        "navTitle": "消费记录"
+      }
+    },
+    {
+      "group": "container",
+      "name": "order_records: 整屏设备截图（含原生导航栏 + 真实 web-view 渲染）",
+      "ok": true,
+      "detail": {
+        "file": "verification/shots/wv19_native_order_records.png",
+        "width": 289,
+        "height": 625,
+        "bytes": 22703,
+        "sha256": "aeb2825ee1def7ab"
+      }
+    },
+    {
+      "group": "container",
+      "name": "order_invoices: 容器状态/模式/h5Url 正确",
+      "ok": true,
+      "detail": {
+        "route": "pkg-mine/order/order",
+        "state": "records",
+        "mode": "",
+        "view": "invoices",
+        "h5Url": "http://127.0.0.1:5180/order.html?view=invoices",
+        "stack": 7
+      }
+    },
+    {
+      "group": "container",
+      "name": "order_invoices: 原生导航标题「开票历史」",
+      "ok": true,
+      "detail": {
+        "navTitle": "开票历史"
+      }
+    },
+    {
+      "group": "container",
+      "name": "order_invoices: 整屏设备截图（含原生导航栏 + 真实 web-view 渲染）",
+      "ok": true,
+      "detail": {
+        "file": "verification/shots/wv19_native_order_invoices.png",
+        "width": 289,
+        "height": 625,
+        "bytes": 14570,
+        "sha256": "e02f42f96c699dad"
+      }
+    },
+    {
+      "group": "navigation",
+      "name": "容器返回：开票历史 navigateBack → 消费记录（栈 7→6，标题/URL 复位）",
+      "ok": true,
+      "detail": {
+        "route": "pkg-mine/order/order",
+        "state": "records",
+        "mode": "",
+        "view": "",
+        "navTitle": "消费记录",
+        "h5Url": "http://127.0.0.1:5180/order.html",
+        "container": "mini-program-web-view",
+        "stack": 6
+      }
+    },
+    {
+      "group": "navigation",
+      "name": "容器返回：消费记录 navigateBack → 提取历史详情（栈 6→5，&id=h-0001 保持）",
+      "ok": true,
+      "detail": {
+        "route": "pkg-tool/extract/extract",
+        "state": "history-extract",
+        "mode": "history",
+        "view": "",
+        "navTitle": "提取历史",
+        "h5Url": "http://127.0.0.1:5180/extract.html?mode=history&id=h-0001",
+        "container": "mini-program-web-view",
+        "stack": 5
+      }
+    },
+    {
+      "group": "navigation",
+      "name": "容器 navigateBack 逐级返回：history_detail→history→file→link→editor（5→1）",
+      "ok": true,
+      "detail": {
+        "backSeq": [
+          {
+            "route": "pkg-tool/extract/extract",
+            "state": "history-extract",
+            "stack": 4
+          },
+          {
+            "route": "pkg-tool/extract/extract",
+            "state": "file-extract-panel",
+            "stack": 3
+          },
+          {
+            "route": "pkg-tool/extract/extract",
+            "state": "link-extract-panel",
+            "stack": 2
+          },
+          {
+            "route": "pages/editor/editor",
+            "state": "default",
+            "stack": 1
+          }
+        ],
+        "afterAll": {
+          "route": "pages/editor/editor",
+          "state": "default",
+          "mode": "",
+          "view": "",
+          "navTitle": "",
+          "h5Url": "",
+          "container": "",
+          "stack": 1
+        }
+      }
+    },
+    {
+      "group": "structure",
+      "name": "容器 WXML 结构：extract/order 各仅 1 个 web-view、无自绘中文标题节点（单层导航）",
+      "ok": true,
+      "detail": {
+        "pkg-tool/extract/extract.wxml": {
+          "webviewCount": 1,
+          "textNodes": 0
+        },
+        "pkg-mine/order/order.wxml": {
+          "webviewCount": 1,
+          "textNodes": 0
+        }
+      }
+    }
+  ],
+  "total": 22,
+  "failed": 0,
+  "steps": {
+    "extract_link": {
+      "route": "pkg-tool/extract/extract",
+      "state": "link-extract-panel",
+      "mode": "link",
+      "view": "",
+      "navTitle": "文案提取",
+      "h5Url": "http://127.0.0.1:5180/extract.html?mode=link",
+      "container": "mini-program-web-view",
+      "stack": 2,
+      "expect": {
+        "route": "pkg-tool/extract/extract",
+        "state": "link-extract-panel",
+        "title": "文案提取",
+        "h5": "/127\\.0\\.0\\.1:5180\\/extract\\.html\\?mode=link$/"
+      },
+      "shot": {
+        "file": "verification/shots/wv19_native_extract_link.png",
+        "width": 289,
+        "height": 625,
+        "bytes": 22513,
+        "sha256": "4ebf16fb3104b41e"
+      }
+    },
+    "extract_file": {
+      "route": "pkg-tool/extract/extract",
+      "state": "file-extract-panel",
+      "mode": "file",
+      "view": "",
+      "navTitle": "文案提取",
+      "h5Url": "http://127.0.0.1:5180/extract.html?mode=file",
+      "container": "mini-program-web-view",
+      "stack": 3,
+      "expect": {
+        "route": "pkg-tool/extract/extract",
+        "state": "file-extract-panel",
+        "title": "文案提取",
+        "h5": "/127\\.0\\.0\\.1:5180\\/extract\\.html\\?mode=file$/"
+      },
+      "shot": {
+        "file": "verification/shots/wv19_native_extract_file.png",
+        "width": 289,
+        "height": 625,
+        "bytes": 16040,
+        "sha256": "63534fa9e5af7c1f"
+      }
+    },
+    "extract_history": {
+      "route": "pkg-tool/extract/extract",
+      "state": "history-extract",
+      "mode": "history",
+      "view": "",
+      "navTitle": "提取历史",
+      "h5Url": "http://127.0.0.1:5180/extract.html?mode=history",
+      "container": "mini-program-web-view",
+      "stack": 4,
+      "expect": {
+        "route": "pkg-tool/extract/extract",
+        "state": "history-extract",
+        "title": "提取历史",
+        "h5": "/127\\.0\\.0\\.1:5180\\/extract\\.html\\?mode=history$/"
+      },
+      "shot": {
+        "file": "verification/shots/wv19_native_extract_history.png",
+        "width": 289,
+        "height": 625,
+        "bytes": 26702,
+        "sha256": "794f9d9c3ae52f43"
+      }
+    },
+    "extract_history_detail": {
+      "route": "pkg-tool/extract/extract",
+      "state": "history-extract",
+      "mode": "history",
+      "view": "",
+      "navTitle": "提取历史",
+      "h5Url": "http://127.0.0.1:5180/extract.html?mode=history&id=h-0001",
+      "container": "mini-program-web-view",
+      "stack": 5,
+      "expect": {
+        "route": "pkg-tool/extract/extract",
+        "state": "history-extract",
+        "title": "提取历史",
+        "h5": "/127\\.0\\.0\\.1:5180\\/extract\\.html\\?mode=history&id=h-0001$/"
+      },
+      "shot": {
+        "file": "verification/shots/wv19_native_extract_history_detail.png",
+        "width": 289,
+        "height": 625,
+        "bytes": 20210,
+        "sha256": "781be9a40a752d89"
+      }
+    },
+    "order_records": {
+      "route": "pkg-mine/order/order",
+      "state": "records",
+      "mode": "",
+      "view": "",
+      "navTitle": "消费记录",
+      "h5Url": "http://127.0.0.1:5180/order.html",
+      "container": "mini-program-web-view",
+      "stack": 6,
+      "expect": {
+        "route": "pkg-mine/order/order",
+        "state": "records",
+        "title": "消费记录",
+        "h5": "/127\\.0\\.0\\.1:5180\\/order\\.html$/"
+      },
+      "shot": {
+        "file": "verification/shots/wv19_native_order_records.png",
+        "width": 289,
+        "height": 625,
+        "bytes": 22703,
+        "sha256": "aeb2825ee1def7ab"
+      }
+    },
+    "order_invoices": {
+      "route": "pkg-mine/order/order",
+      "state": "records",
+      "mode": "",
+      "view": "invoices",
+      "navTitle": "开票历史",
+      "h5Url": "http://127.0.0.1:5180/order.html?view=invoices",
+      "container": "mini-program-web-view",
+      "stack": 7,
+      "expect": {
+        "route": "pkg-mine/order/order",
+        "state": "records",
+        "title": "开票历史",
+        "h5": "/127\\.0\\.0\\.1:5180\\/order\\.html\\?view=invoices$/"
+      },
+      "shot": {
+        "file": "verification/shots/wv19_native_order_invoices.png",
+        "width": 289,
+        "height": 625,
+        "bytes": 14570,
+        "sha256": "e02f42f96c699dad"
+      }
+    },
+    "backFromInvoices": {
+      "route": "pkg-mine/order/order",
+      "state": "records",
+      "mode": "",
+      "view": "",
+      "navTitle": "消费记录",
+      "h5Url": "http://127.0.0.1:5180/order.html",
+      "container": "mini-program-web-view",
+      "stack": 6
+    },
+    "backFromOrder": {
+      "route": "pkg-tool/extract/extract",
+      "state": "history-extract",
+      "mode": "history",
+      "view": "",
+      "navTitle": "提取历史",
+      "h5Url": "http://127.0.0.1:5180/extract.html?mode=history&id=h-0001",
+      "container": "mini-program-web-view",
+      "stack": 5
+    },
+    "backSeq": [
+      {
+        "route": "pkg-tool/extract/extract",
+        "state": "history-extract",
+        "stack": 4
+      },
+      {
+        "route": "pkg-tool/extract/extract",
+        "state": "file-extract-panel",
+        "stack": 3
+      },
+      {
+        "route": "pkg-tool/extract/extract",
+        "state": "link-extract-panel",
+        "stack": 2
+      },
+      {
+        "route": "pages/editor/editor",
+        "state": "default",
+        "stack": 1
+      }
+    ]
+  },
+  "verdict": "PASS (local-dev)"
+}

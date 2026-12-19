@@ -1,0 +1,4746 @@
+{
+ "key": "POST /tts-web-api/v5/speaker/store/index",
+ "fixture": {
+  "data": {
+   "theme": [
+    {
+     "iconUrl": null,
+     "name": "抖音最火",
+     "value": "20"
+    },
+    {
+     "iconUrl": null,
+     "name": "特色声音",
+     "value": "22"
+    },
+    {
+     "iconUrl": null,
+     "name": "最近使用",
+     "value": "最近使用,6"
+    },
+    {
+     "iconUrl": null,
+     "name": "收藏",
+     "value": "收藏,3"
+    },
+    {
+     "iconUrl": null,
+     "name": "我的",
+     "value": "我的,5"
+    },
+    {
+     "iconUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/png/9167cf48d94be12a4939c073c5a530b3.png",
+     "name": "会员限免",
+     "value": "23"
+    },
+    {
+     "iconUrl": null,
+     "name": "声咖合集",
+     "value": "24"
+    },
+    {
+     "iconUrl": null,
+     "name": "魔音新声",
+     "value": "25"
+    }
+   ],
+   "totalElements": 1120,
+   "emotions": [
+    "舒缓",
+    "舒缓",
+    "童话",
+    "童话",
+    "闲聊"
+   ],
+   "totalEmotionCounts": 1807,
+   "totalPages": 57,
+   "pageNum": 1,
+   "results": [
+    {
+     "storePackageId": 4,
+     "limitTimeFree": false,
+     "transferType": 1,
+     "behavior": "燃爆解说界的超感青年男声！🔥",
+     "demoUrl": null,
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 70257,
+       "speaker": "mercury_yunxi_48k",
+       "speaker24k": "mercury_yunxi_24k",
+       "name": "魔云熙",
+       "demo": "这个伙计叫阿福，看起来五大三粗浑身肌肉，可却是个人尽皆知的废柴。每天只能在洪泰武馆端茶扫地，教头无聊就拿他当靶子，要求他打不还手骂不还口。阿福受尽屈辱，可他却没有实力反抗。面对欺压只能凉水冲脸，缓解内心窘境。",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/d91ae6ab-2371-4a0e-a878-caaa5ea7dfc5.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 70257,
+         "speaker": "mercury_yunxi_48k",
+         "emotionWeight": false
+        },
+        {
+         "speakerId": 213,
+         "speaker": "mercury_yunxi_24k",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 70264,
+       "speaker": "mercury_yunxi_48k@sad",
+       "speaker24k": "mercury_yunxi_24k@sad",
+       "name": "魔云熙|悲伤",
+       "demo": "一年间，我们貌似经历了人间的喜怒哀乐，世间沧桑。我们以前试图让这个城市察觉到我们的存在感，却发现，很多事情不是你努力就会得到想要的结果。一年间，我们试图去寻找那些所谓的快乐，却又一次次的被生活击倒，仿佛这个世界早已成了行尸走肉，没有什么会存在一丝丝情感。",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/fedf9bf8-bb86-47cb-985c-442f4c288e46.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 70264,
+         "speaker": "mercury_yunxi_48k@sad",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 216,
+         "speaker": "mercury_yunxi_24k@sad",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 70265,
+       "speaker": "mercury_yunxi_48k@calm",
+       "speaker24k": "mercury_yunxi_24k@calm",
+       "name": "魔云熙|冷静",
+       "demo": "随着德军坦克不断瘫痪，他们利用废弃坦克作为掩体。\r\n苏联指挥官很清楚敌人的意图，下令炮兵转移位置，从侧翼进攻后方的坦克。\r\n面对苏军顽强的抵抗，所有兵种默契配合，\r\n敌人寸步难行，开始缓缓撤退，就这样他们挡住了第一次进攻。",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/709d55a6-c669-4b44-b817-8a516558c5fc.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 70265,
+         "speaker": "mercury_yunxi_48k@calm",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 215,
+         "speaker": "mercury_yunxi_24k@calm",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 70263,
+       "speaker": "mercury_yunxi_48k@angry",
+       "speaker24k": "mercury_yunxi_24k@angry",
+       "name": "魔云熙|生气",
+       "demo": "我不能允许他这种带有世俗偏见的挖苦。 \r\n个个心里都充满了愤怒，尤其是小兔子。 \r\n我今日就为你报仇，将这小子打个半死交到你的手中！\r\n既然这些人如此不识趣，那咱们跟他拼了。\r\n从来没有任何一个人敢这么对我说话！",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/cf7f5ce1-99bc-4969-9749-0bc6f7cc9d98.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 217,
+         "speaker": "mercury_yunxi_24k@angry",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 70263,
+         "speaker": "mercury_yunxi_48k@angry",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 70262,
+       "speaker": "mercury_yunxi_48k@fearful",
+       "speaker24k": "mercury_yunxi_24k@fearful",
+       "name": "魔云熙|恐惧",
+       "demo": "他背后也有个不能说很像，只能说一模一样的红衣黑!长!直!..正一点点撩开长发，直勾勾的等着他。\r\n想逃已经来不及了，货车飞驰而来，兄弟俩被一波带走。\r\n伟太郎难得没死成，而千条哥也以为自己大难不死，只有群子心里清楚,他们被一股黑暗的力量盯上了。",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/b99edf93-ddfa-408c-bf77-b28ebc1c020c.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 70262,
+         "speaker": "mercury_yunxi_48k@fearful",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 218,
+         "speaker": "mercury_yunxi_24k@fearful",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 70261,
+       "speaker": "mercury_yunxi_48k@serious",
+       "speaker24k": "mercury_yunxi_24k@serious",
+       "name": "魔云熙|严肃",
+       "demo": "时间来到星期五，警局的小黑板上已经有了三个罪行被划掉了，\r\n按照那个凶手的逻辑，还有人正在或者已经被杀害，只是他们毫无头绪。\r\n两个人意识到，要对付这个思维缜密还富有耐心的凶手，他们必须出奇制胜，\r\n老黑突然想到一个办法，凶手利用七宗罪的名义杀人，很有可能会去图书馆借阅相关书籍。",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/ca698cba-7e6c-4a30-b423-0867ad96fcc5.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 220,
+         "speaker": "mercury_yunxi_24k@serious",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 70261,
+         "speaker": "mercury_yunxi_48k@serious",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 70258,
+       "speaker": "mercury_yunxi_48k@cheerful",
+       "speaker24k": "mercury_yunxi_24k@cheerful",
+       "name": "魔云熙|欢快",
+       "demo": "这份令人惊喜的变化我之前也没想到。\r\n我们的项目终于有新进展啦！\r\n当然可以啊，大家都可喜欢你了。\r\n能和大家在一起我好开心呀！\r\n我是肉食动物，最喜欢吃美食啦！",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/893c9980-a5b2-484c-8429-16c36eef1feb.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 70258,
+         "speaker": "mercury_yunxi_48k@cheerful",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 214,
+         "speaker": "mercury_yunxi_24k@cheerful",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 70266,
+       "speaker": "mercury_yunxi_48k@assistant",
+       "speaker24k": "mercury_yunxi_24k@assistant",
+       "name": "魔云熙|助理",
+       "demo": "你好，我是你的私人助理，有什么可以帮您的吗？主人，我帮你查询一下今天的天气吧！今天的天气不错呀，非常适合出外旅游呢。",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/a3ae0970-9fbe-4c09-8793-b448a621b4e7.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 2887,
+         "speaker": "mercury_yunxi_24k@assistant",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 70266,
+         "speaker": "mercury_yunxi_48k@assistant",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 70260,
+       "speaker": "mercury_yunxi_48k@depressed",
+       "speaker24k": "mercury_yunxi_24k@depressed",
+       "name": "魔云熙|失望",
+       "demo": "错的人就是错的人，从来不会因为你能忍，或者能熬多点时间，就变成对的人，该走的还是要走。",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/e360f566-8d17-42fc-93b2-aa66670cdd9d.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 221,
+         "speaker": "mercury_yunxi_24k@depressed",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 70260,
+         "speaker": "mercury_yunxi_48k@depressed",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 70267,
+       "speaker": "mercury_yunxi_48k@disgruntled",
+       "speaker24k": "mercury_yunxi_24k@disgruntled",
+       "name": "魔云熙|抱怨",
+       "demo": "他总是四面讨好，八面玲珑，大家对他都很反感。\r\n我一边想要它，一边又厌恶这种做法。\r\n我总是在家惹事生非，搞得人家都讨厌我。\r\n感觉对于女儿磨蹭与拖拉的催促，而反感达到了极点。\r\n收音机好像屋外的蝉，天天说个不停，令邻居十分讨厌！\r\n我一向反感信念过于执着的人，仅仅自我欺骗也就罢了。",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/d27af141-ec5a-428c-bf65-83cafcf3d7ca.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 219,
+         "speaker": "mercury_yunxi_24k@disgruntled",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 70267,
+         "speaker": "mercury_yunxi_48k@disgruntled",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 70259,
+       "speaker": "mercury_yunxi_48k@embarrassed",
+       "speaker24k": "mercury_yunxi_24k@embarrassed",
+       "name": "魔云熙|不安",
+       "demo": "这位会变鬼脸的帅哥是日本最赚钱的综艺明星，但他的发财方法一般人真学不来。\r\n他专挑死过人的房间租住，然后直播和阿飘共眠的全过程。\r\n不过第一次搬进凶宅的时候，只知道随处乱拍一通，然而猛然出现的白色人，影吓得帅哥一哆嗦。\r\n接着邻居家的旺财冲了进来，对着角落嘶吼发狂，狗子乱叫，非奸即盗。",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/62d79fc2-d28c-4e36-9ed7-6c1710e907d5.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 70259,
+         "speaker": "mercury_yunxi_48k@embarrassed",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 222,
+         "speaker": "mercury_yunxi_24k@embarrassed",
+         "emotionWeight": true
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": [
+      {
+       "id": 97,
+       "storeId": 4849,
+       "price": 29900,
+       "iOSPrice": 38800,
+       "originalPrice": "598",
+       "priceUnit": "month",
+       "priceDuration": 12,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 4800000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 96,
+       "storeId": 4848,
+       "price": 19900,
+       "iOSPrice": 25800,
+       "originalPrice": "398",
+       "priceUnit": "month",
+       "priceDuration": 6,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 2400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 95,
+       "storeId": 4847,
+       "price": 4900,
+       "iOSPrice": 6300,
+       "originalPrice": "98",
+       "priceUnit": "month",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 29,
+       "storeId": 130,
+       "price": 300,
+       "iOSPrice": 400,
+       "originalPrice": "9",
+       "priceUnit": "day",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": "",
+       "renewDuration": null,
+       "usable": true,
+       "count": 40000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      }
+     ],
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "9930e4bb46ed869ed73af7c6526147d9",
+     "speakerId": 213,
+     "realVoiceId": null,
+     "techGen": 4,
+     "name": "魔云熙",
+     "tags": "热门",
+     "speaker": "mercury_yunxi_24k",
+     "quality": 48000,
+     "age": 18,
+     "code": "5",
+     "speakerDemo": null,
+     "gender": "MALE",
+     "voiceType": 0,
+     "vipAuth": 3,
+     "isUsable": false,
+     "headerImage": "https://mobvoi-growth-public.ticwear.com/image/moyingongfang/2023-11-03-8811501069080134477.jpeg",
+     "isFavourite": false,
+     "expiredAt": null,
+     "boutique": false,
+     "playCount": "1009287898739",
+     "storePackageTags": "",
+     "domainSet": [
+      "情感",
+      "影视",
+      "动漫",
+      "游戏"
+     ],
+     "domainIdSet": [
+      9,
+      10,
+      14,
+      15
+     ],
+     "emotionCount": 11,
+     "emotionSet": [
+      "calm",
+      "disgruntled",
+      "embarrassed",
+      "assistant",
+      "sad",
+      "depressed",
+      "serious",
+      "cheerful",
+      "angry",
+      "fearful"
+     ],
+     "mainEmotionSet": [
+      "kongbu",
+      "cheerful",
+      "angry",
+      "customerservice",
+      "yanjin",
+      "sentimental"
+     ],
+     "characterCount": 1,
+     "roles": [
+      "11"
+     ],
+     "themes": [
+      {
+       "themeId": 20,
+       "orderBy": 793
+      }
+     ],
+     "language": "普通话",
+     "specificLanguageSet": [
+      "普通话"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 15247575,
+     "createdAt": "2020-11-14T11:34:04.000+0800",
+     "updatedAt": "2024-08-06T19:01:01.000+0800",
+     "openApi": true,
+     "needProtocol": false,
+     "apiProtocol": "null",
+     "subNum": null
+    },
+    {
+     "storePackageId": 108,
+     "limitTimeFree": false,
+     "transferType": 1,
+     "behavior": "元气少女魔晓梦，超强情感炸裂全场！",
+     "demoUrl": null,
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 70235,
+       "speaker": "mercury_xiaochen_48k",
+       "speaker24k": "mercury_xiaochen_24k",
+       "name": "魔晓梦",
+       "demo": "我们的财富应该是攒出来的还是赚出来的？   \r\n如果你没有很好的家庭背景，前期只能靠攒，到后期才能靠赚。   \r\n人的一生平均能遇到两到三次你都可以看得见的大的机会，如果没有把握住你的大半辈子就过去了。   \r\n而不会攒钱，你就不可能有原始的启动资金，就算看到了这样的机会你也把握不住。",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/6904f0a9-aaf7-4989-9f3b-fea670aa2f41.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 70235,
+         "speaker": "mercury_xiaochen_48k",
+         "emotionWeight": false
+        },
+        {
+         "speakerId": 15548,
+         "speaker": "mercury_xiaochen_24k",
+         "emotionWeight": false
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": [
+      {
+       "id": 97,
+       "storeId": 4882,
+       "price": 29900,
+       "iOSPrice": 38800,
+       "originalPrice": "598",
+       "priceUnit": "month",
+       "priceDuration": 12,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 4800000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 96,
+       "storeId": 4881,
+       "price": 19900,
+       "iOSPrice": 25800,
+       "originalPrice": "398",
+       "priceUnit": "month",
+       "priceDuration": 6,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 2400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 95,
+       "storeId": 4880,
+       "price": 4900,
+       "iOSPrice": 6300,
+       "originalPrice": "98",
+       "priceUnit": "month",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 29,
+       "storeId": 448,
+       "price": 300,
+       "iOSPrice": 400,
+       "originalPrice": "9",
+       "priceUnit": "day",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": "",
+       "renewDuration": null,
+       "usable": true,
+       "count": 40000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      }
+     ],
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "4b1bcbaced79b692f1a53ed1ebcf4579",
+     "speakerId": 15548,
+     "realVoiceId": null,
+     "techGen": 4,
+     "name": "魔晓梦",
+     "tags": null,
+     "speaker": "mercury_xiaochen_24k",
+     "quality": 48000,
+     "age": 28,
+     "code": "15",
+     "speakerDemo": null,
+     "gender": "FEMALE",
+     "voiceType": 0,
+     "vipAuth": 3,
+     "isUsable": false,
+     "headerImage": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/png/c53c7ae30f6d18259346dbc8369bce02.png",
+     "isFavourite": false,
+     "expiredAt": null,
+     "boutique": false,
+     "playCount": "38456986251",
+     "storePackageTags": "",
+     "domainSet": [
+      "情感",
+      "影视",
+      "百科"
+     ],
+     "domainIdSet": [
+      17,
+      9,
+      10
+     ],
+     "emotionCount": 1,
+     "emotionSet": [],
+     "mainEmotionSet": [],
+     "characterCount": 0,
+     "roles": [],
+     "themes": [
+      {
+       "themeId": 20,
+       "orderBy": 788
+      }
+     ],
+     "language": "普通话",
+     "specificLanguageSet": [
+      "普通话"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 9484131,
+     "createdAt": "2022-01-25T13:57:23.000+0800",
+     "updatedAt": "2022-01-25T13:57:23.000+0800",
+     "openApi": true,
+     "needProtocol": false,
+     "apiProtocol": "null",
+     "subNum": null
+    },
+    {
+     "storePackageId": 861,
+     "limitTimeFree": false,
+     "transferType": 1,
+     "behavior": "高昂厚实，碎碎念生活大婶！",
+     "demoUrl": null,
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 101401,
+       "speaker": "titan_Chinese_Mandarin_Kind-hearted_Antie",
+       "speaker24k": null,
+       "name": "魔暖婶Pro",
+       "demo": "哎哟你看看你，又不好好吃饭，身体是自己的，你不爱惜谁爱惜？",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/speakersample/wav/dae0c947562c2f992076998fb3198900.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 101401,
+         "speaker": "titan_Chinese_Mandarin_Kind-hearted_Antie",
+         "emotionWeight": false
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": [
+      {
+       "id": 97,
+       "storeId": 5728,
+       "price": 29900,
+       "iOSPrice": 38800,
+       "originalPrice": "598",
+       "priceUnit": "month",
+       "priceDuration": 12,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 4800000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 96,
+       "storeId": 5727,
+       "price": 19900,
+       "iOSPrice": 25800,
+       "originalPrice": "398",
+       "priceUnit": "month",
+       "priceDuration": 6,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 2400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 95,
+       "storeId": 5726,
+       "price": 4900,
+       "iOSPrice": 6300,
+       "originalPrice": "98",
+       "priceUnit": "month",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 29,
+       "storeId": 5725,
+       "price": 300,
+       "iOSPrice": 400,
+       "originalPrice": "9",
+       "priceUnit": "day",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": "",
+       "renewDuration": null,
+       "usable": true,
+       "count": 40000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      }
+     ],
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "8b0e9bb580ec169ebb97f10cae7b240e",
+     "speakerId": 101401,
+     "realVoiceId": null,
+     "techGen": 4,
+     "name": "魔暖婶Pro",
+     "tags": "New",
+     "speaker": "titan_Chinese_Mandarin_Kind-hearted_Antie",
+     "quality": 16000,
+     "age": 45,
+     "code": "1030",
+     "speakerDemo": null,
+     "gender": "MALE",
+     "voiceType": 2,
+     "vipAuth": 3,
+     "isUsable": false,
+     "headerImage": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/png/951512df850ad745c5f389db40317cd1.png",
+     "isFavourite": false,
+     "expiredAt": null,
+     "boutique": true,
+     "playCount": "3933234",
+     "storePackageTags": "",
+     "domainSet": [
+      "角色",
+      "情感",
+      "闲聊"
+     ],
+     "domainIdSet": [
+      34,
+      10,
+      11
+     ],
+     "emotionCount": 1,
+     "emotionSet": [],
+     "mainEmotionSet": [],
+     "characterCount": 0,
+     "roles": [],
+     "themes": [],
+     "language": "普通话",
+     "specificLanguageSet": [
+      "普通话"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 9129166,
+     "createdAt": "2026-07-23T17:50:00.000+0800",
+     "updatedAt": "2026-07-23T17:50:00.000+0800",
+     "openApi": false,
+     "needProtocol": false,
+     "apiProtocol": "",
+     "subNum": null
+    },
+    {
+     "storePackageId": 862,
+     "limitTimeFree": false,
+     "transferType": 1,
+     "behavior": "沧桑醇厚，松弛搞笑大爷！",
+     "demoUrl": null,
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 101400,
+       "speaker": "titan_Chinese_Mandarin_Humorous_Elder",
+       "speaker24k": null,
+       "name": "魔乐爷Pro",
+       "demo": "昨儿个我骑那共享单车，刚扫开码，这车座子就往下掉，我一屁股坐地上了！旁边那小伙子笑得直不起腰，我说你别笑，等你到了我这岁数，能坐下去就不错了！",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/speakersample/wav/51fcb4731baf632593b903aa97fc3d20.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 101400,
+         "speaker": "titan_Chinese_Mandarin_Humorous_Elder",
+         "emotionWeight": false
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": [
+      {
+       "id": 97,
+       "storeId": 5732,
+       "price": 29900,
+       "iOSPrice": 38800,
+       "originalPrice": "598",
+       "priceUnit": "month",
+       "priceDuration": 12,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 4800000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 96,
+       "storeId": 5731,
+       "price": 19900,
+       "iOSPrice": 25800,
+       "originalPrice": "398",
+       "priceUnit": "month",
+       "priceDuration": 6,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 2400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 95,
+       "storeId": 5730,
+       "price": 4900,
+       "iOSPrice": 6300,
+       "originalPrice": "98",
+       "priceUnit": "month",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 29,
+       "storeId": 5729,
+       "price": 300,
+       "iOSPrice": 400,
+       "originalPrice": "9",
+       "priceUnit": "day",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": "",
+       "renewDuration": null,
+       "usable": true,
+       "count": 40000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      }
+     ],
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "3502bd628308147bf1d5c9bf416b8390",
+     "speakerId": 101400,
+     "realVoiceId": null,
+     "techGen": 4,
+     "name": "魔乐爷Pro",
+     "tags": "New",
+     "speaker": "titan_Chinese_Mandarin_Humorous_Elder",
+     "quality": 16000,
+     "age": 70,
+     "code": "1029",
+     "speakerDemo": null,
+     "gender": "MALE",
+     "voiceType": 2,
+     "vipAuth": 3,
+     "isUsable": false,
+     "headerImage": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/png/f3686bd93f8facc32487f1e7a23eb319.png",
+     "isFavourite": false,
+     "expiredAt": null,
+     "boutique": true,
+     "playCount": "2232423",
+     "storePackageTags": "",
+     "domainSet": [
+      "角色",
+      "情感",
+      "动漫",
+      "闲聊",
+      "纪录片"
+     ],
+     "domainIdSet": [
+      34,
+      10,
+      26,
+      11,
+      15
+     ],
+     "emotionCount": 1,
+     "emotionSet": [],
+     "mainEmotionSet": [],
+     "characterCount": 0,
+     "roles": [],
+     "themes": [],
+     "language": "普通话",
+     "specificLanguageSet": [
+      "普通话"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 9125755,
+     "createdAt": "2026-07-23T17:46:57.000+0800",
+     "updatedAt": "2026-07-23T17:46:57.000+0800",
+     "openApi": false,
+     "needProtocol": false,
+     "apiProtocol": "",
+     "subNum": null
+    },
+    {
+     "storePackageId": 858,
+     "limitTimeFree": false,
+     "transferType": 1,
+     "behavior": "少年干净嗓音，温柔讲述感！",
+     "demoUrl": null,
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 101407,
+       "speaker": "titan_Chinese_Mandarin_Pure-hearted_Boy",
+       "speaker24k": null,
+       "name": "魔念安Pro",
+       "demo": "那年夏天蝉鸣几乎要把小镇淹没，而我只听见你的声音。",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/speakersample/wav/913f2bde7d29733f72f86d83dcd6f569.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 101407,
+         "speaker": "titan_Chinese_Mandarin_Pure-hearted_Boy",
+         "emotionWeight": false
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": [
+      {
+       "id": 97,
+       "storeId": 5714,
+       "price": 29900,
+       "iOSPrice": 38800,
+       "originalPrice": "598",
+       "priceUnit": "month",
+       "priceDuration": 12,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 4800000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 96,
+       "storeId": 5715,
+       "price": 19900,
+       "iOSPrice": 25800,
+       "originalPrice": "398",
+       "priceUnit": "month",
+       "priceDuration": 6,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 2400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 95,
+       "storeId": 5716,
+       "price": 4900,
+       "iOSPrice": 6300,
+       "originalPrice": "98",
+       "priceUnit": "month",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 29,
+       "storeId": 5713,
+       "price": 300,
+       "iOSPrice": 400,
+       "originalPrice": "9",
+       "priceUnit": "day",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": "",
+       "renewDuration": null,
+       "usable": true,
+       "count": 40000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      }
+     ],
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "82c89c553a5c0cec83d1025a81212486",
+     "speakerId": 101407,
+     "realVoiceId": null,
+     "techGen": 4,
+     "name": "魔念安Pro",
+     "tags": "New",
+     "speaker": "titan_Chinese_Mandarin_Pure-hearted_Boy",
+     "quality": 16000,
+     "age": 8,
+     "code": "1033",
+     "speakerDemo": null,
+     "gender": "MALE",
+     "voiceType": 2,
+     "vipAuth": 3,
+     "isUsable": false,
+     "headerImage": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/png/1c397f72ec6577dfe00070bdf7ca8b6b.png",
+     "isFavourite": false,
+     "expiredAt": null,
+     "boutique": true,
+     "playCount": "24783",
+     "storePackageTags": "",
+     "domainSet": [
+      "角色",
+      "情感",
+      "书单",
+      "动漫",
+      "小说"
+     ],
+     "domainIdSet": [
+      5,
+      10,
+      11,
+      30,
+      15
+     ],
+     "emotionCount": 1,
+     "emotionSet": [],
+     "mainEmotionSet": [],
+     "characterCount": 0,
+     "roles": [],
+     "themes": [],
+     "language": "普通话",
+     "specificLanguageSet": [
+      "普通话"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 9123598,
+     "createdAt": "2026-07-24T11:00:57.000+0800",
+     "updatedAt": "2026-07-24T11:00:57.000+0800",
+     "openApi": false,
+     "needProtocol": false,
+     "apiProtocol": "",
+     "subNum": null
+    },
+    {
+     "storePackageId": 864,
+     "limitTimeFree": false,
+     "transferType": 1,
+     "behavior": "软萌稚嫩，天真活泼萌兽！",
+     "demoUrl": null,
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 101196,
+       "speaker": "titan_Chinese_Mandarin_Cute_Spirit",
+       "speaker24k": null,
+       "name": "魔嘟嘟Pro",
+       "demo": "哇哇哇！你看你看！那边有好多好多蝴蝶在飞！红的黄的还有蓝的！好漂亮好漂亮呀！我也想飞！你说我能不能飞呀？要是长了翅膀就能飞了吧？可是我没有翅膀……哼，那我就用跑的！嗖——你看，我跑得比蝴蝶还快呢！嘿嘿，我是不是很厉害？快夸我快夸我！",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/speakersample/wav/048681d5f34d300ce7d22747d17c9ab1.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 101196,
+         "speaker": "titan_Chinese_Mandarin_Cute_Spirit",
+         "emotionWeight": false
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": [
+      {
+       "id": 97,
+       "storeId": 5740,
+       "price": 29900,
+       "iOSPrice": 38800,
+       "originalPrice": "598",
+       "priceUnit": "month",
+       "priceDuration": 12,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 4800000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 96,
+       "storeId": 5739,
+       "price": 19900,
+       "iOSPrice": 25800,
+       "originalPrice": "398",
+       "priceUnit": "month",
+       "priceDuration": 6,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 2400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 95,
+       "storeId": 5738,
+       "price": 4900,
+       "iOSPrice": 6300,
+       "originalPrice": "98",
+       "priceUnit": "month",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 29,
+       "storeId": 5737,
+       "price": 300,
+       "iOSPrice": 400,
+       "originalPrice": "9",
+       "priceUnit": "day",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": "",
+       "renewDuration": null,
+       "usable": true,
+       "count": 40000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      }
+     ],
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "693529f53c5e1b09c27a934849a0f325",
+     "speakerId": 101196,
+     "realVoiceId": null,
+     "techGen": 4,
+     "name": "魔嘟嘟Pro",
+     "tags": "New",
+     "speaker": "titan_Chinese_Mandarin_Cute_Spirit",
+     "quality": 16000,
+     "age": 8,
+     "code": "1019",
+     "speakerDemo": null,
+     "gender": "MALE",
+     "voiceType": 2,
+     "vipAuth": 3,
+     "isUsable": false,
+     "headerImage": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/png/1f7d72d790b26ee8b9ff15cba87ef5e0.png",
+     "isFavourite": false,
+     "expiredAt": null,
+     "boutique": true,
+     "playCount": "27383",
+     "storePackageTags": "",
+     "domainSet": [
+      "rap",
+      "角色",
+      "情感",
+      "动漫",
+      "游戏",
+      "小说"
+     ],
+     "domainIdSet": [
+      5,
+      10,
+      11,
+      14,
+      15,
+      31
+     ],
+     "emotionCount": 1,
+     "emotionSet": [],
+     "mainEmotionSet": [],
+     "characterCount": 0,
+     "roles": [],
+     "themes": [],
+     "language": "普通话",
+     "specificLanguageSet": [
+      "普通话"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 9122728,
+     "createdAt": "2026-07-10T18:34:21.000+0800",
+     "updatedAt": "2026-07-10T18:34:21.000+0800",
+     "openApi": false,
+     "needProtocol": false,
+     "apiProtocol": "",
+     "subNum": null
+    },
+    {
+     "storePackageId": 859,
+     "limitTimeFree": false,
+     "transferType": 1,
+     "behavior": "清脆穿透力，强势角色声线！",
+     "demoUrl": null,
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 101195,
+       "speaker": "titan_Japanese_DecisivePrincess",
+       "speaker24k": null,
+       "name": "魔凛姬Pro",
+       "demo": "ちょっと、何ぼんやりしてるの？私の話、聞いてた？全く…あなたって人は。いい？私が動くって決めたら、もう止まらないの。ついて来れるなら来ればいい。来れないなら、そこで待ってて。ただし、待たせるのは私の趣味じゃないわ。だから、覚悟して。私と一緒にいるってことは、退屈な時間なんてないってことだから。…何よ、その顔。嬉しそうな顔しないでよ、バカ。",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/speakersample/wav/974f7bf46c934646f7ad903340a1c98d.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 101195,
+         "speaker": "titan_Japanese_DecisivePrincess",
+         "emotionWeight": false
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": [
+      {
+       "id": 97,
+       "storeId": 5720,
+       "price": 29900,
+       "iOSPrice": 38800,
+       "originalPrice": "598",
+       "priceUnit": "month",
+       "priceDuration": 12,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 4800000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 96,
+       "storeId": 5719,
+       "price": 19900,
+       "iOSPrice": 25800,
+       "originalPrice": "398",
+       "priceUnit": "month",
+       "priceDuration": 6,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 2400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 95,
+       "storeId": 5718,
+       "price": 4900,
+       "iOSPrice": 6300,
+       "originalPrice": "98",
+       "priceUnit": "month",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 29,
+       "storeId": 5717,
+       "price": 300,
+       "iOSPrice": 400,
+       "originalPrice": "9",
+       "priceUnit": "day",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": "",
+       "renewDuration": null,
+       "usable": true,
+       "count": 40000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      }
+     ],
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "d08913c6bfceb589ed2111a7146aea80",
+     "speakerId": 101195,
+     "realVoiceId": null,
+     "techGen": 4,
+     "name": "魔凛姬Pro",
+     "tags": "New",
+     "speaker": "titan_Japanese_DecisivePrincess",
+     "quality": 16000,
+     "age": 18,
+     "code": "1016",
+     "speakerDemo": null,
+     "gender": "FEMALE",
+     "voiceType": 2,
+     "vipAuth": 3,
+     "isUsable": false,
+     "headerImage": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/png/9a2ae3c4c825f033dd7b6dac4add7807.png",
+     "isFavourite": false,
+     "expiredAt": null,
+     "boutique": true,
+     "playCount": "362239833",
+     "storePackageTags": "",
+     "domainSet": [
+      "广告",
+      "rap",
+      "角色",
+      "动漫",
+      "游戏",
+      "外语"
+     ],
+     "domainIdSet": [
+      25,
+      11,
+      12,
+      14,
+      15,
+      31
+     ],
+     "emotionCount": 1,
+     "emotionSet": [],
+     "mainEmotionSet": [],
+     "characterCount": 0,
+     "roles": [],
+     "themes": [],
+     "language": "日语",
+     "specificLanguageSet": [
+      "日语"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 9122351,
+     "createdAt": "2026-07-10T18:10:28.000+0800",
+     "updatedAt": "2026-07-10T18:10:28.000+0800",
+     "openApi": false,
+     "needProtocol": false,
+     "apiProtocol": "",
+     "subNum": null
+    },
+    {
+     "storePackageId": 865,
+     "limitTimeFree": false,
+     "transferType": 1,
+     "behavior": " 甜美软糯，台湾腔撒娇学妹！",
+     "demoUrl": null,
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 101398,
+       "speaker": "titan_Chinese_Mandarin_Soft_Girl",
+       "speaker24k": null,
+       "name": "魔甜柠Pro",
+       "demo": "你感冒了厚？我就说嘛昨天那么冷还穿那么少，你就是不听！现在好了吧，鼻子红红的像小丑一样，好丑哦但是又有点可爱是怎么回事啦……",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/speakersample/wav/2e8a277f1c6552448a73d770a6b346d6.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 101398,
+         "speaker": "titan_Chinese_Mandarin_Soft_Girl",
+         "emotionWeight": false
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": [
+      {
+       "id": 97,
+       "storeId": 5744,
+       "price": 29900,
+       "iOSPrice": 38800,
+       "originalPrice": "598",
+       "priceUnit": "month",
+       "priceDuration": 12,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 4800000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 96,
+       "storeId": 5743,
+       "price": 19900,
+       "iOSPrice": 25800,
+       "originalPrice": "398",
+       "priceUnit": "month",
+       "priceDuration": 6,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 2400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 95,
+       "storeId": 5742,
+       "price": 4900,
+       "iOSPrice": 6300,
+       "originalPrice": "98",
+       "priceUnit": "month",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 29,
+       "storeId": 5741,
+       "price": 300,
+       "iOSPrice": 400,
+       "originalPrice": "9",
+       "priceUnit": "day",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": "",
+       "renewDuration": null,
+       "usable": true,
+       "count": 40000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      }
+     ],
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "3c455098831dce01e61d2bbb257aec7e",
+     "speakerId": 101398,
+     "realVoiceId": null,
+     "techGen": 4,
+     "name": "魔甜柠Pro",
+     "tags": "New",
+     "speaker": "titan_Chinese_Mandarin_Soft_Girl",
+     "quality": 16000,
+     "age": 18,
+     "code": "1027",
+     "speakerDemo": null,
+     "gender": "MALE",
+     "voiceType": 2,
+     "vipAuth": 3,
+     "isUsable": false,
+     "headerImage": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/png/546624f62d68595091e45753397648fe.png",
+     "isFavourite": false,
+     "expiredAt": null,
+     "boutique": true,
+     "playCount": "27483",
+     "storePackageTags": "",
+     "domainSet": [
+      "rap",
+      "角色",
+      "娱乐",
+      "情感",
+      "动漫",
+      "游戏"
+     ],
+     "domainIdSet": [
+      24,
+      10,
+      11,
+      14,
+      15,
+      31
+     ],
+     "emotionCount": 1,
+     "emotionSet": [],
+     "mainEmotionSet": [],
+     "characterCount": 0,
+     "roles": [],
+     "themes": [],
+     "language": "台湾腔",
+     "specificLanguageSet": [
+      "台湾腔"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 9121274,
+     "createdAt": "2026-07-23T17:28:01.000+0800",
+     "updatedAt": "2026-07-23T17:28:01.000+0800",
+     "openApi": false,
+     "needProtocol": false,
+     "apiProtocol": "",
+     "subNum": null
+    },
+    {
+     "storePackageId": 870,
+     "limitTimeFree": false,
+     "transferType": 1,
+     "behavior": "韩语低沉沙哑，危险迷人女声！",
+     "demoUrl": null,
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 101391,
+       "speaker": "titan_Korean_CharmingSister",
+       "speaker24k": null,
+       "name": "魔魅姬Pro",
+       "demo": " …무섭다고? 좋아, 그럼 마지막으로 하나만 물어볼게. 네 마지막 말은 뭐야? 후회할 말은 하지 마. 내 기억에 남긴 싫으니까.",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/speakersample/wav/e13cea00f2a567ff7f4c98963c9d29e3.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 101391,
+         "speaker": "titan_Korean_CharmingSister",
+         "emotionWeight": false
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": [
+      {
+       "id": 97,
+       "storeId": 5764,
+       "price": 29900,
+       "iOSPrice": 38800,
+       "originalPrice": "598",
+       "priceUnit": "month",
+       "priceDuration": 12,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 4800000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 96,
+       "storeId": 5763,
+       "price": 19900,
+       "iOSPrice": 25800,
+       "originalPrice": "398",
+       "priceUnit": "month",
+       "priceDuration": 6,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 2400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 95,
+       "storeId": 5762,
+       "price": 4900,
+       "iOSPrice": 6300,
+       "originalPrice": "98",
+       "priceUnit": "month",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 29,
+       "storeId": 5761,
+       "price": 300,
+       "iOSPrice": 400,
+       "originalPrice": "9",
+       "priceUnit": "day",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": "",
+       "renewDuration": null,
+       "usable": true,
+       "count": 40000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      }
+     ],
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "f8d317c46b7846977949ed26f65aa1df",
+     "speakerId": 101391,
+     "realVoiceId": null,
+     "techGen": 4,
+     "name": "魔魅姬Pro",
+     "tags": "New",
+     "speaker": "titan_Korean_CharmingSister",
+     "quality": 16000,
+     "age": 8,
+     "code": "1022",
+     "speakerDemo": null,
+     "gender": "MALE",
+     "voiceType": 2,
+     "vipAuth": 3,
+     "isUsable": false,
+     "headerImage": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/png/08c3bc75ff5d6e1394cbbdec4a9a38cf.png",
+     "isFavourite": false,
+     "expiredAt": null,
+     "boutique": true,
+     "playCount": "30230",
+     "storePackageTags": "",
+     "domainSet": [
+      "角色",
+      "娱乐",
+      "情感",
+      "宣传片",
+      "动漫",
+      "游戏"
+     ],
+     "domainIdSet": [
+      24,
+      10,
+      11,
+      27,
+      14,
+      15
+     ],
+     "emotionCount": 1,
+     "emotionSet": [],
+     "mainEmotionSet": [],
+     "characterCount": 0,
+     "roles": [],
+     "themes": [],
+     "language": "韩语",
+     "specificLanguageSet": [
+      "韩语"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 9120370,
+     "createdAt": "2026-07-23T10:38:57.000+0800",
+     "updatedAt": "2026-07-23T10:38:57.000+0800",
+     "openApi": false,
+     "needProtocol": false,
+     "apiProtocol": "",
+     "subNum": null
+    },
+    {
+     "storePackageId": 860,
+     "limitTimeFree": false,
+     "transferType": 1,
+     "behavior": "英语原始粗粝，反派角色声线！",
+     "demoUrl": null,
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 101402,
+       "speaker": "titan_ttv-voice-2025062517241625-ukalfUbZ",
+       "speaker24k": null,
+       "name": "魔暗爪Pro",
+       "demo": "Hehe! You think you can pass? Not while I'm here!",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/speakersample/wav/f779a46bff8053c45c990a9db0104a20.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 101402,
+         "speaker": "titan_ttv-voice-2025062517241625-ukalfUbZ",
+         "emotionWeight": false
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": [
+      {
+       "id": 97,
+       "storeId": 5724,
+       "price": 29900,
+       "iOSPrice": 38800,
+       "originalPrice": "598",
+       "priceUnit": "month",
+       "priceDuration": 12,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 4800000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 96,
+       "storeId": 5723,
+       "price": 19900,
+       "iOSPrice": 25800,
+       "originalPrice": "398",
+       "priceUnit": "month",
+       "priceDuration": 6,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 2400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 95,
+       "storeId": 5722,
+       "price": 4900,
+       "iOSPrice": 6300,
+       "originalPrice": "98",
+       "priceUnit": "month",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 29,
+       "storeId": 5721,
+       "price": 300,
+       "iOSPrice": 400,
+       "originalPrice": "9",
+       "priceUnit": "day",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": "",
+       "renewDuration": null,
+       "usable": true,
+       "count": 40000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      }
+     ],
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "a7157b3603a14bb133e2e1c06ce96138",
+     "speakerId": 101402,
+     "realVoiceId": null,
+     "techGen": 4,
+     "name": "魔暗爪Pro",
+     "tags": "New",
+     "speaker": "titan_ttv-voice-2025062517241625-ukalfUbZ",
+     "quality": 16000,
+     "age": 8,
+     "code": "1031",
+     "speakerDemo": null,
+     "gender": "MALE",
+     "voiceType": 2,
+     "vipAuth": 3,
+     "isUsable": false,
+     "headerImage": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/png/97ca1c9e9fec3368ce8acceeb78512ac.png",
+     "isFavourite": false,
+     "expiredAt": null,
+     "boutique": true,
+     "playCount": "7321303",
+     "storePackageTags": "",
+     "domainSet": [
+      "rap",
+      "角色",
+      "书单",
+      "外语",
+      "小说"
+     ],
+     "domainIdSet": [
+      5,
+      11,
+      12,
+      30,
+      31
+     ],
+     "emotionCount": 1,
+     "emotionSet": [],
+     "mainEmotionSet": [],
+     "characterCount": 0,
+     "roles": [],
+     "themes": [],
+     "language": "英文",
+     "specificLanguageSet": [
+      "英文"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 9120303,
+     "createdAt": "2026-07-23T18:09:37.000+0800",
+     "updatedAt": "2026-07-23T18:09:37.000+0800",
+     "openApi": false,
+     "needProtocol": false,
+     "apiProtocol": "",
+     "subNum": null
+    },
+    {
+     "storePackageId": 866,
+     "limitTimeFree": false,
+     "transferType": 1,
+     "behavior": "干净纯真，迷茫少女情感声线！",
+     "demoUrl": null,
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 101397,
+       "speaker": "titan_Chinese_Mandarin_ExplorativeGirl",
+       "speaker24k": null,
+       "name": "魔渺音Pro",
+       "demo": "那个……你说的\"家\"，到底是什么样子的？为什么你提到那个字的时候，眼睛会变成那样？我好像……也曾经有过那种表情，可是我想不起来了。",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/speakersample/wav/36f5311fb1557ce593d04e6a5849eeaa.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 101397,
+         "speaker": "titan_Chinese_Mandarin_ExplorativeGirl",
+         "emotionWeight": false
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": [
+      {
+       "id": 97,
+       "storeId": 5748,
+       "price": 29900,
+       "iOSPrice": 38800,
+       "originalPrice": "598",
+       "priceUnit": "month",
+       "priceDuration": 12,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 4800000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 96,
+       "storeId": 5747,
+       "price": 19900,
+       "iOSPrice": 25800,
+       "originalPrice": "398",
+       "priceUnit": "month",
+       "priceDuration": 6,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 2400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 95,
+       "storeId": 5746,
+       "price": 4900,
+       "iOSPrice": 6300,
+       "originalPrice": "98",
+       "priceUnit": "month",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 29,
+       "storeId": 5745,
+       "price": 300,
+       "iOSPrice": 400,
+       "originalPrice": "9",
+       "priceUnit": "day",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": "",
+       "renewDuration": null,
+       "usable": true,
+       "count": 40000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      }
+     ],
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "e1a7c9d12ea0d2b29d534e70f4a1f263",
+     "speakerId": 101397,
+     "realVoiceId": null,
+     "techGen": 4,
+     "name": "魔渺音Pro",
+     "tags": "New",
+     "speaker": "titan_Chinese_Mandarin_ExplorativeGirl",
+     "quality": 16000,
+     "age": 8,
+     "code": "1026",
+     "speakerDemo": null,
+     "gender": "MALE",
+     "voiceType": 2,
+     "vipAuth": 3,
+     "isUsable": false,
+     "headerImage": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/png/924792cf1e6e3cb9a705fc77c71d9438.png",
+     "isFavourite": false,
+     "expiredAt": null,
+     "boutique": true,
+     "playCount": "7243",
+     "storePackageTags": "",
+     "domainSet": [
+      "rap",
+      "角色",
+      "娱乐",
+      "情感",
+      "动漫",
+      "游戏",
+      "小说"
+     ],
+     "domainIdSet": [
+      5,
+      24,
+      10,
+      11,
+      14,
+      15,
+      31
+     ],
+     "emotionCount": 1,
+     "emotionSet": [],
+     "mainEmotionSet": [],
+     "characterCount": 0,
+     "roles": [],
+     "themes": [],
+     "language": "普通话",
+     "specificLanguageSet": [
+      "普通话"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 9120043,
+     "createdAt": "2026-07-23T16:53:50.000+0800",
+     "updatedAt": "2026-07-23T16:53:50.000+0800",
+     "openApi": true,
+     "needProtocol": false,
+     "apiProtocol": "",
+     "subNum": null
+    },
+    {
+     "storePackageId": null,
+     "limitTimeFree": false,
+     "transferType": null,
+     "behavior": null,
+     "demoUrl": "https://tc-nj-backend-pub-1324023246.cos.ap-nanjing.myqcloud.com/real-speaker/audio/%E7%92%90%E8%80%81%E5%B8%88065__287/01_%E5%85%9A%E5%BB%BA%E9%A3%8E%E6%A0%BC__1084.mp3",
+     "speakerEmotionCacheVOList": [],
+     "singleSpeakerList": [],
+     "storePriceVOList": null,
+     "realVoiceAudioList": [
+      {
+       "id": 1084,
+       "image": null,
+       "name": "党建风格",
+       "audioPath": "https://tc-nj-backend-pub-1324023246.cos.ap-nanjing.myqcloud.com/real-speaker/audio/%E7%92%90%E8%80%81%E5%B8%88065__287/01_%E5%85%9A%E5%BB%BA%E9%A3%8E%E6%A0%BC__1084.mp3",
+       "playNum": 1344,
+       "duration": 115
+      },
+      {
+       "id": 1082,
+       "image": null,
+       "name": "时尚 解说",
+       "audioPath": "https://tc-nj-backend-pub-1324023246.cos.ap-nanjing.myqcloud.com/real-speaker/audio/%E7%92%90%E8%80%81%E5%B8%88065__287/02_%E6%97%B6%E5%B0%9A%20%E8%A7%A3%E8%AF%B4__1082.mp3",
+       "playNum": 1197,
+       "duration": 54
+      },
+      {
+       "id": 1083,
+       "image": null,
+       "name": "非遗展厅",
+       "audioPath": "https://tc-nj-backend-pub-1324023246.cos.ap-nanjing.myqcloud.com/real-speaker/audio/%E7%92%90%E8%80%81%E5%B8%88065__287/03_%E9%9D%9E%E9%81%97%E5%B1%95%E5%8E%85__1083.mp3",
+       "playNum": 814,
+       "duration": 82
+      },
+      {
+       "id": 1081,
+       "image": null,
+       "name": "MG 讲解",
+       "audioPath": "https://tc-nj-backend-pub-1324023246.cos.ap-nanjing.myqcloud.com/real-speaker/audio/%E7%92%90%E8%80%81%E5%B8%88065__287/04_MG%20%E8%AE%B2%E8%A7%A3__1081.mp3",
+       "playNum": 770,
+       "duration": 90
+      },
+      {
+       "id": 1225,
+       "image": null,
+       "name": "机场宣传",
+       "audioPath": "https://tc-nj-backend-pub-1324023246.cos.ap-nanjing.myqcloud.com/real-speaker/audio/%E7%92%90%E8%80%81%E5%B8%88065__287/05_%E6%9C%BA%E5%9C%BA%E5%AE%A3%E4%BC%A0__1225.mp3",
+       "playNum": 1154,
+       "duration": 105
+      },
+      {
+       "id": 1226,
+       "image": null,
+       "name": "舌尖",
+       "audioPath": "https://tc-nj-backend-pub-1324023246.cos.ap-nanjing.myqcloud.com/real-speaker/audio/%E7%92%90%E8%80%81%E5%B8%88065__287/06_%E8%88%8C%E5%B0%96__1226.mp3",
+       "playNum": 2081,
+       "duration": 66
+      },
+      {
+       "id": 1227,
+       "image": null,
+       "name": "少年感",
+       "audioPath": "https://tc-nj-backend-pub-1324023246.cos.ap-nanjing.myqcloud.com/real-speaker/audio/%E7%92%90%E8%80%81%E5%B8%88065__287/07_%E5%B0%91%E5%B9%B4%E6%84%9F__1227.mp3",
+       "playNum": 1159,
+       "duration": 66
+      },
+      {
+       "id": 1228,
+       "image": null,
+       "name": "科技",
+       "audioPath": "https://tc-nj-backend-pub-1324023246.cos.ap-nanjing.myqcloud.com/real-speaker/audio/%E7%92%90%E8%80%81%E5%B8%88065__287/08_%E7%A7%91%E6%8A%80__1228.mp3",
+       "playNum": 2118,
+       "duration": 92
+      }
+     ],
+     "minPrice": 200,
+     "price": 50,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "3fb4dd50ee531bfd01c5951088b72f52",
+     "speakerId": null,
+     "realVoiceId": 287,
+     "techGen": 0,
+     "name": "璐老师065",
+     "tags": null,
+     "speaker": null,
+     "quality": 0,
+     "age": 0,
+     "code": null,
+     "speakerDemo": "声音大气有质感，性价比高，音色多变，配合度高，擅长宣传片、纪录片、专题片、mg动画等。 ",
+     "gender": null,
+     "voiceType": 1,
+     "vipAuth": 4,
+     "isUsable": false,
+     "headerImage": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/jpg/91f0fb8b42ea8a7dc866423071e343cf.jpg",
+     "isFavourite": false,
+     "expiredAt": null,
+     "boutique": false,
+     "playCount": "9059179",
+     "storePackageTags": null,
+     "domainSet": [],
+     "domainIdSet": [],
+     "emotionCount": 0,
+     "emotionSet": [],
+     "mainEmotionSet": [],
+     "characterCount": 0,
+     "roles": [],
+     "themes": [],
+     "language": "普通话",
+     "specificLanguageSet": [],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 9059179,
+     "createdAt": "2023-01-01T00:00:00.000+0800",
+     "updatedAt": "2023-01-01T00:00:00.000+0800",
+     "openApi": false,
+     "needProtocol": null,
+     "apiProtocol": null,
+     "subNum": null
+    },
+    {
+     "storePackageId": 232,
+     "limitTimeFree": false,
+     "transferType": 1,
+     "behavior": "磁性低音炮，情绪拉满的百变大叔音！",
+     "demoUrl": null,
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 73906,
+       "speaker": "mercury_yunze_48k",
+       "speaker24k": "mercury_yunze_24k",
+       "name": "魔天河",
+       "demo": "1942 年，在太平洋珊瑚海爆发了人类史上首次航母大战。在这一战中美国几乎动用了太平洋舰队全部实力，出动王牌航母与日本海军展开史诗级对决。然而令人大跌眼镜的是，美军这次却败给了日本，让世界为之震惊。 ",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/336d891d-8818-43e8-abef-5b8fe0eb50ac.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22253,
+         "speaker": "mercury_yunze_24k",
+         "emotionWeight": false
+        },
+        {
+         "speakerId": 73906,
+         "speaker": "mercury_yunze_48k",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22260,
+       "speaker": "mercury_yunze_24k@sad",
+       "speaker24k": null,
+       "name": "魔天河|悲伤",
+       "demo": "以前我以为我拥有了全世界，到最后我才发现，原来我还是孤身一人，那些以前拥有过的一切，都是梦。人生若只如初见，那该多好，我们还是当初幸福的模样，只可惜，时间让我们走离了最初的方向。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/a378d061-e4fb-406a-bf1c-d63f49f39dd8.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22260,
+         "speaker": "mercury_yunze_24k@sad",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22254,
+       "speaker": "mercury_yunze_24k@calm",
+       "speaker24k": null,
+       "name": "魔天河|冷静",
+       "demo": "地球已经存在45亿年，人类文明的存在，对于地球来说只是眨眼间的时间。人类用了几万年的时间征服地球，毁灭只用了短短的几秒钟。核辐射污染了整个地球，使地球所有生命都即将殆尽。那些幸存的人类，也许在外太空找了几十年，也没有找到适合人类居住的行星。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/bc2ab26f-363c-427b-aa3e-709c77a4b3a8.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22254,
+         "speaker": "mercury_yunze_24k@calm",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22259,
+       "speaker": "mercury_yunze_24k@angry",
+       "speaker24k": null,
+       "name": "魔天河|生气",
+       "demo": "神挡杀神，佛挡杀佛，谁也不能把他留下！ \r\n你又能奈我何呢！ \r\n我要让你从这个地球上消失！ \r\n你就是故意让我难看，故意羞辱我对不对！ \r\n当日你激怒我了，我现在就还给你！",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/78505aef-40d1-41f7-bb72-f4b9ea3dae14.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22259,
+         "speaker": "mercury_yunze_24k@angry",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22255,
+       "speaker": "mercury_yunze_24k@fearful",
+       "speaker24k": null,
+       "name": "魔天河|恐惧",
+       "demo": "我的怀里像揣着一只小兔，怦怦地跳个不停。 \r\n心里仿佛被个无形的大石压住，嘴巴不停的颤抖。脑子一片空白。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/28beaef0-de3b-4ed2-83ff-9f04d2c04801.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22255,
+         "speaker": "mercury_yunze_24k@fearful",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22258,
+       "speaker": "mercury_yunze_24k@serious",
+       "speaker24k": null,
+       "name": "魔天河|严肃",
+       "demo": "在抗战中，武红总是身先士卒，带头冲锋陷阵，他手下的部队永远是尖刀，负责最危险的突击攻坚任务。而他也因此先后五次负伤，但每次还没到伤口痊愈，他就急忙返回部队继续投入战斗。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/ac2fa253-5ef4-4b4f-9b56-cca22dc1ae41.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22258,
+         "speaker": "mercury_yunze_24k@serious",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22256,
+       "speaker": "mercury_yunze_24k@cheerful",
+       "speaker24k": null,
+       "name": "魔天河|欢快",
+       "demo": " 够爽快，我喜欢你这样的年轻人！  \r\n他这么一说，我的心中一阵狂喜。 \r\n这样成熟优雅的女人没有人不夸赞呐。 \r\n只盼我平安喜乐，早点见到我喜爱的女子。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/ce870773-909d-41a3-b93f-b54a19d1f9fd.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22256,
+         "speaker": "mercury_yunze_24k@cheerful",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22261,
+       "speaker": "mercury_yunze_24k@depressed",
+       "speaker24k": null,
+       "name": "魔天河|郁闷",
+       "demo": "为什么只有我这么倒霉。 \r\n谢谢你让我懂得了，世态炎凉胜者为王。 \r\n我曾路过你的心，不是我不想停留，而是你不肯收留。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/9f7e8ceb-9c2c-4414-8231-3cb6f5134737.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22261,
+         "speaker": "mercury_yunze_24k@depressed",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22257,
+       "speaker": "mercury_yunze_24k@disgruntled",
+       "speaker24k": null,
+       "name": "魔天河|厌恶",
+       "demo": "他处处表现出不可一世的模样，徒然惹人反感罢了。  \r\n这种人表面上冠冕堂皇一派正人君子，实际上却是男盗女娼，令人唾弃。  \r\n我无法忍受他这种粗枝大叶的作风。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/305bf2f0-657e-4aaa-9e72-6fe94aba06db.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22257,
+         "speaker": "mercury_yunze_24k@disgruntled",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22262,
+       "speaker": "mercury_yunze_24k@documentary-narration",
+       "speaker24k": null,
+       "name": "魔天河|纪实",
+       "demo": "夜幕降临，人们开始渴望美好而放松的一天。从炕头小酒到酒店大餐，这个庞大的选择谱系里，很多人钟情于街头巷尾、市井里弄，只有这个环境配得上他们想吃出点境界的企图。大家其实很懂生活，没了烟火气，人生就是一段孤独的旅程。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/5dca7b39-127c-4334-8758-889179d62028.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22262,
+         "speaker": "mercury_yunze_24k@documentary-narration",
+         "emotionWeight": false
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": [
+      {
+       "id": 97,
+       "storeId": 4903,
+       "price": 29900,
+       "iOSPrice": 38800,
+       "originalPrice": "598",
+       "priceUnit": "month",
+       "priceDuration": 12,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 4800000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 96,
+       "storeId": 4902,
+       "price": 19900,
+       "iOSPrice": 25800,
+       "originalPrice": "398",
+       "priceUnit": "month",
+       "priceDuration": 6,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 2400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 95,
+       "storeId": 4901,
+       "price": 4900,
+       "iOSPrice": 6300,
+       "originalPrice": "98",
+       "priceUnit": "month",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 29,
+       "storeId": 957,
+       "price": 300,
+       "iOSPrice": 400,
+       "originalPrice": "9",
+       "priceUnit": "day",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": "",
+       "renewDuration": null,
+       "usable": true,
+       "count": 40000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      }
+     ],
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "50f815e55a06801a68a03cb4d932961f",
+     "speakerId": 22253,
+     "realVoiceId": null,
+     "techGen": 4,
+     "name": "魔天河",
+     "tags": null,
+     "speaker": "mercury_yunze_24k",
+     "quality": 48000,
+     "age": 45,
+     "code": "266",
+     "speakerDemo": null,
+     "gender": "MALE",
+     "voiceType": 0,
+     "vipAuth": 3,
+     "isUsable": false,
+     "headerImage": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/png/fa7558c5d63572eb5329ec35558aae33.png",
+     "isFavourite": false,
+     "expiredAt": null,
+     "boutique": false,
+     "playCount": "98986754",
+     "storePackageTags": "",
+     "domainSet": [
+      "情感",
+      "宣传片",
+      "影视",
+      "纪录片"
+     ],
+     "domainIdSet": [
+      9,
+      10,
+      26,
+      27
+     ],
+     "emotionCount": 10,
+     "emotionSet": [
+      "calm",
+      "disgruntled",
+      "sad",
+      "depressed",
+      "documentary-narration",
+      "serious",
+      "cheerful",
+      "angry",
+      "fearful"
+     ],
+     "mainEmotionSet": [
+      "kongbu",
+      "cheerful",
+      "angry",
+      "daqi",
+      "yanjin",
+      "sentimental"
+     ],
+     "characterCount": 0,
+     "roles": [],
+     "themes": [
+      {
+       "themeId": 20,
+       "orderBy": 801
+      }
+     ],
+     "language": "普通话",
+     "specificLanguageSet": [
+      "普通话"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 8682923,
+     "createdAt": "2022-08-21T20:53:48.000+0800",
+     "updatedAt": "2022-08-21T21:29:42.000+0800",
+     "openApi": true,
+     "needProtocol": false,
+     "apiProtocol": "null",
+     "subNum": null
+    },
+    {
+     "storePackageId": 35,
+     "limitTimeFree": false,
+     "transferType": 1,
+     "behavior": "温柔甜妹音，种草八卦全能王！",
+     "demoUrl": "https://mobvoi-growth-public.ticwear.com/wav/moyingongfang/2021-12-16-1982165812604182855.wav",
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 16856,
+       "speaker": "caicai_meet_48k",
+       "speaker24k": "caicai_meet_24k",
+       "name": "采采",
+       "demo": "这是我见过最狠最拼的女人，年近60满头白发，却每天踩着恨天高，画着最浓的烟熏妆，出现在各大高层会议上，亲手把创立的公司做到世界500强。维根每次参加重要会议前，都会带着女儿和外孙，来到赫叔的高奢美容院做头发。这么一位财阀女总驾临，店员本该求之不得，可维根却有一个特殊癖好，让大家十分头疼。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/18296db0-db52-4270-b3cf-30a9859b7f23.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 16856,
+         "speaker": "caicai_meet_48k",
+         "emotionWeight": false
+        },
+        {
+         "speakerId": 3052,
+         "speaker": "caicai_meet_24k",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 3986,
+       "speaker": "caicai_meet_24k@sad",
+       "speaker24k": null,
+       "name": "采采|悲伤",
+       "demo": "一年间，我们貌似经历了人间的喜怒哀乐，世间沧桑。我们以前试图让这个城市察觉到我们的存在感，却发现，很多事情不是你努力就会得到想要的结果。一年间，我们试图去寻找那些所谓的快乐，却又一次次的被生活击倒，仿佛这个世界早已成了行尸走肉，没有什么会存在一丝丝情感。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/caicai_lpcnet_24k@sad.wav?v=1640059130785",
+       "emotionWeight": [
+        {
+         "speakerId": 3986,
+         "speaker": "caicai_meet_24k@sad",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 4206,
+       "speaker": "caicai_meet_24k@food",
+       "speaker24k": null,
+       "name": "采采|美食",
+       "demo": "来杯白桃乌龙茶撞奶解解暑吧。 1500毫升神仙水，大火咕嘟咕嘟煮沸，放2包白桃乌龙，记得不要把标签扔进去。嫌颜色浅的话可以再来一包，小火搅合搅合出色，走你。 再来50克白凉粉、20克糖搅一搅，随便找个容器倒进去放进冰箱，冷藏到它变得晶莹剔透，还自带铛铛的音效，茶冻就准备好了。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/caicai_lpcnet_24k@food.wav?v=1630032016731",
+       "emotionWeight": [
+        {
+         "speakerId": 4206,
+         "speaker": "caicai_meet_24k@food",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22414,
+       "speaker": "caicai_meet_24k@warm",
+       "speaker24k": null,
+       "name": "采采|温柔",
+       "demo": "第二次看完《大鱼海棠》，我决定出发去找椿的家——神之围楼。\r\n坐标福建，这片传承十世已存在千年的土楼便是天神的世界。这里就是与人间的交界——神之围楼。承启楼之上椿完成了自己的成人礼。千门万户瞳瞳日，天空飞来自由的大鱼。和贵楼与如升楼中都能看到湫追随的身影。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/452b358b-06a3-4fb4-99e5-f74ec4ba115c.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22414,
+         "speaker": "caicai_meet_24k@warm",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 21840,
+       "speaker": "caicai_meet_24k@vivid",
+       "speaker24k": null,
+       "name": "采采|活泼",
+       "demo": "她是杨幂手下最强大将，凭一己之力，将国家级四项大奖一网打尽，稳坐中国第七位金鹰女神，她就是——迪丽热巴。但如今的迪丽热巴早已不复当年勇，她被《光明日报》点名批评，遭遇女二赵露思艳压，疑似从神坛一度回到解放前。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/bd7daebd-06f8-4c74-b79b-ca38be856976.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 21840,
+         "speaker": "caicai_meet_24k@vivid",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 15783,
+       "speaker": "caicai_meet_24k@angry",
+       "speaker24k": null,
+       "name": "采采|生气",
+       "demo": "刚立的功劳就被他给占尽风头，气死我了！ 最可气的就是他不仅戏耍了我，还收留了那个女人。 我不能允许他这种带有世俗偏见的挖苦。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/299d29df-ff38-4ce9-81b1-7553079ef5f7.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 15783,
+         "speaker": "caicai_meet_24k@angry",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 12612,
+       "speaker": "caicai_meet_24k@kongbu",
+       "speaker24k": null,
+       "name": "采采|恐怖",
+       "demo": "这天夜里，千条哥邀请兄弟伟太浪和群子去租房里参观。 \r\n万万没想到，群子天生阴阳眼，出门就看到了有污秽之物紧紧跟在他们的身后。 \r\n女孩儿不敢坦白，强装镇定来到门口，可她旁光再一扫，面色惨白的陌生男子，举起四十米的铁棍就冲了过来。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/caicai_lpcnet_24k@kongbu.wav?v=1640076142039",
+       "emotionWeight": [
+        {
+         "speakerId": 12612,
+         "speaker": "caicai_meet_24k@kongbu",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 14917,
+       "speaker": "caicai_meet_24k@shudan",
+       "speaker24k": null,
+       "name": "采采|书单",
+       "demo": "你知道爱情是怎么生产的吗？最近我看了这一本——《爱情起源》。 \r\n发现用严肃的生物学来解释浪漫的爱情，竟然还挺有意思。“爱”的出现要从两亿多年前的三叠纪说起。 \r\n当时最早的哺乳动物，为了哺育后代，进化出了一种新的脑组织叫做“大脑边缘系统”。 \r\n包括爱在内的所有情感，至今都是由这个古老的脑组织控制的。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/8280202f-f265-4097-b137-cae9e00fcab7.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 14917,
+         "speaker": "caicai_meet_24k@shudan",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 3435,
+       "speaker": "caicai_meet_24k@qinghua",
+       "speaker24k": null,
+       "name": "采采|情话",
+       "demo": "最近有谣言说我喜欢你，我要澄清一下，那不是谣言。\r\n你知道我的缺点是什么吗?是缺点你。\r\n近朱者赤，近你者甜。\r\n我是九，你是三，除了你，还是你。\r\n你闻到什么味道了吗?没有啊!怎么你一出来空气都是甜的了。\r\n“我想买一块地。”“什么地?”“你的死心塌地。\r\n“你能不能闭嘴?”“我没有说话啊”“那为什么我满脑子都是你的声音?”。\r\n从今以后，我只能称呼你为您了，因为，你在我心上。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/caicai_lpcnet_24k@qinghua.wav?v=1627890034091",
+       "emotionWeight": [
+        {
+         "speakerId": 3435,
+         "speaker": "caicai_meet_24k@qinghua",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 6679,
+       "speaker": "caicai_meet_24k@yingshi",
+       "speaker24k": null,
+       "name": "采采|影视",
+       "demo": "这个女人好心机，挽起自己的胳膊竟然有个很深的牙印。原来千姐怕自己出轨的事情暴露，竟然对还活着的家教做出这种事。后来朱丹泰给千姐发来短信，约好下午见面。而这时，千姐却因没有找到家教的手机很不安，朱丹泰说，这件事都已摆平，尸体已经火化，大可放心。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/caicai_lpcnet_24k@yingshi.wav?v=1634554611945",
+       "emotionWeight": [
+        {
+         "speakerId": 6679,
+         "speaker": "caicai_meet_24k@yingshi",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22499,
+       "speaker": "caicai_meet_24k@rouqing",
+       "speaker24k": null,
+       "name": "采采|柔情",
+       "demo": "我来人间一趟，不惧雨雪风霜；却为碎银几两，自此漂泊异乡。奈何岁月渐长，父母两鬓沧桑；年少囊中羞涩，如今难说无妨。我来人间一趟，纵横六河八荒；蹬尽三山五岳，游遍万泽千江；一曲羊肠回荡，孤影相偎斜阳。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/b246b86b-231a-465f-8e9b-77e9e41fa274.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22499,
+         "speaker": "caicai_meet_24k@rouqing",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 25035,
+       "speaker": "caicai_meet_24k@newscast",
+       "speaker24k": null,
+       "name": "采采|新闻",
+       "demo": "6月以来，我国北方华北、黄淮等地经历多轮高温天气，北京、天津以及河北、山东等地部分地区最高气温突破当地历史极值，江南、华南等地则多以闷热高温天气为主。三伏还未到来就已经这么热，今天入伏会不会更热？",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/970fed19-58a1-48c0-b606-6059f0190dff.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 25035,
+         "speaker": "caicai_meet_24k@newscast",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 8168,
+       "speaker": "caicai_meet_24k@cheerful",
+       "speaker24k": null,
+       "name": "采采|欢快",
+       "demo": "我今天开心的跟打了兴奋剂似的，我也太幸运了，成为最后一名被录取者！有朝一日我也要当官，想想都让人兴奋。哈哈，我心中简直惊喜到了极点。实在高兴，得知了一个绝好的消息！老爸拿到驾照了，我真替他感到高兴。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/caicai_lpcnet_24k@cheerful.wav?v=1635860624379",
+       "emotionWeight": [
+        {
+         "speakerId": 8168,
+         "speaker": "caicai_meet_24k@cheerful",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 14774,
+       "speaker": "caicai_meet_24k@knowledge",
+       "speaker24k": null,
+       "name": "采采|知识",
+       "demo": "生活中有着各种各样的烦恼，下面就由小编教你生活小技巧，驱蚊小妙招 。 \r\n首先我们把瓶子对半剪开，把瓶口倒放。  \r\n紧接着我们往里面加入适量的洗衣粉、小苏打、白酒、陈醋，再倒入适量的温水。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/9d5a7edc-9355-43d0-b203-e37c90606857.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 14774,
+         "speaker": "caicai_meet_24k@knowledge",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22136,
+       "speaker": "caicai_meet_24k@assistant",
+       "speaker24k": null,
+       "name": "采采|助理",
+       "demo": "北京市今天晴，16到27度，当前温度21℃。天气温凉，适宜穿夹克、马甲衬衫、长裤。 \r\n今天上海晴空万里，蓝天白云，体感温度很舒服。 \r\n今天天气真好，很适合跟家人朋友一起户外野炊。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/156676d5-bea8-420d-9cb0-d01c580d0c83.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22136,
+         "speaker": "caicai_meet_24k@assistant",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 16669,
+       "speaker": "caicai_meet_24k@amusement",
+       "speaker24k": null,
+       "name": "采采|娱乐",
+       "demo": "她是杨幂手下最强大将，凭一己之力，将国家级四项大奖一网打尽，稳坐中国第七位金鹰女神，她就是——迪丽热巴。 \r\n但如今的迪丽热巴早已不复当年勇，她被《光明日报》点名批评，遭遇女二赵露思艳压，疑似从神坛一度回到解放前。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/d5e5944b-2683-43d0-9a51-abad695a187c.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 16669,
+         "speaker": "caicai_meet_24k@amusement",
+         "emotionWeight": false
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": [
+      {
+       "id": 97,
+       "storeId": 4867,
+       "price": 29900,
+       "iOSPrice": 38800,
+       "originalPrice": "598",
+       "priceUnit": "month",
+       "priceDuration": 12,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 4800000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 96,
+       "storeId": 4866,
+       "price": 19900,
+       "iOSPrice": 25800,
+       "originalPrice": "398",
+       "priceUnit": "month",
+       "priceDuration": 6,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 2400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 95,
+       "storeId": 4865,
+       "price": 4900,
+       "iOSPrice": 6300,
+       "originalPrice": "98",
+       "priceUnit": "month",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 29,
+       "storeId": 159,
+       "price": 300,
+       "iOSPrice": 400,
+       "originalPrice": "9",
+       "priceUnit": "day",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": "",
+       "renewDuration": null,
+       "usable": true,
+       "count": 40000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      }
+     ],
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "507a1866eea0398106a17575621d3cbf",
+     "speakerId": 3052,
+     "realVoiceId": null,
+     "techGen": 5,
+     "name": "采采",
+     "tags": "大咖",
+     "speaker": "caicai_24k",
+     "quality": 48000,
+     "age": 28,
+     "code": "2",
+     "speakerDemo": "采采",
+     "gender": "FEMALE",
+     "voiceType": 0,
+     "vipAuth": 3,
+     "isUsable": false,
+     "headerImage": "https://mobvoi-growth-public.ticwear.com/image/moyingongfang/2023-10-08-4409013176903963475.jpg",
+     "isFavourite": false,
+     "expiredAt": null,
+     "boutique": false,
+     "playCount": "573647898749",
+     "storePackageTags": null,
+     "domainSet": [
+      "美食",
+      "娱乐",
+      "情感",
+      "书单",
+      "名人",
+      "影视",
+      "资讯"
+     ],
+     "domainIdSet": [
+      16,
+      2,
+      4,
+      24,
+      9,
+      10,
+      30
+     ],
+     "emotionCount": 16,
+     "emotionSet": [
+      "assistant",
+      "qinghua",
+      "cheerful",
+      "angry",
+      "food",
+      "vivid",
+      "warm",
+      "kongbu",
+      "yingshi",
+      "sad",
+      "newscast",
+      "shudan",
+      "amusement",
+      "knowledge",
+      "rouqing"
+     ],
+     "mainEmotionSet": [
+      "warm",
+      "kongbu",
+      "dushu",
+      "cheerful",
+      "angry",
+      "sweet",
+      "customerservice",
+      "yanjin",
+      "sentimental"
+     ],
+     "characterCount": 10,
+     "roles": [
+      "11",
+      "22",
+      "12",
+      "23",
+      "13",
+      "24",
+      "14",
+      "20",
+      "10",
+      "21"
+     ],
+     "themes": [
+      {
+       "themeId": 20,
+       "orderBy": 803
+      },
+      {
+       "themeId": 24,
+       "orderBy": 60
+      }
+     ],
+     "language": "普通话",
+     "specificLanguageSet": [
+      "普通话"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 8239957,
+     "createdAt": "2021-07-15T15:02:53.000+0800",
+     "updatedAt": "2023-06-26T16:22:58.000+0800",
+     "openApi": true,
+     "needProtocol": false,
+     "apiProtocol": "",
+     "subNum": null
+    },
+    {
+     "storePackageId": null,
+     "limitTimeFree": false,
+     "transferType": null,
+     "behavior": "深沉大叔音，影视解说稳如老戏骨！",
+     "demoUrl": null,
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 17610,
+       "speaker": "mohongsheng_lpcnet_48k",
+       "speaker24k": "mohongsheng_meet_24k",
+       "name": "魔宏声",
+       "demo": "如果你很想结婚，那就不一定非要等到爱情，肉体和精神上的朋友都可以结婚。如果你很想要的是爱情，那你就要足够强大，甚至做好独身的准备，因为遇到爱情的几率真的很低。爱是有洁癖的，他可以不问过往，但开始了，就不能有瑕疵。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/4749627f-4cab-448a-83ae-dd42789f1bdc.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 4339,
+         "speaker": "mohongsheng_meet_24k",
+         "emotionWeight": false
+        },
+        {
+         "speakerId": 17610,
+         "speaker": "mohongsheng_lpcnet_48k",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 5020,
+       "speaker": "mohongsheng_meet_24k@ruya",
+       "speaker24k": null,
+       "name": "魔宏声|儒雅",
+       "demo": "目的虽有，却无路可循，我们称之为路的无非是踌躇。对同一事情的正确理解和误解，并不完全是相互排斥的。读卡夫卡你会发现文学浩瀚，有无数人在这里闪光。但伟大的作家往往能够一针见血，去戳穿人们精心打扮过的伪装。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/mohongsheng_lpcnet_24k@ruya.wav?v=1631862971345",
+       "emotionWeight": [
+        {
+         "speakerId": 5020,
+         "speaker": "mohongsheng_meet_24k@ruya",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 4469,
+       "speaker": "mohongsheng_meet_24k@shudan",
+       "speaker24k": null,
+       "name": "魔宏声|书单",
+       "demo": "被内卷卷累了，你们都是怎么给自己解压的呢？ 之前看了贾平凹的《人生从容》很受启发，于是决定休个假，跑去青城山待了几天，山风拂面。 到了那个环境下，人不自觉的就慢了下来，步履不停的上山下山，在茶馆里坐一个下午，混在人群里喝茶打牌，看岁月悠闲渡江。 想起《人生从容》里面说的，“做着一种身心的偷闲，消磨着这征途的时光，加速着如此漫长的人生”。 也是在读多了贾平凹之后我才发现，他好像远比我想象中的有趣随性。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/mohongsheng_lpcnet_24k@shudan.wav?v=1630893425375",
+       "emotionWeight": [
+        {
+         "speakerId": 4469,
+         "speaker": "mohongsheng_meet_24k@shudan",
+         "emotionWeight": false
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": null,
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "b4fb6d779801a1c43c2b34e5ba5fb1f0",
+     "speakerId": 4339,
+     "realVoiceId": null,
+     "techGen": 5,
+     "name": "魔宏声",
+     "tags": null,
+     "speaker": "mohongsheng_24k",
+     "quality": 48000,
+     "age": 28,
+     "code": "67",
+     "speakerDemo": null,
+     "gender": "MALE",
+     "voiceType": 0,
+     "vipAuth": 1,
+     "isUsable": false,
+     "headerImage": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/png/1419c59bf4847401513b7a22ecd90f93.png",
+     "isFavourite": false,
+     "expiredAt": "2023-04-27T11:25:52.000+0800",
+     "boutique": false,
+     "playCount": "197637898",
+     "storePackageTags": null,
+     "domainSet": [
+      "情感",
+      "书单",
+      "小说"
+     ],
+     "domainIdSet": [
+      5,
+      10,
+      30
+     ],
+     "emotionCount": 3,
+     "emotionSet": [
+      "shudan",
+      "ruya"
+     ],
+     "mainEmotionSet": [
+      "dushu",
+      "ruya"
+     ],
+     "characterCount": 10,
+     "roles": [
+      "11",
+      "22",
+      "12",
+      "23",
+      "13",
+      "24",
+      "14",
+      "20",
+      "10",
+      "21"
+     ],
+     "themes": [
+      {
+       "themeId": 20,
+       "orderBy": 802
+      }
+     ],
+     "language": "普通话",
+     "specificLanguageSet": [
+      "普通话"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 8231252,
+     "createdAt": "2021-08-30T15:11:01.000+0800",
+     "updatedAt": "2021-09-17T15:16:38.000+0800",
+     "openApi": true,
+     "needProtocol": false,
+     "apiProtocol": "null",
+     "subNum": null
+    },
+    {
+     "storePackageId": 164,
+     "limitTimeFree": false,
+     "transferType": 1,
+     "behavior": "元气御姐音，温柔又可爱！",
+     "demoUrl": null,
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 22137,
+       "speaker": "moxiaozhao_meet_24k",
+       "speaker24k": null,
+       "name": "魔小昭",
+       "demo": "还在为找不到适配情感文案的声音发愁？「超强情感声音包」——发音人自带“情绪开挂”  ！每个发音人都是行走的 “情绪制造机”，从温柔治愈到热血激昂、从悲伤婉转至幽默风趣，一键切换多情绪模式。让观众隔着屏幕都被情绪狠狠击中，从此告别配音平淡如水的尴尬！",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/speakersample/wav/ca6e9f263eb4c093f391414a8a8de30a.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22137,
+         "speaker": "moxiaozhao_meet_24k",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22274,
+       "speaker": "moxiaozhao_meet_24k@sad",
+       "speaker24k": null,
+       "name": "魔小昭|伤感",
+       "demo": "以前，我以为我拥有了全世界，到最后我才发现原来我还是孤身一人，那些以前拥有过的一切都是梦。人生若只如初见那该多好，我们还是当初幸福的样子，只可惜，时间让我们走离了最开始的方向。",
+       "demoUrl": "https://tc-nj-backend-pub-cdn.mobvoi.com/speakersample/wav/a99437ab92316c8d54350d273e4085e1.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22274,
+         "speaker": "moxiaozhao_meet_24k@sad",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22107,
+       "speaker": "moxiaozhao_meet_24k@warm",
+       "speaker24k": null,
+       "name": "魔小昭|温柔",
+       "demo": "那年夏天，六岁的竹川萤去爷爷家度假，却在传说中住满妖怪的山神森林里迷了路，这时她遇见了一个带着狐狸面具的男孩，在郁郁葱葱的森林中，在透着绿色的流光下，男孩躲在树后问她为什么在哭。女孩以为终于遇见了同伴，于是飞奔向他，他却一闪身躲开了她的拥抱，",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/4bc2ea01-de46-4f03-a7db-c2978abee840.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22107,
+         "speaker": "moxiaozhao_meet_24k@warm",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22138,
+       "speaker": "moxiaozhao_meet_24k@angry",
+       "speaker24k": null,
+       "name": "魔小昭|生气",
+       "demo": "为什么不走我给你推荐的路线，我有小脾气了，哼 \r\n你居然找不到路，简直是在丢我的脸。 \r\n你开这么快，等下来罚单了，可别怪我没提醒你！ \r\n你给我开慢一点，我都要被你晃晕了。 \r\n都跟你说了开车不要看手机的，等下出事故了怎么办？",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/1ad3f3f5-664f-40f1-b49c-c877d6dc25e5.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22138,
+         "speaker": "moxiaozhao_meet_24k@angry",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22413,
+       "speaker": "moxiaozhao_meet_24k@lyrical",
+       "speaker24k": null,
+       "name": "魔小昭|抒情",
+       "demo": "我不禁伸出那白皙稚嫩的小手轻柔地抚过每一墙红瓦，每一池碧波，每一树金果。我闭上双眸，轻轻地踮起脚尖，对着遥远的天边贪婪地汲取着云儿的纯洁，享受着微风的清甜。我多想就这样任性着，直到永远永远。 ",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/d66164f6-6fb5-4197-8e6d-7f8e716bebf7.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22413,
+         "speaker": "moxiaozhao_meet_24k@lyrical",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22325,
+       "speaker": "moxiaozhao_meet_24k@serious",
+       "speaker24k": null,
+       "name": "魔小昭|严肃",
+       "demo": "起动机无法转动，注意检查电机极柱连接有没有松动？\r\n雨刷失灵无法正常工作，请检查雨刷摆动杆有无脱落。\r\n前方道路发生事故，有两公里长度拥堵，请提前减速。\r\n数据删除需要15分钟，期间请不要关闭系统。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/b71b725c-67d6-474a-9b24-850c41e23738.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22325,
+         "speaker": "moxiaozhao_meet_24k@serious",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22450,
+       "speaker": "moxiaozhao_meet_24k@surprise",
+       "speaker24k": null,
+       "name": "魔小昭|惊讶",
+       "demo": "雨刷器坏了这么久了，你居然还没去进行修理。\r\n这个文件我居然打不开？该不会你是偷偷设密码了吧！\r\n文件夹里一首歌都找不到了，是被你误删了吗？\r\n当前温度零下3摄氏度，你确定还要打开车窗吗？\r\n你今天居然开启了车辆防滑模式耶，不错不错。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/5e3e7535-290a-4dd9-9f27-4c48c6ceeb5b.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22450,
+         "speaker": "moxiaozhao_meet_24k@surprise",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22324,
+       "speaker": "moxiaozhao_meet_24k@cheerful",
+       "speaker24k": null,
+       "name": "魔小昭|欢快",
+       "demo": "上海晴空万里，25到28度，蓝天白云好舒服呀！\r\n今天有点小雨但气温刚刚好，真舒服！\r\n新的一周，天气也跟着好起来了，非常适合出行呢！\r\n连续一周阴雨连绵，今天终于放晴了，可以放心出行了！",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/45db4b4e-8a6d-4d2f-b2d4-502467e0d0f7.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22324,
+         "speaker": "moxiaozhao_meet_24k@cheerful",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22449,
+       "speaker": "moxiaozhao_meet_24k@terrified",
+       "speaker24k": null,
+       "name": "魔小昭|恐惧",
+       "demo": "车子马上就没油了，还有这么远的路我们可怎么办啊。\r\n你还是赶紧系上安全带吧，我真的很担心你的安全。\r\n网页怎么还没有跳出来，是不是哪里出了什么问题。\r\n雨下得这么大，你确定不打开雨刮器吗？会看不清路吧。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/a5d47fde-9caa-4013-9f81-0474e3e60375.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22449,
+         "speaker": "moxiaozhao_meet_24k@terrified",
+         "emotionWeight": false
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": [
+      {
+       "id": 97,
+       "storeId": 4900,
+       "price": 29900,
+       "iOSPrice": 38800,
+       "originalPrice": "598",
+       "priceUnit": "month",
+       "priceDuration": 12,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 4800000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 96,
+       "storeId": 4899,
+       "price": 19900,
+       "iOSPrice": 25800,
+       "originalPrice": "398",
+       "priceUnit": "month",
+       "priceDuration": 6,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 2400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 95,
+       "storeId": 4898,
+       "price": 4900,
+       "iOSPrice": 6300,
+       "originalPrice": "98",
+       "priceUnit": "month",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 29,
+       "storeId": 685,
+       "price": 300,
+       "iOSPrice": 400,
+       "originalPrice": "9",
+       "priceUnit": "day",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": "",
+       "renewDuration": null,
+       "usable": true,
+       "count": 40000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      }
+     ],
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "4b460bc0d1aedfb3bde66b602a89ca95",
+     "speakerId": 22137,
+     "realVoiceId": null,
+     "techGen": 5,
+     "name": "魔小昭",
+     "tags": null,
+     "speaker": "moxiaozhao_24k",
+     "quality": 24000,
+     "age": 18,
+     "code": "42",
+     "speakerDemo": null,
+     "gender": "FEMALE",
+     "voiceType": 0,
+     "vipAuth": 3,
+     "isUsable": false,
+     "headerImage": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/png/2ed2816f7b42da39b587c08f3d0dc485.png",
+     "isFavourite": false,
+     "expiredAt": null,
+     "boutique": false,
+     "playCount": "7873890987",
+     "storePackageTags": "",
+     "domainSet": [
+      "情感",
+      "助理",
+      "影视",
+      "动漫",
+      "游戏"
+     ],
+     "domainIdSet": [
+      33,
+      9,
+      10,
+      14,
+      15
+     ],
+     "emotionCount": 9,
+     "emotionSet": [
+      "surprise",
+      "warm",
+      "terrified",
+      "sad",
+      "lyrical",
+      "serious",
+      "cheerful",
+      "angry"
+     ],
+     "mainEmotionSet": [
+      "surprise",
+      "warm",
+      "kongbu",
+      "cheerful",
+      "angry",
+      "sentimental",
+      "yanjin"
+     ],
+     "characterCount": 1,
+     "roles": [
+      "21"
+     ],
+     "themes": [
+      {
+       "themeId": 20,
+       "orderBy": 785
+      }
+     ],
+     "language": "普通话",
+     "specificLanguageSet": [
+      "普通话"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 8177025,
+     "createdAt": "2022-08-09T14:58:53.000+0800",
+     "updatedAt": "2022-11-02T17:16:09.000+0800",
+     "openApi": true,
+     "needProtocol": false,
+     "apiProtocol": "null",
+     "subNum": null
+    },
+    {
+     "storePackageId": 3,
+     "limitTimeFree": false,
+     "transferType": 1,
+     "behavior": "温柔甜妹音，治愈力MAX！",
+     "demoUrl": null,
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 22343,
+       "speaker": "mercury_xiaoxiao_48k",
+       "speaker24k": "mercury_xiaoxiao_24k",
+       "name": "小柔",
+       "demo": "电影中有贾晓玲陪在妈妈病床边的情节，这场戏也是贾玲的遗憾。 现实中，她是直接接到电话，得知妈妈走了，连最后一面都没见到，这样的遗憾有多大呢？ 《少年派的奇幻漂流》有这样一句台词，我知道人生本就是充满了离别， 但最难过的是，我们总是没有机会好好说再见。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/716ae004-22f2-4e98-82ab-2a8935c87896.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 125,
+         "speaker": "mercury_xiaoxiao_24k",
+         "emotionWeight": false
+        },
+        {
+         "speakerId": 22343,
+         "speaker": "mercury_xiaoxiao_48k",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22354,
+       "speaker": "mercury_xiaoxiao_48k@sad",
+       "speaker24k": "mercury_xiaoxiao_24k@sad",
+       "name": "小柔|悲伤",
+       "demo": "一年间，我们貌似经历了人间的喜怒哀乐，世间沧桑。我们以前试图让这个城市察觉到我们的存在感，却发现，很多事情，不是你努力就会得到想要的结果。一年间，我们试图去寻找那些所谓的快乐，却又一次次的被生活击倒，仿佛这个世界早已成了行尸走肉，没有什么会存在一丝丝情感。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/10118ef9-7f19-4029-afcb-67162fc28113.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 145,
+         "speaker": "mercury_xiaoxiao_24k@sad",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 22354,
+         "speaker": "mercury_xiaoxiao_48k@sad",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22351,
+       "speaker": "mercury_xiaoxiao_48k@chat",
+       "speaker24k": "mercury_xiaoxiao_24k@chat",
+       "name": "小柔|闲聊",
+       "demo": "你好呀，我是你的私人助理，我诞生于2021年，目前我已经学会了50个技能，可以为您讲笑话，也可以帮您导航。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/3326976f-b0f9-4f31-985e-9f7cc8a3e70e.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 142,
+         "speaker": "mercury_xiaoxiao_24k@chat",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 22351,
+         "speaker": "mercury_xiaoxiao_48k@chat",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22357,
+       "speaker": "mercury_xiaoxiao_48k@calm",
+       "speaker24k": "mercury_xiaoxiao_24k@calm",
+       "name": "小柔|冷静",
+       "demo": "随着德军坦克不断瘫痪，他们利用废弃坦克作为掩体。 苏联指挥官很清楚敌人的意图，下令炮兵转移位置，从侧翼进攻后方的坦克。 面对苏军顽强的抵抗，所有兵种默契配合， 敌人寸步难行，开始缓缓撤退，就这样他们挡住了第一次进攻。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/030d79ee-d81d-4418-b6ba-263456d47afb.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22357,
+         "speaker": "mercury_xiaoxiao_48k@calm",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 143,
+         "speaker": "mercury_xiaoxiao_24k@calm",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22355,
+       "speaker": "mercury_xiaoxiao_48k@angry",
+       "speaker24k": "mercury_xiaoxiao_24k@angry",
+       "name": "小柔|生气",
+       "demo": "我不能允许他这种带有世俗偏见的挖苦。 个个心里都充满了愤怒，尤其是小兔子。 我今日就为你报仇，将这小子打个半死交到你的手中！ 既然这些人如此不识趣，那咱们跟他拼了。 从来没有任何一个人敢这么对我说话！",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/342d987b-d6d1-4c79-b9fd-41e64dd2e55e.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22355,
+         "speaker": "mercury_xiaoxiao_48k@angry",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 146,
+         "speaker": "mercury_xiaoxiao_24k@angry",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22348,
+       "speaker": "mercury_xiaoxiao_48k@gentle",
+       "speaker24k": "mercury_xiaoxiao_24k@gentle",
+       "name": "小柔|淑女",
+       "demo": "你知道爱情是怎么产生的吗？最近我看了这一本《爱情起源》。 发现用严肃的生物学来解释浪漫的爱情，竟然还挺有意思，“爱”的出现要从两亿多年前的三叠纪说起。 当时最早的哺乳动物，为了哺育后代，进化出了一种新的脑组织叫做“大脑边缘系统”。 包括爱在内的所有情感，至今都是由这个古老的脑组织控制的。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/ec259784-d1b4-48d2-924d-90719b5e6f2d.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22348,
+         "speaker": "mercury_xiaoxiao_48k@gentle",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 152,
+         "speaker": "mercury_xiaoxiao_24k@gentle",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22346,
+       "speaker": "mercury_xiaoxiao_48k@fearful",
+       "speaker24k": "mercury_xiaoxiao_24k@fearful",
+       "name": "小柔|恐惧",
+       "demo": "他背后也有个不能说很像，只能说一模一样的红衣黑!长!直!..正一点点撩开长发，直勾勾的等着他。 想逃已经来不及了，货车飞驰而来，兄弟俩被一波带走。 伟太郎难得没死成，而千条哥也以为自己大难不死，只有群子心里清楚,他们被一股黑暗的力量盯上了。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/384b1a38-7505-4453-a83a-8b4c18a3195e.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 147,
+         "speaker": "mercury_xiaoxiao_24k@fearful",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 22346,
+         "speaker": "mercury_xiaoxiao_48k@fearful",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22349,
+       "speaker": "mercury_xiaoxiao_48k@lyrical",
+       "speaker24k": "mercury_xiaoxiao_24k@lyrical",
+       "name": "小柔|抒情",
+       "demo": "总是一个人徘徊，是白天也是黑夜，是沉默也是呼唤，是残缺也是唯美。 因了与生俱来的性情，经几番尘练坎坷，终学不会卑微。 清风拂面杨柳依依，垂下婀娜枝条轻抚湖面。 几只小鸟在枝头叽叽喳喳的叫着，诉说着那年春的往事。 往事如烟随时间早已遁走，只将那情独留人间。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/336a63cd-bf96-4576-9b94-549831c04d8d.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 153,
+         "speaker": "mercury_xiaoxiao_24k@lyrical",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 22349,
+         "speaker": "mercury_xiaoxiao_48k@lyrical",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22353,
+       "speaker": "mercury_xiaoxiao_48k@serious",
+       "speaker24k": "mercury_xiaoxiao_24k@serious",
+       "name": "小柔|严肃",
+       "demo": "外交部发言人华春莹25日表示，新疆地区的棉花是世界上最好的棉花之一，不用是相关企业的损失； 有关新疆地区“强迫劳动”的指责完全是个别反华势力炮制的恶意谎言，目的是抹黑中国形象，破坏新疆安全稳定，阻遏中国发展； 给老百姓包括少数民族群众提供更多就业机会，一般正常人都会觉得是好事，可以过上越来越好的生活，但一些人认定一定是强迫劳动和暗无天日的压迫。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/8827e589-1010-4054-b58c-225c266d1ff3.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 150,
+         "speaker": "mercury_xiaoxiao_24k@serious",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 22353,
+         "speaker": "mercury_xiaoxiao_48k@serious",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 46301,
+       "speaker": "mercury_xiaoxiao_48k@whisper",
+       "speaker24k": "mercury_xiaoxiao_24k@whisper",
+       "name": "小柔|呢喃",
+       "demo": "第一次高考，我在众人都看好的情况下考砸了。 情绪也跌到了谷底。 老师问我是否复读， 当时我觉得很丢脸，沉默了很久。 老师只说了一句话。 “不管做什么决定，都不要把自己当成一个失败者。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/b93a02e8-98dc-4f5b-8d60-005884ecd795.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 46300,
+         "speaker": "mercury_xiaoxiao_24k@whisper",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 46301,
+         "speaker": "mercury_xiaoxiao_48k@whisper",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22344,
+       "speaker": "mercury_xiaoxiao_48k@newscast",
+       "speaker24k": "mercury_xiaoxiao_24k@newscast",
+       "name": "小柔|新闻",
+       "demo": "外交部发言人华春莹25日表示，新疆地区的棉花是世界上最好的棉花之一，不用是相关企业的损失； 有关新疆地区“强迫劳动”的指责，完全是个别反华势力炮制的恶意谎言，目的是抹黑中国形象，破坏新疆安全稳定，阻遏中国发展； 给老百姓包括少数民族群众提供更多就业机会，一般正常人都会觉得是好事，可以过上越来越好的生活，但一些人认定一定是强迫劳动和暗无天日的压迫。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/7c8c066f-a114-4382-a9fa-32aec3be93ec.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22344,
+         "speaker": "mercury_xiaoxiao_48k@newscast",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 139,
+         "speaker": "mercury_xiaoxiao_24k@newscast",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22345,
+       "speaker": "mercury_xiaoxiao_48k@cheerful",
+       "speaker24k": "mercury_xiaoxiao_24k@cheerful",
+       "name": "小柔|欢快",
+       "demo": "这份令人惊喜的变化我之前也没想到。 我们的项目终于有新进展啦！ 当然可以啊，大家都可喜欢你了。 能和大家在一起我好开心呀！ 我是肉食动物，最喜欢吃美食啦！",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/6f8ed6d0-5efa-4d5e-9687-f0ed78ffd4fe.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 144,
+         "speaker": "mercury_xiaoxiao_24k@cheerful",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 22345,
+         "speaker": "mercury_xiaoxiao_48k@cheerful",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 46302,
+       "speaker": "mercury_xiaoxiao_48k@friendly",
+       "speaker24k": "mercury_xiaoxiao_24k@friendly",
+       "name": "小柔|亲切",
+       "demo": "第二次看完《大鱼海棠》，我决定出发去找椿的家——神之围楼。 坐标福建，这片传承十世已存在千年的土楼便是天神的世界。这里就是与人间的交界——神之围楼。承启楼之上，椿完成了自己的成人礼。千门万户瞳瞳日，天空飞来自由的大鱼。和贵楼与如升楼中都能看到湫追随的身影。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/0202fb70-fe5d-4e8a-9f27-bf039d6e1be2.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 46302,
+         "speaker": "mercury_xiaoxiao_48k@friendly",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 46299,
+         "speaker": "mercury_xiaoxiao_24k@friendly",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22352,
+       "speaker": "mercury_xiaoxiao_48k@assistant",
+       "speaker24k": "mercury_xiaoxiao_24k@assistant",
+       "name": "小柔|助理",
+       "demo": "你好，我是你的私人助理小柔，有什么可以帮您的吗？主人，我帮你查询一下今天的天气吧，今天的天气不错啊，非常适合出外旅游呢。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/e8376511-d800-462c-bcd9-d59fc4070513.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22352,
+         "speaker": "mercury_xiaoxiao_48k@assistant",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 141,
+         "speaker": "mercury_xiaoxiao_24k@assistant",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22347,
+       "speaker": "mercury_xiaoxiao_48k@disgruntled",
+       "speaker24k": "mercury_xiaoxiao_24k@disgruntled",
+       "name": "小柔|抱怨",
+       "demo": "作为绅士的我对工业和金融的行业很不屑。 他憎恶自负的作派，而且不喜欢被称为天才。 你讨厌别人侵犯你的空间，假如对方约会会迟到你也会无法忍受的。 桌旁的两个文人见老头儿要和东方未明划拳，都一脸嫌弃的走了。 做一个啦啦队长；她总是讨厌那些骨瘦如柴的小狗儿。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/3df36c81-748e-42f8-9ff8-7ac0550b5379.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22347,
+         "speaker": "mercury_xiaoxiao_48k@disgruntled",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 148,
+         "speaker": "mercury_xiaoxiao_24k@disgruntled",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22350,
+       "speaker": "mercury_xiaoxiao_48k@affectionate",
+       "speaker24k": "mercury_xiaoxiao_24k@affectionate",
+       "name": "小柔|深情",
+       "demo": "你好，我是你的私人助理小柔，有什么可以帮您的吗？主人，我帮你查询一下今天的天气吧，今天的天气不错啊，非常适合出外旅游呢。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/2395fada-e527-4e19-bea2-aa7d2844a836.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22350,
+         "speaker": "mercury_xiaoxiao_48k@affectionate",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 151,
+         "speaker": "mercury_xiaoxiao_24k@affectionate",
+         "emotionWeight": true
+        }
+       ]
+      },
+      {
+       "speakerId": 22356,
+       "speaker": "mercury_xiaoxiao_48k@customerservice",
+       "speaker24k": "mercury_xiaoxiao_24k@customerservice",
+       "name": "小柔|客服",
+       "demo": "你好，我是您的专属客服，请问有什么需要帮忙的么？您好，我是移动客服，很高兴为您服务。先生您好，请问您还有什么需要我帮忙的么？",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/dbc645e7-4d0c-4210-bfce-dd27929d8163.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22356,
+         "speaker": "mercury_xiaoxiao_48k@customerservice",
+         "emotionWeight": true
+        },
+        {
+         "speakerId": 140,
+         "speaker": "mercury_xiaoxiao_24k@customerservice",
+         "emotionWeight": true
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": [
+      {
+       "id": 97,
+       "storeId": 4846,
+       "price": 29900,
+       "iOSPrice": 38800,
+       "originalPrice": "598",
+       "priceUnit": "month",
+       "priceDuration": 12,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 4800000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 96,
+       "storeId": 4845,
+       "price": 19900,
+       "iOSPrice": 25800,
+       "originalPrice": "398",
+       "priceUnit": "month",
+       "priceDuration": 6,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 2400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 95,
+       "storeId": 4844,
+       "price": 4900,
+       "iOSPrice": 6300,
+       "originalPrice": "98",
+       "priceUnit": "month",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 29,
+       "storeId": 129,
+       "price": 300,
+       "iOSPrice": 400,
+       "originalPrice": "9",
+       "priceUnit": "day",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": "",
+       "renewDuration": null,
+       "usable": true,
+       "count": 40000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      }
+     ],
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "0e32eaa168acc56dfa63eb107a51ed6e",
+     "speakerId": 125,
+     "realVoiceId": null,
+     "techGen": 4,
+     "name": "小柔",
+     "tags": null,
+     "speaker": "mercury_xiaoxiao_24k",
+     "quality": 48000,
+     "age": 28,
+     "code": "12",
+     "speakerDemo": null,
+     "gender": "FEMALE",
+     "voiceType": 0,
+     "vipAuth": 3,
+     "isUsable": false,
+     "headerImage": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/png/57e4c247f4508adb9c16e20adc3e8310.png",
+     "isFavourite": false,
+     "expiredAt": null,
+     "boutique": false,
+     "playCount": "10005356789",
+     "storePackageTags": "",
+     "domainSet": [
+      "情感",
+      "影视",
+      "资讯",
+      "百科"
+     ],
+     "domainIdSet": [
+      17,
+      2,
+      9,
+      10
+     ],
+     "emotionCount": 17,
+     "emotionSet": [
+      "friendly",
+      "assistant",
+      "affectionate",
+      "cheerful",
+      "angry",
+      "fearful",
+      "calm",
+      "disgruntled",
+      "chat",
+      "sad",
+      "newscast",
+      "lyrical",
+      "serious",
+      "whisper",
+      "gentle",
+      "customerservice"
+     ],
+     "mainEmotionSet": [
+      "warm",
+      "kongbu",
+      "cheerful",
+      "angry",
+      "customerservice",
+      "yanjin",
+      "sentimental"
+     ],
+     "characterCount": 2,
+     "roles": [
+      "22",
+      "21"
+     ],
+     "themes": [
+      {
+       "themeId": 20,
+       "orderBy": 790
+      }
+     ],
+     "language": "普通话",
+     "specificLanguageSet": [
+      "普通话"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 8165140,
+     "createdAt": "2020-11-09T19:06:03.000+0800",
+     "updatedAt": "2024-03-06T14:54:12.000+0800",
+     "openApi": true,
+     "needProtocol": false,
+     "apiProtocol": null,
+     "subNum": null
+    },
+    {
+     "storePackageId": null,
+     "limitTimeFree": false,
+     "transferType": null,
+     "behavior": "温柔气泡音男神，磁性撩人超苏！",
+     "demoUrl": null,
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 416,
+       "speaker": "m091_meet_24k",
+       "speaker24k": null,
+       "name": "魔天轮",
+       "demo": "水深不语人稳不言。口舌之争改变不了任何事实，唯有沉默胜过万语千言。不在别人的评价里乱了节奏，只管在自己的世界中韬光养晦是一个人最大的成熟。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/d78b688c-5503-45d4-84d9-77977cc211e2.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 416,
+         "speaker": "m091_meet_24k",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22607,
+       "speaker": "m091_meet_24k@sad",
+       "speaker24k": null,
+       "name": "魔天轮|悲伤",
+       "demo": "一年间，我们貌似经历了人间的喜怒哀乐世间沧桑。我们以前试图让这个城市察觉到我们的存在感，却发现很多事情不是你努力就会得到想要的结果。我们试图去寻找那些所谓的快乐，却又一次次的被生活击倒，仿佛这个世界早已成了行尸走肉，没有什么会存在一丝丝情感。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/55151978-a99e-4b0c-933c-4b994303c599.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22607,
+         "speaker": "m091_meet_24k@sad",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 3073,
+       "speaker": "m091_meet_24k@daxia",
+       "speaker24k": null,
+       "name": "魔天轮|大侠",
+       "demo": "这个骑马疾行的青年正是郭靖，他正在赶去救人。此时的铁木真已经被人偷袭，幸好有哲别等人保护才能一直强撑到现在。拖雷带着铁木真且战且退，想要原路返回，但是被都史带领的刺客拦住了去路。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/70d59773-45a2-4c17-8dc3-8ab6931a9a30.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 3073,
+         "speaker": "m091_meet_24k@daxia",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22606,
+       "speaker": "m091_meet_24k@angry",
+       "speaker24k": null,
+       "name": "魔天轮|生气",
+       "demo": "我不能允许他这种带有世俗偏见的挖苦。 个个心里都充满了愤怒，尤其是小兔子。 我今日就为你报仇，将这小子打个半死交到你的手中！ 既然这些人如此不识趣，那咱们跟他拼了。 从来没有任何一个人敢这么对我说话！",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/b3cf6fe7-e593-4f01-acd0-d93e0207196e.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22606,
+         "speaker": "m091_meet_24k@angry",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 3283,
+       "speaker": "m091_meet_24k@sports",
+       "speaker24k": null,
+       "name": "魔天轮|体育",
+       "demo": "中国体坛最让人心酸的瞬间。她夺得了奥运冠军，却没有同伴和观众为她庆祝，更没有国旗在身绕场一周，自己高举着双手又无奈的放下。她就是被大家称为最孤独的奥运冠军，她的名字叫王丽萍。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/b3973b34-0acb-4c9d-9472-b4aa1f906ee8.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 3283,
+         "speaker": "m091_meet_24k@sports",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22597,
+       "speaker": "m091_meet_24k@fearful",
+       "speaker24k": null,
+       "name": "魔天轮|害怕",
+       "demo": "他背后也有个不能说很像，只能说一模一样的红衣黑长直!..正一点点撩开长发，直勾勾的等着他。 想逃已经来不及了，货车飞驰而来，兄弟俩被一波带走。 伟太郎难得没死成，而千条哥也以为自己大难不死，只有群子心里清楚,他们被一股黑暗的力量盯上了。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/ecfc7add-4f12-46b7-89c6-5c1d44820fd0.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22597,
+         "speaker": "m091_meet_24k@fearful",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22605,
+       "speaker": "m091_meet_24k@lyrical",
+       "speaker24k": null,
+       "name": "魔天轮|抒情",
+       "demo": "漫步在幽静的小道，微风温柔的亲吻着大地，那沉睡已久的记忆渐渐的，清晰的浮出我的脑海。在花开花落的时节里成长，在日出日落的时段里欢呼。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/06069026-67c2-4b87-844a-52683d4e59c9.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22605,
+         "speaker": "m091_meet_24k@lyrical",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22596,
+       "speaker": "m091_meet_24k@surprise",
+       "speaker24k": null,
+       "name": "魔天轮|惊讶",
+       "demo": "天呐！这么好一部小说，竟然出自一个怨岁的小作者之手。 我辜负了老师的好意，竟然顶撞了她。 什么？这个狠心的妈妈竟然遗弃自己亲生的孩子。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/5a6079ad-4642-45cf-be3d-a20e9ffa6ae8.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22596,
+         "speaker": "m091_meet_24k@surprise",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22608,
+       "speaker": "m091_meet_24k@cheerful",
+       "speaker24k": null,
+       "name": "魔天轮|欢快",
+       "demo": "他这么一说，我的心中一阵狂喜。我能吃上这美味佳肴，顿时心情大好！那家伙总算挨揍了，他可是受很多女孩子喜欢的！我的心中充满了喜悦，此情此景仿若梦境！如果师傅知道了，想必会非常高兴。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/e6f68502-4a00-47f0-8bbe-7c249c01d15b.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22608,
+         "speaker": "m091_meet_24k@cheerful",
+         "emotionWeight": false
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": null,
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "abe4fd660279a27d5f0406bf556a0044",
+     "speakerId": 416,
+     "realVoiceId": null,
+     "techGen": 5,
+     "name": "魔天轮",
+     "tags": "热门",
+     "speaker": "m091_24k",
+     "quality": 24000,
+     "age": 28,
+     "code": "60",
+     "speakerDemo": null,
+     "gender": "MALE",
+     "voiceType": 0,
+     "vipAuth": 1,
+     "isUsable": false,
+     "headerImage": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/png/4c5e8852791d29334b10341eaa5d095e.png",
+     "isFavourite": false,
+     "expiredAt": "2023-04-27T11:25:52.000+0800",
+     "boutique": false,
+     "playCount": "300092873617",
+     "storePackageTags": null,
+     "domainSet": [
+      "体育",
+      "情感",
+      "影视",
+      "动漫"
+     ],
+     "domainIdSet": [
+      22,
+      9,
+      10,
+      15
+     ],
+     "emotionCount": 9,
+     "emotionSet": [
+      "surprise",
+      "sports",
+      "sad",
+      "lyrical",
+      "cheerful",
+      "angry",
+      "daxia",
+      "fearful"
+     ],
+     "mainEmotionSet": [
+      "surprise",
+      "warm",
+      "kongbu",
+      "cheerful",
+      "angry",
+      "passion",
+      "sentimental",
+      "others"
+     ],
+     "characterCount": 10,
+     "roles": [
+      "11",
+      "22",
+      "12",
+      "23",
+      "13",
+      "24",
+      "14",
+      "20",
+      "10",
+      "21"
+     ],
+     "themes": [
+      {
+       "themeId": 20,
+       "orderBy": 738
+      }
+     ],
+     "language": "普通话",
+     "specificLanguageSet": [
+      "普通话"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 8145669,
+     "createdAt": "2020-01-14T13:46:00.000+0800",
+     "updatedAt": "2023-01-13T12:06:53.000+0800",
+     "openApi": true,
+     "needProtocol": false,
+     "apiProtocol": "",
+     "subNum": null
+    },
+    {
+     "storePackageId": 48,
+     "limitTimeFree": false,
+     "transferType": 1,
+     "behavior": "磁性悬疑嗓，带你穿越武侠与战场！",
+     "demoUrl": "https://mobvoi-growth-public.ticwear.com/wav/moyingongfang/2021-10-15-3043027995884415001.wav",
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 17984,
+       "speaker": "manchaozn_meet_48k",
+       "speaker24k": "manchaozn_meet_24k",
+       "name": "满超ZN",
+       "demo": "传说墨家在鼎盛时期建造了一座神秘的墨家机关城，机关城位于一个千米深的地下溶洞，内有一百多个机关方阵用以捕杀外来入侵的人。 \r\n随着时代变迁，墨家逐渐没落，机关城渐渐沉寂，而它依靠着地底的熔岩，仍在永恒的运转之中。 \r\n数百年后，一个暴君锁定了墨家机关的大致方位，他在这里建起一座千人牢狱，然后抓来许多无辜的人让他们日夜挖掘。 \r\n入口初显后，暴君就将那些想要自由的囚犯们投入牢狱。他们来到第一个房间，里面有几座奇怪的雕像，每个雕像手上都有一只点燃的蜡烛。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/b25761b2-518b-4370-a35f-c7a6cd3dab65.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 4634,
+         "speaker": "manchaozn_meet_24k",
+         "emotionWeight": false
+        },
+        {
+         "speakerId": 17984,
+         "speaker": "manchaozn_meet_48k",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 8150,
+       "speaker": "manchaozn_meet_24k@xili",
+       "speaker24k": null,
+       "name": "满超ZN|犀利",
+       "demo": "第三个登场的可就厉害了，现在都找不到人跟她结婚，没办法，相亲对象看到这个宣传视频掉头就跑。卡特使用的武器名为剁刀，和上期的杀猪刀有点像。她是街头女子格斗组的第一位冠军，看卡特的眼神，我怎么感觉她有种要是裁判敢说这把刀有问题，她就会当场打死裁判，吓的锻造大师使出吃奶的力气破坏草席，生怕砍不断。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/manchaozn_lpcnet_24k@xili.wav?v=1635914003895",
+       "emotionWeight": [
+        {
+         "speakerId": 8150,
+         "speaker": "manchaozn_meet_24k@xili",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 6432,
+       "speaker": "manchaozn_meet_24k@boya",
+       "speaker24k": null,
+       "name": "满超ZN|博雅",
+       "demo": "有人说当年伪造登月是为了赢得与前苏联的太空竞争，到底是什么让全世界都怀疑登月是骗局呢？登月的疑点实在是太多了，我们听得最多的疑点就是月球上国旗是飘动的，按道理来说月球是真空环境，国旗是飘不起来的。美国曾有过解释，说在放置国旗的过程中会产生晃动，月球上没有大气阻力所以才会一直飘。还有问题就是登月照片中没有星星，月球上没有大气层，本该可以更清晰地拍到众多星星，但照片中却一个也没有。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/manchaozn_lpcnet_24k@boya.wav?v=1634271208059",
+       "emotionWeight": [
+        {
+         "speakerId": 6432,
+         "speaker": "manchaozn_meet_24k@boya",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 20805,
+       "speaker": "manchaozn_meet_24k@sumu",
+       "speaker24k": null,
+       "name": "满超ZN|肃穆",
+       "demo": "1947 年发生了一件让世界震惊的事情。在天津东北的宁河县，解放军竟然一举端掉了美军在中国华北地区最大的军火库，还打死打伤美军 21 人。让人惊讶的是，一向嚣张自傲的美军对于这份耻辱却选择了忍气吞声，让世界各国都疑惑不解。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/00f3bb34-3d4b-4e97-9973-58727916810a.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 20805,
+         "speaker": "manchaozn_meet_24k@sumu",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22300,
+       "speaker": "manchaozn_meet_24k@chat",
+       "speaker24k": null,
+       "name": "满超ZN|闲聊",
+       "demo": "王重阳和林朝英是一对神仙眷属。和这一对相比，江湖上其他的几对所谓“神仙眷属”全都差了点意思。 袁士霄和关明梅显得比较“逊”；杨过和小龙女离经叛道，显得不如王林两人“正”；郭靖和黄蓉则显得比较世俗，仙气儿不够。黄药师和冯衡这一对本来挺讨人喜欢，但是金庸后来改了书，安排黄老邪去暗恋梅超风意境大跌。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/5f2f5817-ffe4-484f-bf0e-38d6af6aeca9.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22300,
+         "speaker": "manchaozn_meet_24k@chat",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22301,
+       "speaker": "manchaozn_meet_24k@luyi",
+       "speaker24k": null,
+       "name": "满超ZN|陆一",
+       "demo": "人活一世众口难调，你沉默寡言会有人说你性格死板。你积极主动，也会有人说你爱表现。不管你多单纯，遇到复杂的人你就是有心计， 不管你多真诚，遇到多疑的人你就是虚情假意。别人眼中的你你猜不透，别人口中的话你劝不动。太在意别人的评价只会让自己寸步难行。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/d8bd36d3-c57a-4256-a3e2-593e6480808c.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22301,
+         "speaker": "manchaozn_meet_24k@luyi",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 10326,
+       "speaker": "manchaozn_meet_24k@wuxia",
+       "speaker24k": null,
+       "name": "满超ZN|武侠",
+       "demo": "正当梅超风要用华筝来练功时，马钰带着江南七怪来了，但因为他们并不是梅超风的对手，所以只能假冒全真七子的名头来吓唬梅超风。而就当郭靖想要带着华筝离开此地的时候，因为动静太大被梅超风探破身形，只见梅超风一个起跃就来到了郭靖面前，然后左手反钩拿住了郭靖的左胳膊。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/manchaozn_lpcnet_24k@wuxia.wav?v=1637765249916",
+       "emotionWeight": [
+        {
+         "speakerId": 10326,
+         "speaker": "manchaozn_meet_24k@wuxia",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22118,
+       "speaker": "manchaozn_lpcnet_24k@old",
+       "speaker24k": null,
+       "name": "满超ZN|怀旧",
+       "demo": "传说墨家在鼎盛时期，建造了一座神秘的墨家机关城，位于一个千米深的地下溶洞，内有一百多个机关方阵，用以捕杀外来入侵的人。随着时代变迁，墨家逐渐没落，机关城渐渐沉寂，而它依靠着地底的熔岩，仍在永恒的运转之中。数百年后，一个暴君锁定了墨家机关的大致方位，他在这里建起一座千人牢狱，抓来许多无辜的人让他们日夜挖掘。入口初显后，暴君让那些想要自由的囚犯们进去。他们来到的第一个房间有几座奇怪的雕像，每个雕像手上都有一只点燃的蜡烛。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/a328570a-49f4-4afa-beab-18688505ad7c.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22118,
+         "speaker": "manchaozn_lpcnet_24k@old",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22219,
+       "speaker": "manchaozn_meet_24k@xili2",
+       "speaker24k": null,
+       "name": "满超ZN|犀利旧",
+       "demo": "第三个登场的可就厉害了，现在都找不到人跟他结婚，没办法，相亲对象看到这个宣传视频掉头就跑，卡特使用的武器名为剁刀，和上期的杀猪刀有点像。她是街头女子格斗组的第一位冠军，看卡特的眼神，我怎么感觉他有种 要是是裁判敢说这把刀有问题他就会当场打死裁判，吓得锻造大师使出吃奶的力气才能破坏草席生怕砍不断。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/manchaozn_lpcnet_24k@xili.wav?v=1635914003895",
+       "emotionWeight": [
+        {
+         "speakerId": 22219,
+         "speaker": "manchaozn_meet_24k@xili2",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 21841,
+       "speaker": "manchaozn_meet_24k@qihuan",
+       "speaker24k": null,
+       "name": "满超ZN|奇幻",
+       "demo": "这是绝境长城，守夜人在这里已经驻扎了 8000 年。此时，三名守夜人奉命去长城以北寻找野人的踪迹。这本是一件很轻松的差事，但更诡异的事情被他们遇到了，他们并没有找到活着的野人。这里只有死尸，四分五裂的尸体被排成了神秘的图案，还有一个小女孩被钉死在树上。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/d1cc018d-39bc-4112-81b8-74b4ac0778ab.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 21841,
+         "speaker": "manchaozn_meet_24k@qihuan",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 4638,
+       "speaker": "manchaozn_meet_24k@daoyou",
+       "speaker24k": null,
+       "name": "满超ZN|导游",
+       "demo": "千佛山大明湖和趵突泉是济南的三大名胜，我们这次给大家讲讲趵突泉。 \r\n在西门外的桥上便看见一溪活水，清浅，鲜洁，由南向北流着。这就是由趵突泉流出来的。设若没有这泉，济南定会失去了一半的美。 \r\n泉太好了。泉池是差不多见方的，三个泉口偏西，北边便是条小溪，流向西门去。那三个大泉一年四季昼夜不停，老那么翻滚。你立在原地呆呆地看三分钟，你便会觉得大自然是多么伟大，你甚至都不敢再用正眼去看。永远那么纯洁，永远那么活泼，永远那么鲜明，永不疲乏也永不退缩，也只有大自然才有这样的力量！",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/manchaozn_lpcnet_24k@daoyou.wav?v=1631208610503",
+       "emotionWeight": [
+        {
+         "speakerId": 4638,
+         "speaker": "manchaozn_meet_24k@daoyou",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22327,
+       "speaker": "manchaozn_meet_24k@qigong",
+       "speaker24k": null,
+       "name": "满超ZN|七公",
+       "demo": "常常有读者说，聊聊杨过吧聊聊令狐冲吧，但和这些大佬相比我总是对一些小人物别有感情，我觉得他们就是我自个儿。曾经问过几位金迷觉得自己会是江湖上的谁？史航老师说，觉得自己会是“藏边五丑”被高手们拿来当沙包打。熊太行老师说，他会是司徒千钟，爱说三道四嘴上兜不住风，最后被人一怒之下碾压。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/a49de8b4-ce7f-4fae-90ca-d2698d28a543.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22327,
+         "speaker": "manchaozn_meet_24k@qigong",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 8166,
+       "speaker": "manchaozn_meet_24k@lyrical",
+       "speaker24k": null,
+       "name": "满超ZN|抒情",
+       "demo": "端起酒杯失落的在岁月流逝中与光阴干杯，叹息百年终归一梦。你可能因为某个理由而伤心难过，但你却能找个理由让自己快乐。一再的隐忍，一再的退让，却换来了盛宴上的谎言。 或许爱情真的像摩天轮，爱到深处方能体会它的旋律。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/manchaozn_lpcnet_24k@lyrical.wav?v=1635841414681",
+       "emotionWeight": [
+        {
+         "speakerId": 8166,
+         "speaker": "manchaozn_meet_24k@lyrical",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 20804,
+       "speaker": "manchaozn_meet_24k@rouqing",
+       "speaker24k": null,
+       "name": "满超ZN|柔情",
+       "demo": "被刘德华视为半生最重要的歌，只有骨灰级歌迷才知道，这首歌就是《暗里着迷》。华仔演唱会的保留曲目，还被他不经意的用在了他的各种电影里，你发现没？ \r\n“其实每次见你我也着迷，无奈你我各有角色范围”，字里行间透露着对某个人那种无言的深深的爱恋。有多少人都曾暗里着迷，有多少人不曾表露过心迹。看多了轰轰烈烈的爱情，看多了生死与共的情侣，唯有这一种从古至今卑微到泥土里。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/1ac347ae-c4de-4a9f-a790-80dfec68c62d.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 20804,
+         "speaker": "manchaozn_meet_24k@rouqing",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 21859,
+       "speaker": "manchaozn_meet_24k@haoqing",
+       "speaker24k": null,
+       "name": "满超ZN|豪情",
+       "demo": "德国队以3球的优势战胜了英格兰队，胜负既分，结局也已经确定了。英格兰和德国永恒的对抗在世界杯历史上继续延续下去，历史的篇章这一段已经写完。我们想想吧，此时此刻，在柏林，在慕尼黑，在纽伦堡，在科隆大教堂，肯定有无数的德国球迷为之欢欣鼓舞；而在伦敦，在利物浦，在曼彻斯特，在泰晤士河边的小酒馆，也有无数的英格兰球迷为之黯然神伤。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/ab1b381e-1a58-478e-b1bd-591b72ac81fc.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 21859,
+         "speaker": "manchaozn_meet_24k@haoqing",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 20346,
+       "speaker": "manchaozn_lpcnet_48k@guimi",
+       "speaker24k": "manchaozn_meet_24k@guimi",
+       "name": "满超ZN|诡秘",
+       "demo": "这个胖子的死相很惨，整个头埋在一大碗面条里，双脚被铁丝紧紧捆住，后脑勺还有一块淤青，法医拿着死者的胃告诉威廉，这是有人用枪顶着他的脑袋，逼他一直不停吃东西，吃到把胃涨破，最后内出血而死，也就是说他是被活活撑死的。这个案件让威廉非常头疼，如果一个人花这么长时间，以这样的方式去随意杀人，那显而易见，他还有其他目的。经验丰富的老黑感觉这个案子并不是单纯的仇杀案，肯定还会有后续。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/109290f2-7e0e-439c-9e30-02e537eca7a9.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 20346,
+         "speaker": "manchaozn_lpcnet_48k@guimi",
+         "emotionWeight": false
+        },
+        {
+         "speakerId": 6881,
+         "speaker": "manchaozn_meet_24k@guimi",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 22302,
+       "speaker": "manchaozn_meet_24k@danteng",
+       "speaker24k": null,
+       "name": "满超ZN|旦腾",
+       "demo": "空调的冷风象征着廉价，旋转的风扇令我晕眩。诚然手持着纸扇根本睡不着觉。我思来想去，最终决定还是去雇一位有上进心的姑娘。起初她是言辞拒绝的，于是我刻意地无意间抬起了我的胳膊，看了看劳力士上雕刻的时间，那是漫长的一分钟。我看到这位有梦想的姑娘从鄙视到惊讶再到妥协，最后变成了微笑，后来的事情就变得简单了起来，结果证明自然风是睡起来最舒服的。有钱人的快乐往往就是这么简单且枯燥。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/1a7e04f3-1442-4025-87c1-7baf0a43c1ee.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 22302,
+         "speaker": "manchaozn_meet_24k@danteng",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 20347,
+       "speaker": "manchaozn_lpcnet_48k@shudan",
+       "speaker24k": "manchaozn_meet_24k@shudan",
+       "name": "满超ZN|书单",
+       "demo": "看了这一本《黄金城》最让我印象深刻的还是“西安人”。这是一部连配角都精彩绝伦的小说，把特定时代的西安文化描述的入木三分。看这本书里有最会吵架的老太太，与别人理论时中气十足。有抠门到能让葛朗台都黯然失色的大哥，有学富五车却坚持只讲陕西话的大学教授。他们有血有肉，在土生土长的城市里，用自己的方式不断奋斗着。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/916ffec7-51bb-4ec0-8321-163dbcf1694b.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 6091,
+         "speaker": "manchaozn_meet_24k@shudan",
+         "emotionWeight": false
+        },
+        {
+         "speakerId": 20347,
+         "speaker": "manchaozn_lpcnet_48k@shudan",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 6431,
+       "speaker": "manchaozn_meet_24k@jilupian",
+       "speaker24k": null,
+       "name": "满超ZN|纪实",
+       "demo": "群体生活意味着更多的狮子要参与捕杀猎物，这次是一头疣猪，它们对狮子提供的食物并不多，狮群里负责养家糊口的是雌狮它们经常要靠团队合作来完成捕猎。两头雌狮的前行战术能切断猎物逃生路线。这些疣猪的视力不是很好，它们经常会跑进狮群的地盘。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/manchaozn_lpcnet_24k@jilupian.wav?v=1634206905354",
+       "emotionWeight": [
+        {
+         "speakerId": 6431,
+         "speaker": "manchaozn_meet_24k@jilupian",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 6433,
+       "speaker": "manchaozn_meet_24k@shusheng",
+       "speaker24k": null,
+       "name": "满超ZN|书生",
+       "demo": "很多人的印象里皮卡丘的尾巴后面是黑色的，但其实并没有黑色的尾巴，还有很多人以为米老鼠穿的是红色的背带裤，但其实只是穿了个短裤。你是不是认为人的心脏在胸的左边？错啦，是在正中间，不过是心脏的尖尖朝左罢了。这种集体的记忆偏差被称为曼德拉效应，这个效应的解释有很多，有人说是平行宇宙的时空交错，还有说是有人穿越回来改变了历史，但目前最科学的解释就是单纯的群体记忆错误。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/manchaozn_lpcnet_24k@shusheng.wav?v=1634271648709",
+       "emotionWeight": [
+        {
+         "speakerId": 6433,
+         "speaker": "manchaozn_meet_24k@shusheng",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 20349,
+       "speaker": "manchaozn_lpcnet_48k@kongbu",
+       "speaker24k": "manchaozn_meet_24k@kongbu",
+       "name": "满超ZN|恐怖",
+       "demo": "咣当一声，太平间的大铁门打开了，两位美女此时所在的杏林医院被誉为台湾省第一灵异境地。她们的导游是位白胡子老道士，开口就让美女们躺进眼前的冰柜。这可不是什么特殊癖好，而是旅行团新推的体验服务。在完成一系列诡异法事后，可以看见死去的人。活人本身看不见灵魂，除非躺进去吸收足够的阴气。两位妹子怕得要死，但还是硬着头皮地答应。这里阴气太重了，导游助理阿伟劝她们算了，可金姐执念很深，她一定要见到死去的丈夫。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/be1a83fb-0fa3-461d-83fb-8c39e4c36b4a.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 6880,
+         "speaker": "manchaozn_meet_24k@kongbu",
+         "emotionWeight": false
+        },
+        {
+         "speakerId": 20349,
+         "speaker": "manchaozn_lpcnet_48k@kongbu",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 20802,
+       "speaker": "manchaozn_meet_24k@newscast",
+       "speaker24k": null,
+       "name": "满超ZN|新闻",
+       "demo": "国家航天局副局长、探月工程副总指挥表示， 首次火星探测任务“天问一号”正在“奔火”的征程;小行星探测、火星取样返回、木星系探测等工程任务也将按计划陆续实施。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/2019fb88-3319-400a-9d3a-5e422fcff1c6.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 20802,
+         "speaker": "manchaozn_meet_24k@newscast",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 21861,
+       "speaker": "manchaozn_meet_24k@shizheng",
+       "speaker24k": null,
+       "name": "满超ZN|时政",
+       "demo": "据教育部基础教育司司长吕玉刚介绍，国家中小学智慧教育平台于 3 月 1 号试运行。该平台在原国家中小学网络云平台基础上改版升级，在原有专题教育和课程教学两个资源板块的基础上，新增加了课后服务、教师研修、家庭教育和教改实践经验等四个板块，共有 36 个二级项目，现有资源总量达到 28,052 ，新增资源 17,300 ，增加了 1.6 倍。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/f4183d55-4ab1-4f56-a07b-202c565a438d.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 21861,
+         "speaker": "manchaozn_meet_24k@shizheng",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 5286,
+       "speaker": "manchaozn_lpcnet_24k@classic",
+       "speaker24k": null,
+       "name": "满超ZN|经典",
+       "demo": "传说墨家在鼎盛时期，建造了一座神秘的墨家机关城，位于一个千米深的地下溶洞，内有一百多个机关方阵，用以捕杀外来入侵的人。随着时代变迁，墨家逐渐没落，机关城渐渐沉寂，而它依靠着地底的熔岩，仍在永恒的运转之中。数百年后，一个暴君锁定了墨家机关的大致方位，他在这里建起一座千人牢狱，抓来许多无辜的人让他们日夜挖掘。入口初显后，暴君让那些想要自由的囚犯们进去。他们来到的第一个房间有几座奇怪的雕像，每个雕像手上都有一只点燃的蜡烛。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/manchaozn_lpcnet_24k@classic.wav?v=1632454779360",
+       "emotionWeight": [
+        {
+         "speakerId": 5286,
+         "speaker": "manchaozn_lpcnet_24k@classic",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 20351,
+       "speaker": "manchaozn_lpcnet_48k@passion",
+       "speaker24k": "manchaozn_meet_24k@passion",
+       "name": "满超ZN|激情",
+       "demo": "整个人宛如流星赶月一般朝着洛星尘疾飞而至。虽然他的速度不可能和敏之一族相比，但在奋力前飞时，洛星尘却清晰的感觉到面前的雪清河突然变得不真实了，他身体周围的空间似乎都在轻微的扭曲着，以至于自己的精神力都无法锁定他准确的位置。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/a953ea24-04b2-4197-a7a0-1650953b0de0.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 20351,
+         "speaker": "manchaozn_lpcnet_48k@passion",
+         "emotionWeight": false
+        },
+        {
+         "speakerId": 4636,
+         "speaker": "manchaozn_meet_24k@passion",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 20341,
+       "speaker": "manchaozn_lpcnet_48k@chenwen",
+       "speaker24k": "manchaozn_meet_24k@chenwen",
+       "name": "满超ZN|沉稳",
+       "demo": "刚从温暖的室内走出户外时，人们并不会立刻感到寒冷，然而在接下来的几分钟里，暴露在外的脸部皮肤就会率先感到一阵刺痛，然后是耳朵开始变得麻木，寒冷的空气还会穿透手套，手指会变得不听使唤。大约暴露在户外15分钟后，无论一个人穿着多厚的衣服，全身都会开始感到疼痛，严重些的还会冻伤甚至是死亡。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/a18dc6ea-0328-4957-a1cd-02106a38e295.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 20341,
+         "speaker": "manchaozn_lpcnet_48k@chenwen",
+         "emotionWeight": false
+        },
+        {
+         "speakerId": 8149,
+         "speaker": "manchaozn_meet_24k@chenwen",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 10327,
+       "speaker": "manchaozn_meet_24k@qingliang",
+       "speaker24k": null,
+       "name": "满超ZN|清亮",
+       "demo": "远离城市喧嚣的丛林深处，有一位少女以山为伴，过着无忧无虑的独居生活。没错，这正是我们的主角美丽姐，年纪虽小却已经展现出异于常人的力量。这时有一辆印着“回收”字样的汽车驶来，打破了原有的宁静，车上走下来一个梳着马尾辫的潮流女孩，从口袋拿出了一个类似雷达的东西。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/manchaozn_lpcnet_24k@qingliang.wav?v=1637661737126",
+       "emotionWeight": [
+        {
+         "speakerId": 10327,
+         "speaker": "manchaozn_meet_24k@qingliang",
+         "emotionWeight": false
+        }
+       ]
+      },
+      {
+       "speakerId": 20350,
+       "speaker": "manchaozn_lpcnet_48k@wenqing",
+       "speaker24k": "manchaozn_meet_24k@wenqing",
+       "name": "满超ZN|温情",
+       "demo": "一场跨越十年的“捉奸”，主角是潘和小琴， 他们是高中同桌，也是最好的朋友，每天形影不离，能够彼此交心。 他们对彼此都有感觉，但谁都没有先提，他们第一次说到“爱”，是在第一次捉奸的路上。 今天早上，小琴的父亲要出差，出发前亲自开车送上学， 小琴想吃螃蟹，父亲出差的地方盛产海鲜，她让父亲回来的时候多买一些， 告别过后，小琴进了校园，可一转身，她就收起了笑容，马上狂奔然后跨过围墙， 潘早早的等在这里，他们看见父亲的车经过，赶紧跟了上去。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/96f828f7-e998-4b30-b64b-4d0d3caee4fc.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 20350,
+         "speaker": "manchaozn_lpcnet_48k@wenqing",
+         "emotionWeight": false
+        },
+        {
+         "speakerId": 4635,
+         "speaker": "manchaozn_meet_24k@wenqing",
+         "emotionWeight": false
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": [
+      {
+       "id": 97,
+       "storeId": 4870,
+       "price": 29900,
+       "iOSPrice": 38800,
+       "originalPrice": "598",
+       "priceUnit": "month",
+       "priceDuration": 12,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 4800000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 96,
+       "storeId": 4869,
+       "price": 19900,
+       "iOSPrice": 25800,
+       "originalPrice": "398",
+       "priceUnit": "month",
+       "priceDuration": 6,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 2400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 95,
+       "storeId": 4868,
+       "price": 4900,
+       "iOSPrice": 6300,
+       "originalPrice": "98",
+       "priceUnit": "month",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": null,
+       "renewDuration": null,
+       "usable": true,
+       "count": 400000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      },
+      {
+       "id": 29,
+       "storeId": 202,
+       "price": 300,
+       "iOSPrice": 400,
+       "originalPrice": "9",
+       "priceUnit": "day",
+       "priceDuration": 1,
+       "status": 1,
+       "renewUnit": "",
+       "renewDuration": null,
+       "usable": true,
+       "count": 40000,
+       "canReceiveMagicBeanNum": null,
+       "iosCanReceiveMagicBeanNum": null
+      }
+     ],
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "793f6abdcdd52f9510c88c0e1685d79c",
+     "speakerId": 4634,
+     "realVoiceId": null,
+     "techGen": 5,
+     "name": "满超ZN",
+     "tags": "大咖",
+     "speaker": "manchaozn_24k",
+     "quality": 48000,
+     "age": 28,
+     "code": "1",
+     "speakerDemo": null,
+     "gender": "MALE",
+     "voiceType": 0,
+     "vipAuth": 3,
+     "isUsable": false,
+     "headerImage": "https://mobvoi-growth-public.ticwear.com/image/moyingongfang/2023-10-09-7495054550837813516.jpeg",
+     "isFavourite": false,
+     "expiredAt": null,
+     "boutique": false,
+     "playCount": "372837628172",
+     "storePackageTags": null,
+     "domainSet": [
+      "情感",
+      "书单",
+      "名人",
+      "影视",
+      "纪录片",
+      "百科",
+      "小说"
+     ],
+     "domainIdSet": [
+      17,
+      4,
+      5,
+      9,
+      10,
+      26,
+      30
+     ],
+     "emotionCount": 28,
+     "emotionSet": [
+      "danteng",
+      "xili2",
+      "chenwen",
+      "wenqing",
+      "kongbu",
+      "xili",
+      "lyrical",
+      "passion",
+      "qihuan",
+      "daoyou",
+      "old",
+      "qingliang",
+      "luyi",
+      "wuxia",
+      "qigong",
+      "shusheng",
+      "classic",
+      "guimi",
+      "jilupian",
+      "chat",
+      "haoqing",
+      "newscast",
+      "shizheng",
+      "boya",
+      "shudan",
+      "sumu",
+      "rouqing"
+     ],
+     "mainEmotionSet": [
+      "daoyou",
+      "warm",
+      "original",
+      "kongbu",
+      "dushu",
+      "gaoxiao",
+      "cheerful",
+      "daqi",
+      "customerservice",
+      "yanjin",
+      "passion",
+      "ruya"
+     ],
+     "characterCount": 2,
+     "roles": [
+      "12",
+      "13"
+     ],
+     "themes": [
+      {
+       "themeId": 20,
+       "orderBy": 804
+      },
+      {
+       "themeId": 24,
+       "orderBy": 62
+      }
+     ],
+     "language": "普通话",
+     "specificLanguageSet": [
+      "普通话"
+     ],
+     "isPackage": false,
+     "protocol": "特定发音人使用须知：\n\n为满足广大用户对多样性发音人的需求，魔音工坊始终致力于为平台引进优质发音人合作方。同时，我们也尊重发音人本人的各项权益。由于发音人【满超ZN】的IP授权限制及相关法律法规的约束，特针对该发音人的权益保障条件作出如下声明：\n\n该发音人禁止用于以下用途的音频合成：\n1. 违法违规类\n（说明：严禁用于与政治、暴力、黄色、邪教、赌博、毒有关的音频；杜绝用于人身攻击或攻击性言语的音频；禁止用于谩骂、侮辱、挑衅等音频；不得用于其他违反法律、行政法规的音频）\n\n2. 广告类\n（举例：为指定品牌做代言或发生商业行为，描述特定产品的功能用途等）\n\n3. 有声书类\n（举例：短中长篇小说、网文等文学类作品）\n\n为营造良好的音频生产环境，打造优质的声音平台，我们诚邀各位用户与魔音工坊共同遵守该声明内容。如用户将该发音人合成的音频用于上述范围内的用途，对发音人所带来的名誉损失及经济损失等责任由用户个人承担。",
+     "composeCount": 8144315,
+     "createdAt": "2021-09-08T14:46:12.000+0800",
+     "updatedAt": "2022-09-09T01:51:07.000+0800",
+     "openApi": true,
+     "needProtocol": true,
+     "apiProtocol": "<div style=\"--base-company-color:#3583fb; --base-company-active-color:rgba(44,123,255,0.1); --blue-btn-hover-bg-color:rgba(44,123,255,0.8); --default-color:#333; --default-border-color:#999; --default-hover-border-color:#333; --default-hover-bg-color:rgba(0,0,0,0.1); --success-color:#78cf22; --success-border-color:#78cf22; --success-hover-bg-color:rgba(120,207,34,0.8); --danger-color:#df4747; --danger-border-color:#df4747; --danger-hover-bg-color:rgba(223,71,71,0.8); --tool-green-color:#34a852; --tool-green-border-color:#2da94f; --tool-green-bg-color:#eff8f2; --tool-green-hover-bg-color:#c2e4cb; --word-green-hover-bg-color:rgba(52,168,82,0.15); --tool-cyan-color:#00cee3; --tool-cyan-border-color:#00cee3; --tool-cyan-bg-color:#ebfbfd; --tool-cyan-hover-bg-color:#b2f0f6; --word-cyan-hover-bg-color:rgba(0,206,227,0.15); --tool-blue-color:#3583fb; --tool-blue-border-color:#3583fb; --tool-blue-bg-color:#edf6ff; --tool-blue-hover-bg-color:#c1d9fd; --tool-orange-color:#f57d19; --tool-orange-border-color:#f57d19; --tool-orange-bg-color:#fff5ed; --tool-orange-hover-bg-color:#fcd8ba; --tool-purple-color:#9958f4; --tool-purple-border-color:#9958f4; --tool-purple-bg-color:#f7f2ff; --tool-purple-hover-bg-color:#e0ccfb; --word-purple-hover-bg-color:#caa8f8; --tool-yellow-color:#f6b601; --tool-red-color:#e02020; --tool-red-border-color:#e02020; --tool-red-bg-color:#feebef; --tool-red-hover-bg-color:#f6bcbc; --tool-gray-border-color:#e5e5e5; --tool-gray-hover-bg-color:#f4f4f4; --word-gray-hover-bg-color:#f4f4f4; --border-radius-s:4px; --border-radius-m:6px; --border-radius-l:8px; --tool-tag-column-padding:4px; -webkit-tap-highlight-color: transparent; outline: none; font-family: HarmonyOS_Sans_SC; box-sizing: content-box; color: rgb(96, 98, 102); font-size: 14px; margin-bottom: 6px;\">特定发音人使用须知：</div><div style=\"--base-company-color:#3583fb; --base-company-active-color:rgba(44,123,255,0.1); --blue-btn-hover-bg-color:rgba(44,123,255,0.8); --default-color:#333; --default-border-color:#999; --default-hover-border-color:#333; --default-hover-bg-color:rgba(0,0,0,0.1); --success-color:#78cf22; --success-border-color:#78cf22; --success-hover-bg-color:rgba(120,207,34,0.8); --danger-color:#df4747; --danger-border-color:#df4747; --danger-hover-bg-color:rgba(223,71,71,0.8); --tool-green-color:#34a852; --tool-green-border-color:#2da94f; --tool-green-bg-color:#eff8f2; --tool-green-hover-bg-color:#c2e4cb; --word-green-hover-bg-color:rgba(52,168,82,0.15); --tool-cyan-color:#00cee3; --tool-cyan-border-color:#00cee3; --tool-cyan-bg-color:#ebfbfd; --tool-cyan-hover-bg-color:#b2f0f6; --word-cyan-hover-bg-color:rgba(0,206,227,0.15); --tool-blue-color:#3583fb; --tool-blue-border-color:#3583fb; --tool-blue-bg-color:#edf6ff; --tool-blue-hover-bg-color:#c1d9fd; --tool-orange-color:#f57d19; --tool-orange-border-color:#f57d19; --tool-orange-bg-color:#fff5ed; --tool-orange-hover-bg-color:#fcd8ba; --tool-purple-color:#9958f4; --tool-purple-border-color:#9958f4; --tool-purple-bg-color:#f7f2ff; --tool-purple-hover-bg-color:#e0ccfb; --word-purple-hover-bg-color:#caa8f8; --tool-yellow-color:#f6b601; --tool-red-color:#e02020; --tool-red-border-color:#e02020; --tool-red-bg-color:#feebef; --tool-red-hover-bg-color:#f6bcbc; --tool-gray-border-color:#e5e5e5; --tool-gray-hover-bg-color:#f4f4f4; --word-gray-hover-bg-color:#f4f4f4; --border-radius-s:4px; --border-radius-m:6px; --border-radius-l:8px; --tool-tag-column-padding:4px; -webkit-tap-highlight-color: transparent; outline: none; font-family: HarmonyOS_Sans_SC; box-sizing: content-box; color: rgb(96, 98, 102); font-size: 14px; margin-bottom: 6px;\"></div><div style=\"--base-company-color:#3583fb; --base-company-active-color:rgba(44,123,255,0.1); --blue-btn-hover-bg-color:rgba(44,123,255,0.8); --default-color:#333; --default-border-color:#999; --default-hover-border-color:#333; --default-hover-bg-color:rgba(0,0,0,0.1); --success-color:#78cf22; --success-border-color:#78cf22; --success-hover-bg-color:rgba(120,207,34,0.8); --danger-color:#df4747; --danger-border-color:#df4747; --danger-hover-bg-color:rgba(223,71,71,0.8); --tool-green-color:#34a852; --tool-green-border-color:#2da94f; --tool-green-bg-color:#eff8f2; --tool-green-hover-bg-color:#c2e4cb; --word-green-hover-bg-color:rgba(52,168,82,0.15); --tool-cyan-color:#00cee3; --tool-cyan-border-color:#00cee3; --tool-cyan-bg-color:#ebfbfd; --tool-cyan-hover-bg-color:#b2f0f6; --word-cyan-hover-bg-color:rgba(0,206,227,0.15); --tool-blue-color:#3583fb; --tool-blue-border-color:#3583fb; --tool-blue-bg-color:#edf6ff; --tool-blue-hover-bg-color:#c1d9fd; --tool-orange-color:#f57d19; --tool-orange-border-color:#f57d19; --tool-orange-bg-color:#fff5ed; --tool-orange-hover-bg-color:#fcd8ba; --tool-purple-color:#9958f4; --tool-purple-border-color:#9958f4; --tool-purple-bg-color:#f7f2ff; --tool-purple-hover-bg-color:#e0ccfb; --word-purple-hover-bg-color:#caa8f8; --tool-yellow-color:#f6b601; --tool-red-color:#e02020; --tool-red-border-color:#e02020; --tool-red-bg-color:#feebef; --tool-red-hover-bg-color:#f6bcbc; --tool-gray-border-color:#e5e5e5; --tool-gray-hover-bg-color:#f4f4f4; --word-gray-hover-bg-color:#f4f4f4; --border-radius-s:4px; --border-radius-m:6px; --border-radius-l:8px; --tool-tag-column-padding:4px; -webkit-tap-highlight-color: transparent; outline: none; font-family: HarmonyOS_Sans_SC; box-sizing: content-box; color: rgb(96, 98, 102); font-size: 14px; margin-bottom: 6px;\">为满足广大用户对多样性发音人的需求，魔音工坊始终致力于为平台引进优质发音人合作方。同时，我们也尊重发音人本人的各项权益。由于发音人【满超ZN】的IP授权限制及相关法律法规的约束，特针对该发音人的权益保障条件作出如下声明：</div><div style=\"--base-company-color:#3583fb; --base-company-active-color:rgba(44,123,255,0.1); --blue-btn-hover-bg-color:rgba(44,123,255,0.8); --default-color:#333; --default-border-color:#999; --default-hover-border-color:#333; --default-hover-bg-color:rgba(0,0,0,0.1); --success-color:#78cf22; --success-border-color:#78cf22; --success-hover-bg-color:rgba(120,207,34,0.8); --danger-color:#df4747; --danger-border-color:#df4747; --danger-hover-bg-color:rgba(223,71,71,0.8); --tool-green-color:#34a852; --tool-green-border-color:#2da94f; --tool-green-bg-color:#eff8f2; --tool-green-hover-bg-color:#c2e4cb; --word-green-hover-bg-color:rgba(52,168,82,0.15); --tool-cyan-color:#00cee3; --tool-cyan-border-color:#00cee3; --tool-cyan-bg-color:#ebfbfd; --tool-cyan-hover-bg-color:#b2f0f6; --word-cyan-hover-bg-color:rgba(0,206,227,0.15); --tool-blue-color:#3583fb; --tool-blue-border-color:#3583fb; --tool-blue-bg-color:#edf6ff; --tool-blue-hover-bg-color:#c1d9fd; --tool-orange-color:#f57d19; --tool-orange-border-color:#f57d19; --tool-orange-bg-color:#fff5ed; --tool-orange-hover-bg-color:#fcd8ba; --tool-purple-color:#9958f4; --tool-purple-border-color:#9958f4; --tool-purple-bg-color:#f7f2ff; --tool-purple-hover-bg-color:#e0ccfb; --word-purple-hover-bg-color:#caa8f8; --tool-yellow-color:#f6b601; --tool-red-color:#e02020; --tool-red-border-color:#e02020; --tool-red-bg-color:#feebef; --tool-red-hover-bg-color:#f6bcbc; --tool-gray-border-color:#e5e5e5; --tool-gray-hover-bg-color:#f4f4f4; --word-gray-hover-bg-color:#f4f4f4; --border-radius-s:4px; --border-radius-m:6px; --border-radius-l:8px; --tool-tag-column-padding:4px; -webkit-tap-highlight-color: transparent; outline: none; font-family: HarmonyOS_Sans_SC; box-sizing: content-box; color: rgb(96, 98, 102); font-size: 14px; margin-bottom: 6px;\"></div><div style=\"--base-company-color:#3583fb; --base-company-active-color:rgba(44,123,255,0.1); --blue-btn-hover-bg-color:rgba(44,123,255,0.8); --default-color:#333; --default-border-color:#999; --default-hover-border-color:#333; --default-hover-bg-color:rgba(0,0,0,0.1); --success-color:#78cf22; --success-border-color:#78cf22; --success-hover-bg-color:rgba(120,207,34,0.8); --danger-color:#df4747; --danger-border-color:#df4747; --danger-hover-bg-color:rgba(223,71,71,0.8); --tool-green-color:#34a852; --tool-green-border-color:#2da94f; --tool-green-bg-color:#eff8f2; --tool-green-hover-bg-color:#c2e4cb; --word-green-hover-bg-color:rgba(52,168,82,0.15); --tool-cyan-color:#00cee3; --tool-cyan-border-color:#00cee3; --tool-cyan-bg-color:#ebfbfd; --tool-cyan-hover-bg-color:#b2f0f6; --word-cyan-hover-bg-color:rgba(0,206,227,0.15); --tool-blue-color:#3583fb; --tool-blue-border-color:#3583fb; --tool-blue-bg-color:#edf6ff; --tool-blue-hover-bg-color:#c1d9fd; --tool-orange-color:#f57d19; --tool-orange-border-color:#f57d19; --tool-orange-bg-color:#fff5ed; --tool-orange-hover-bg-color:#fcd8ba; --tool-purple-color:#9958f4; --tool-purple-border-color:#9958f4; --tool-purple-bg-color:#f7f2ff; --tool-purple-hover-bg-color:#e0ccfb; --word-purple-hover-bg-color:#caa8f8; --tool-yellow-color:#f6b601; --tool-red-color:#e02020; --tool-red-border-color:#e02020; --tool-red-bg-color:#feebef; --tool-red-hover-bg-color:#f6bcbc; --tool-gray-border-color:#e5e5e5; --tool-gray-hover-bg-color:#f4f4f4; --word-gray-hover-bg-color:#f4f4f4; --border-radius-s:4px; --border-radius-m:6px; --border-radius-l:8px; --tool-tag-column-padding:4px; -webkit-tap-highlight-color: transparent; outline: none; font-family: HarmonyOS_Sans_SC; box-sizing: content-box; color: rgb(96, 98, 102); font-size: 14px; margin-bottom: 6px;\">该发音人禁止用于以下用途的音频合成：</div><div style=\"--base-company-color:#3583fb; --base-company-active-color:rgba(44,123,255,0.1); --blue-btn-hover-bg-color:rgba(44,123,255,0.8); --default-color:#333; --default-border-color:#999; --default-hover-border-color:#333; --default-hover-bg-color:rgba(0,0,0,0.1); --success-color:#78cf22; --success-border-color:#78cf22; --success-hover-bg-color:rgba(120,207,34,0.8); --danger-color:#df4747; --danger-border-color:#df4747; --danger-hover-bg-color:rgba(223,71,71,0.8); --tool-green-color:#34a852; --tool-green-border-color:#2da94f; --tool-green-bg-color:#eff8f2; --tool-green-hover-bg-color:#c2e4cb; --word-green-hover-bg-color:rgba(52,168,82,0.15); --tool-cyan-color:#00cee3; --tool-cyan-border-color:#00cee3; --tool-cyan-bg-color:#ebfbfd; --tool-cyan-hover-bg-color:#b2f0f6; --word-cyan-hover-bg-color:rgba(0,206,227,0.15); --tool-blue-color:#3583fb; --tool-blue-border-color:#3583fb; --tool-blue-bg-color:#edf6ff; --tool-blue-hover-bg-color:#c1d9fd; --tool-orange-color:#f57d19; --tool-orange-border-color:#f57d19; --tool-orange-bg-color:#fff5ed; --tool-orange-hover-bg-color:#fcd8ba; --tool-purple-color:#9958f4; --tool-purple-border-color:#9958f4; --tool-purple-bg-color:#f7f2ff; --tool-purple-hover-bg-color:#e0ccfb; --word-purple-hover-bg-color:#caa8f8; --tool-yellow-color:#f6b601; --tool-red-color:#e02020; --tool-red-border-color:#e02020; --tool-red-bg-color:#feebef; --tool-red-hover-bg-color:#f6bcbc; --tool-gray-border-color:#e5e5e5; --tool-gray-hover-bg-color:#f4f4f4; --word-gray-hover-bg-color:#f4f4f4; --border-radius-s:4px; --border-radius-m:6px; --border-radius-l:8px; --tool-tag-column-padding:4px; -webkit-tap-highlight-color: transparent; outline: none; font-family: HarmonyOS_Sans_SC; box-sizing: content-box; color: rgb(96, 98, 102); font-size: 14px; margin-bottom: 6px;\">1. 违法违规类</div><div style=\"--base-company-color:#3583fb; --base-company-active-color:rgba(44,123,255,0.1); --blue-btn-hover-bg-color:rgba(44,123,255,0.8); --default-color:#333; --default-border-color:#999; --default-hover-border-color:#333; --default-hover-bg-color:rgba(0,0,0,0.1); --success-color:#78cf22; --success-border-color:#78cf22; --success-hover-bg-color:rgba(120,207,34,0.8); --danger-color:#df4747; --danger-border-color:#df4747; --danger-hover-bg-color:rgba(223,71,71,0.8); --tool-green-color:#34a852; --tool-green-border-color:#2da94f; --tool-green-bg-color:#eff8f2; --tool-green-hover-bg-color:#c2e4cb; --word-green-hover-bg-color:rgba(52,168,82,0.15); --tool-cyan-color:#00cee3; --tool-cyan-border-color:#00cee3; --tool-cyan-bg-color:#ebfbfd; --tool-cyan-hover-bg-color:#b2f0f6; --word-cyan-hover-bg-color:rgba(0,206,227,0.15); --tool-blue-color:#3583fb; --tool-blue-border-color:#3583fb; --tool-blue-bg-color:#edf6ff; --tool-blue-hover-bg-color:#c1d9fd; --tool-orange-color:#f57d19; --tool-orange-border-color:#f57d19; --tool-orange-bg-color:#fff5ed; --tool-orange-hover-bg-color:#fcd8ba; --tool-purple-color:#9958f4; --tool-purple-border-color:#9958f4; --tool-purple-bg-color:#f7f2ff; --tool-purple-hover-bg-color:#e0ccfb; --word-purple-hover-bg-color:#caa8f8; --tool-yellow-color:#f6b601; --tool-red-color:#e02020; --tool-red-border-color:#e02020; --tool-red-bg-color:#feebef; --tool-red-hover-bg-color:#f6bcbc; --tool-gray-border-color:#e5e5e5; --tool-gray-hover-bg-color:#f4f4f4; --word-gray-hover-bg-color:#f4f4f4; --border-radius-s:4px; --border-radius-m:6px; --border-radius-l:8px; --tool-tag-column-padding:4px; -webkit-tap-highlight-color: transparent; outline: none; font-family: HarmonyOS_Sans_SC; box-sizing: content-box; color: rgb(96, 98, 102); font-size: 14px; margin-bottom: 6px;\">（说明：严禁用于与政治、暴力、黄色、邪教、赌博、毒有关的音频；杜绝用于人身攻击或攻击性言语的音频；禁止用于谩骂、侮辱、挑衅等音频；不得用于其他违反法律、行政法规的音频）</div><div style=\"--base-company-color:#3583fb; --base-company-active-color:rgba(44,123,255,0.1); --blue-btn-hover-bg-color:rgba(44,123,255,0.8); --default-color:#333; --default-border-color:#999; --default-hover-border-color:#333; --default-hover-bg-color:rgba(0,0,0,0.1); --success-color:#78cf22; --success-border-color:#78cf22; --success-hover-bg-color:rgba(120,207,34,0.8); --danger-color:#df4747; --danger-border-color:#df4747; --danger-hover-bg-color:rgba(223,71,71,0.8); --tool-green-color:#34a852; --tool-green-border-color:#2da94f; --tool-green-bg-color:#eff8f2; --tool-green-hover-bg-color:#c2e4cb; --word-green-hover-bg-color:rgba(52,168,82,0.15); --tool-cyan-color:#00cee3; --tool-cyan-border-color:#00cee3; --tool-cyan-bg-color:#ebfbfd; --tool-cyan-hover-bg-color:#b2f0f6; --word-cyan-hover-bg-color:rgba(0,206,227,0.15); --tool-blue-color:#3583fb; --tool-blue-border-color:#3583fb; --tool-blue-bg-color:#edf6ff; --tool-blue-hover-bg-color:#c1d9fd; --tool-orange-color:#f57d19; --tool-orange-border-color:#f57d19; --tool-orange-bg-color:#fff5ed; --tool-orange-hover-bg-color:#fcd8ba; --tool-purple-color:#9958f4; --tool-purple-border-color:#9958f4; --tool-purple-bg-color:#f7f2ff; --tool-purple-hover-bg-color:#e0ccfb; --word-purple-hover-bg-color:#caa8f8; --tool-yellow-color:#f6b601; --tool-red-color:#e02020; --tool-red-border-color:#e02020; --tool-red-bg-color:#feebef; --tool-red-hover-bg-color:#f6bcbc; --tool-gray-border-color:#e5e5e5; --tool-gray-hover-bg-color:#f4f4f4; --word-gray-hover-bg-color:#f4f4f4; --border-radius-s:4px; --border-radius-m:6px; --border-radius-l:8px; --tool-tag-column-padding:4px; -webkit-tap-highlight-color: transparent; outline: none; font-family: HarmonyOS_Sans_SC; box-sizing: content-box; color: rgb(96, 98, 102); font-size: 14px; margin-bottom: 6px;\"></div><div style=\"--base-company-color:#3583fb; --base-company-active-color:rgba(44,123,255,0.1); --blue-btn-hover-bg-color:rgba(44,123,255,0.8); --default-color:#333; --default-border-color:#999; --default-hover-border-color:#333; --default-hover-bg-color:rgba(0,0,0,0.1); --success-color:#78cf22; --success-border-color:#78cf22; --success-hover-bg-color:rgba(120,207,34,0.8); --danger-color:#df4747; --danger-border-color:#df4747; --danger-hover-bg-color:rgba(223,71,71,0.8); --tool-green-color:#34a852; --tool-green-border-color:#2da94f; --tool-green-bg-color:#eff8f2; --tool-green-hover-bg-color:#c2e4cb; --word-green-hover-bg-color:rgba(52,168,82,0.15); --tool-cyan-color:#00cee3; --tool-cyan-border-color:#00cee3; --tool-cyan-bg-color:#ebfbfd; --tool-cyan-hover-bg-color:#b2f0f6; --word-cyan-hover-bg-color:rgba(0,206,227,0.15); --tool-blue-color:#3583fb; --tool-blue-border-color:#3583fb; --tool-blue-bg-color:#edf6ff; --tool-blue-hover-bg-color:#c1d9fd; --tool-orange-color:#f57d19; --tool-orange-border-color:#f57d19; --tool-orange-bg-color:#fff5ed; --tool-orange-hover-bg-color:#fcd8ba; --tool-purple-color:#9958f4; --tool-purple-border-color:#9958f4; --tool-purple-bg-color:#f7f2ff; --tool-purple-hover-bg-color:#e0ccfb; --word-purple-hover-bg-color:#caa8f8; --tool-yellow-color:#f6b601; --tool-red-color:#e02020; --tool-red-border-color:#e02020; --tool-red-bg-color:#feebef; --tool-red-hover-bg-color:#f6bcbc; --tool-gray-border-color:#e5e5e5; --tool-gray-hover-bg-color:#f4f4f4; --word-gray-hover-bg-color:#f4f4f4; --border-radius-s:4px; --border-radius-m:6px; --border-radius-l:8px; --tool-tag-column-padding:4px; -webkit-tap-highlight-color: transparent; outline: none; font-family: HarmonyOS_Sans_SC; box-sizing: content-box; color: rgb(96, 98, 102); font-size: 14px; margin-bottom: 6px;\">2. 广告类</div><div style=\"--base-company-color:#3583fb; --base-company-active-color:rgba(44,123,255,0.1); --blue-btn-hover-bg-color:rgba(44,123,255,0.8); --default-color:#333; --default-border-color:#999; --default-hover-border-color:#333; --default-hover-bg-color:rgba(0,0,0,0.1); --success-color:#78cf22; --success-border-color:#78cf22; --success-hover-bg-color:rgba(120,207,34,0.8); --danger-color:#df4747; --danger-border-color:#df4747; --danger-hover-bg-color:rgba(223,71,71,0.8); --tool-green-color:#34a852; --tool-green-border-color:#2da94f; --tool-green-bg-color:#eff8f2; --tool-green-hover-bg-color:#c2e4cb; --word-green-hover-bg-color:rgba(52,168,82,0.15); --tool-cyan-color:#00cee3; --tool-cyan-border-color:#00cee3; --tool-cyan-bg-color:#ebfbfd; --tool-cyan-hover-bg-color:#b2f0f6; --word-cyan-hover-bg-color:rgba(0,206,227,0.15); --tool-blue-color:#3583fb; --tool-blue-border-color:#3583fb; --tool-blue-bg-color:#edf6ff; --tool-blue-hover-bg-color:#c1d9fd; --tool-orange-color:#f57d19; --tool-orange-border-color:#f57d19; --tool-orange-bg-color:#fff5ed; --tool-orange-hover-bg-color:#fcd8ba; --tool-purple-color:#9958f4; --tool-purple-border-color:#9958f4; --tool-purple-bg-color:#f7f2ff; --tool-purple-hover-bg-color:#e0ccfb; --word-purple-hover-bg-color:#caa8f8; --tool-yellow-color:#f6b601; --tool-red-color:#e02020; --tool-red-border-color:#e02020; --tool-red-bg-color:#feebef; --tool-red-hover-bg-color:#f6bcbc; --tool-gray-border-color:#e5e5e5; --tool-gray-hover-bg-color:#f4f4f4; --word-gray-hover-bg-color:#f4f4f4; --border-radius-s:4px; --border-radius-m:6px; --border-radius-l:8px; --tool-tag-column-padding:4px; -webkit-tap-highlight-color: transparent; outline: none; font-family: HarmonyOS_Sans_SC; box-sizing: content-box; color: rgb(96, 98, 102); font-size: 14px; margin-bottom: 6px;\">（举例：为指定品牌做代言或发生商业行为，描述特定产品的功能用途等）</div><div style=\"--base-company-color:#3583fb; --base-company-active-color:rgba(44,123,255,0.1); --blue-btn-hover-bg-color:rgba(44,123,255,0.8); --default-color:#333; --default-border-color:#999; --default-hover-border-color:#333; --default-hover-bg-color:rgba(0,0,0,0.1); --success-color:#78cf22; --success-border-color:#78cf22; --success-hover-bg-color:rgba(120,207,34,0.8); --danger-color:#df4747; --danger-border-color:#df4747; --danger-hover-bg-color:rgba(223,71,71,0.8); --tool-green-color:#34a852; --tool-green-border-color:#2da94f; --tool-green-bg-color:#eff8f2; --tool-green-hover-bg-color:#c2e4cb; --word-green-hover-bg-color:rgba(52,168,82,0.15); --tool-cyan-color:#00cee3; --tool-cyan-border-color:#00cee3; --tool-cyan-bg-color:#ebfbfd; --tool-cyan-hover-bg-color:#b2f0f6; --word-cyan-hover-bg-color:rgba(0,206,227,0.15); --tool-blue-color:#3583fb; --tool-blue-border-color:#3583fb; --tool-blue-bg-color:#edf6ff; --tool-blue-hover-bg-color:#c1d9fd; --tool-orange-color:#f57d19; --tool-orange-border-color:#f57d19; --tool-orange-bg-color:#fff5ed; --tool-orange-hover-bg-color:#fcd8ba; --tool-purple-color:#9958f4; --tool-purple-border-color:#9958f4; --tool-purple-bg-color:#f7f2ff; --tool-purple-hover-bg-color:#e0ccfb; --word-purple-hover-bg-color:#caa8f8; --tool-yellow-color:#f6b601; --tool-red-color:#e02020; --tool-red-border-color:#e02020; --tool-red-bg-color:#feebef; --tool-red-hover-bg-color:#f6bcbc; --tool-gray-border-color:#e5e5e5; --tool-gray-hover-bg-color:#f4f4f4; --word-gray-hover-bg-color:#f4f4f4; --border-radius-s:4px; --border-radius-m:6px; --border-radius-l:8px; --tool-tag-column-padding:4px; -webkit-tap-highlight-color: transparent; outline: none; font-family: HarmonyOS_Sans_SC; box-sizing: content-box; color: rgb(96, 98, 102); font-size: 14px; margin-bottom: 6px;\"></div><div style=\"--base-company-color:#3583fb; --base-company-active-color:rgba(44,123,255,0.1); --blue-btn-hover-bg-color:rgba(44,123,255,0.8); --default-color:#333; --default-border-color:#999; --default-hover-border-color:#333; --default-hover-bg-color:rgba(0,0,0,0.1); --success-color:#78cf22; --success-border-color:#78cf22; --success-hover-bg-color:rgba(120,207,34,0.8); --danger-color:#df4747; --danger-border-color:#df4747; --danger-hover-bg-color:rgba(223,71,71,0.8); --tool-green-color:#34a852; --tool-green-border-color:#2da94f; --tool-green-bg-color:#eff8f2; --tool-green-hover-bg-color:#c2e4cb; --word-green-hover-bg-color:rgba(52,168,82,0.15); --tool-cyan-color:#00cee3; --tool-cyan-border-color:#00cee3; --tool-cyan-bg-color:#ebfbfd; --tool-cyan-hover-bg-color:#b2f0f6; --word-cyan-hover-bg-color:rgba(0,206,227,0.15); --tool-blue-color:#3583fb; --tool-blue-border-color:#3583fb; --tool-blue-bg-color:#edf6ff; --tool-blue-hover-bg-color:#c1d9fd; --tool-orange-color:#f57d19; --tool-orange-border-color:#f57d19; --tool-orange-bg-color:#fff5ed; --tool-orange-hover-bg-color:#fcd8ba; --tool-purple-color:#9958f4; --tool-purple-border-color:#9958f4; --tool-purple-bg-color:#f7f2ff; --tool-purple-hover-bg-color:#e0ccfb; --word-purple-hover-bg-color:#caa8f8; --tool-yellow-color:#f6b601; --tool-red-color:#e02020; --tool-red-border-color:#e02020; --tool-red-bg-color:#feebef; --tool-red-hover-bg-color:#f6bcbc; --tool-gray-border-color:#e5e5e5; --tool-gray-hover-bg-color:#f4f4f4; --word-gray-hover-bg-color:#f4f4f4; --border-radius-s:4px; --border-radius-m:6px; --border-radius-l:8px; --tool-tag-column-padding:4px; -webkit-tap-highlight-color: transparent; outline: none; font-family: HarmonyOS_Sans_SC; box-sizing: content-box; color: rgb(96, 98, 102); font-size: 14px; margin-bottom: 6px;\">3. 有声书类</div><div style=\"--base-company-color:#3583fb; --base-company-active-color:rgba(44,123,255,0.1); --blue-btn-hover-bg-color:rgba(44,123,255,0.8); --default-color:#333; --default-border-color:#999; --default-hover-border-color:#333; --default-hover-bg-color:rgba(0,0,0,0.1); --success-color:#78cf22; --success-border-color:#78cf22; --success-hover-bg-color:rgba(120,207,34,0.8); --danger-color:#df4747; --danger-border-color:#df4747; --danger-hover-bg-color:rgba(223,71,71,0.8); --tool-green-color:#34a852; --tool-green-border-color:#2da94f; --tool-green-bg-color:#eff8f2; --tool-green-hover-bg-color:#c2e4cb; --word-green-hover-bg-color:rgba(52,168,82,0.15); --tool-cyan-color:#00cee3; --tool-cyan-border-color:#00cee3; --tool-cyan-bg-color:#ebfbfd; --tool-cyan-hover-bg-color:#b2f0f6; --word-cyan-hover-bg-color:rgba(0,206,227,0.15); --tool-blue-color:#3583fb; --tool-blue-border-color:#3583fb; --tool-blue-bg-color:#edf6ff; --tool-blue-hover-bg-color:#c1d9fd; --tool-orange-color:#f57d19; --tool-orange-border-color:#f57d19; --tool-orange-bg-color:#fff5ed; --tool-orange-hover-bg-color:#fcd8ba; --tool-purple-color:#9958f4; --tool-purple-border-color:#9958f4; --tool-purple-bg-color:#f7f2ff; --tool-purple-hover-bg-color:#e0ccfb; --word-purple-hover-bg-color:#caa8f8; --tool-yellow-color:#f6b601; --tool-red-color:#e02020; --tool-red-border-color:#e02020; --tool-red-bg-color:#feebef; --tool-red-hover-bg-color:#f6bcbc; --tool-gray-border-color:#e5e5e5; --tool-gray-hover-bg-color:#f4f4f4; --word-gray-hover-bg-color:#f4f4f4; --border-radius-s:4px; --border-radius-m:6px; --border-radius-l:8px; --tool-tag-column-padding:4px; -webkit-tap-highlight-color: transparent; outline: none; font-family: HarmonyOS_Sans_SC; box-sizing: content-box; color: rgb(96, 98, 102); font-size: 14px; margin-bottom: 6px;\">（举例：短中长篇小说、网文等文学类作品）</div><div style=\"--base-company-color:#3583fb; --base-company-active-color:rgba(44,123,255,0.1); --blue-btn-hover-bg-color:rgba(44,123,255,0.8); --default-color:#333; --default-border-color:#999; --default-hover-border-color:#333; --default-hover-bg-color:rgba(0,0,0,0.1); --success-color:#78cf22; --success-border-color:#78cf22; --success-hover-bg-color:rgba(120,207,34,0.8); --danger-color:#df4747; --danger-border-color:#df4747; --danger-hover-bg-color:rgba(223,71,71,0.8); --tool-green-color:#34a852; --tool-green-border-color:#2da94f; --tool-green-bg-color:#eff8f2; --tool-green-hover-bg-color:#c2e4cb; --word-green-hover-bg-color:rgba(52,168,82,0.15); --tool-cyan-color:#00cee3; --tool-cyan-border-color:#00cee3; --tool-cyan-bg-color:#ebfbfd; --tool-cyan-hover-bg-color:#b2f0f6; --word-cyan-hover-bg-color:rgba(0,206,227,0.15); --tool-blue-color:#3583fb; --tool-blue-border-color:#3583fb; --tool-blue-bg-color:#edf6ff; --tool-blue-hover-bg-color:#c1d9fd; --tool-orange-color:#f57d19; --tool-orange-border-color:#f57d19; --tool-orange-bg-color:#fff5ed; --tool-orange-hover-bg-color:#fcd8ba; --tool-purple-color:#9958f4; --tool-purple-border-color:#9958f4; --tool-purple-bg-color:#f7f2ff; --tool-purple-hover-bg-color:#e0ccfb; --word-purple-hover-bg-color:#caa8f8; --tool-yellow-color:#f6b601; --tool-red-color:#e02020; --tool-red-border-color:#e02020; --tool-red-bg-color:#feebef; --tool-red-hover-bg-color:#f6bcbc; --tool-gray-border-color:#e5e5e5; --tool-gray-hover-bg-color:#f4f4f4; --word-gray-hover-bg-color:#f4f4f4; --border-radius-s:4px; --border-radius-m:6px; --border-radius-l:8px; --tool-tag-column-padding:4px; -webkit-tap-highlight-color: transparent; outline: none; font-family: HarmonyOS_Sans_SC; box-sizing: content-box; color: rgb(96, 98, 102); font-size: 14px; margin-bottom: 6px;\"></div><div style=\"--base-company-color:#3583fb; --base-company-active-color:rgba(44,123,255,0.1); --blue-btn-hover-bg-color:rgba(44,123,255,0.8); --default-color:#333; --default-border-color:#999; --default-hover-border-color:#333; --default-hover-bg-color:rgba(0,0,0,0.1); --success-color:#78cf22; --success-border-color:#78cf22; --success-hover-bg-color:rgba(120,207,34,0.8); --danger-color:#df4747; --danger-border-color:#df4747; --danger-hover-bg-color:rgba(223,71,71,0.8); --tool-green-color:#34a852; --tool-green-border-color:#2da94f; --tool-green-bg-color:#eff8f2; --tool-green-hover-bg-color:#c2e4cb; --word-green-hover-bg-color:rgba(52,168,82,0.15); --tool-cyan-color:#00cee3; --tool-cyan-border-color:#00cee3; --tool-cyan-bg-color:#ebfbfd; --tool-cyan-hover-bg-color:#b2f0f6; --word-cyan-hover-bg-color:rgba(0,206,227,0.15); --tool-blue-color:#3583fb; --tool-blue-border-color:#3583fb; --tool-blue-bg-color:#edf6ff; --tool-blue-hover-bg-color:#c1d9fd; --tool-orange-color:#f57d19; --tool-orange-border-color:#f57d19; --tool-orange-bg-color:#fff5ed; --tool-orange-hover-bg-color:#fcd8ba; --tool-purple-color:#9958f4; --tool-purple-border-color:#9958f4; --tool-purple-bg-color:#f7f2ff; --tool-purple-hover-bg-color:#e0ccfb; --word-purple-hover-bg-color:#caa8f8; --tool-yellow-color:#f6b601; --tool-red-color:#e02020; --tool-red-border-color:#e02020; --tool-red-bg-color:#feebef; --tool-red-hover-bg-color:#f6bcbc; --tool-gray-border-color:#e5e5e5; --tool-gray-hover-bg-color:#f4f4f4; --word-gray-hover-bg-color:#f4f4f4; --border-radius-s:4px; --border-radius-m:6px; --border-radius-l:8px; --tool-tag-column-padding:4px; -webkit-tap-highlight-color: transparent; outline: none; font-family: HarmonyOS_Sans_SC; box-sizing: content-box; color: rgb(96, 98, 102); font-size: 14px; margin-bottom: 6px;\">为营造良好的音频生产环境，打造优质的声音平台，我们诚邀各位用户与魔音工坊共同遵守该声明内容。如用户将该发音人合成的音频用于上述范围内的用途，对发音人所带来的名誉损失及经济损失等责任由用户个人承担。</div>",
+     "subNum": null
+    },
+    {
+     "storePackageId": null,
+     "limitTimeFree": false,
+     "transferType": null,
+     "behavior": "元气少女聊实事，自然又接地气！",
+     "demoUrl": null,
+     "speakerEmotionCacheVOList": [
+      {
+       "speakerId": 28375,
+       "speaker": "moliyuan_meet_24k",
+       "speaker24k": null,
+       "name": "魔丽媛",
+       "demo": "体验火炉上煮茶烤点心这样的项目呢很多，地方体验2个小时的收费是大几百竟然还得排队。可真的有人啊靠这个项目挣到钱了但不是刚才上面说的那种收智商税，昙花一现的方式。潮州人老张的淘宝店呢搭上了风口，通过发短视频引流，全店的销量翻了翻，热门茶壶也都给卖空了。",
+       "demoUrl": "https://mobvoi-speech-public.mobvoi.com/mobvoi-tts/speaker_audios/968f830d-26ac-4bd7-9b38-700ee0222c51.wav",
+       "emotionWeight": [
+        {
+         "speakerId": 28375,
+         "speaker": "moliyuan_meet_24k",
+         "emotionWeight": false
+        }
+       ]
+      }
+     ],
+     "singleSpeakerList": [],
+     "storePriceVOList": null,
+     "realVoiceAudioList": null,
+     "minPrice": null,
+     "price": null,
+     "score": null,
+     "styleInfo": null,
+     "isCustomized": false,
+     "builderId": "88ba9472987fb355bb06abb68bc0b47a",
+     "speakerId": 28375,
+     "realVoiceId": null,
+     "techGen": 5,
+     "name": "魔丽媛",
+     "tags": null,
+     "speaker": "moliyuan_24k",
+     "quality": 24000,
+     "age": 28,
+     "code": "62",
+     "speakerDemo": null,
+     "gender": "FEMALE",
+     "voiceType": 0,
+     "vipAuth": 1,
+     "isUsable": false,
+     "headerImage": "https://tc-nj-backend-pub-cdn.mobvoi.com/subtitles/png/5ad6405b420295c0a1faa540a887112c.png",
+     "isFavourite": false,
+     "expiredAt": "2023-04-27T11:25:52.000+0800",
+     "boutique": false,
+     "playCount": "58648996",
+     "storePackageTags": null,
+     "domainSet": [
+      "情感",
+      "直播",
+      "助理",
+      "百科"
+     ],
+     "domainIdSet": [
+      32,
+      17,
+      33,
+      10
+     ],
+     "emotionCount": 1,
+     "emotionSet": [],
+     "mainEmotionSet": [],
+     "characterCount": 0,
+     "roles": [],
+     "themes": [
+      {
+       "themeId": 20,
+       "orderBy": 664
+      }
+     ],
+     "language": "普通话",
+     "specificLanguageSet": [
+      "普通话"
+     ],
+     "isPackage": false,
+     "protocol": null,
+     "composeCount": 8122483,
+     "createdAt": "2023-10-13T15:36:14.000+0800",
+     "updatedAt": "2023-10-13T15:36:14.000+0800",
+     "openApi": true,
+     "needProtocol": false,
+     "apiProtocol": "",
+     "subNum": null
+    }
+   ]
+  },
+  "code": 200,
+  "message": "OK"
+ }
+}

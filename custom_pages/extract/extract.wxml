@@ -1,0 +1,8 @@
+<!-- V17：文案提取 H5 业务容器页。
+     小程序容器（本页：导航 + web-view）≠ H5 业务页面（/extract.html，独立可维护 Vue 模块）≠ H5 内部状态（loading/success/empty/error）。
+     V20：地址由集中环境配置注入（A 本地离线=true.urlCheck:false + 本地 H5/Mock；B 真机测试=授权 HTTPS 业务域名）。
+     环境未配置时显示受阻提示（blocked），不加载 web-view、不静默回退。 -->
+<view class="page-root">
+  <view wx:if="{{blocked}}" class="env-blocked">{{blockedReason}}</view>
+  <web-view wx:elif="{{h5Url}}" src="{{h5Url}}" bindmessage="onMessage"></web-view>
+</view>

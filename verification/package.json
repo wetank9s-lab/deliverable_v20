@@ -1,0 +1,12 @@
+{
+  "name": "v14-verification",
+  "private": true,
+  "version": "14.0.0",
+  "type": "module",
+  "description": "双端视觉验收（H5: 本地 Chromium 414x781；小程序: 官方开发者工具自动化）",
+  "dependencies": {
+    "miniprogram-automator": "^0.12.1",
+    "playwright-core": "^1.66.0",
+    "pngjs": "^7.0.0"
+  }
+}

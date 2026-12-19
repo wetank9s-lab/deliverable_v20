@@ -1,0 +1,99 @@
+{
+  "id": "pages/editor/editor#text-input",
+  "page": "pages/editor/editor",
+  "state": "text-input",
+  "label": "输入测试文案",
+  "route": "pages/editor/editor",
+  "frameId": "31476CCC1400C85E3D87358BC72459CC",
+  "frameUrl": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+  "frameTitle": "Page-Frame",
+  "appVersion": "416",
+  "capturedAt": "2026-12-13T13:18:27.184Z",
+  "durationMs": 837,
+  "viewport": {
+    "iw": 414,
+    "ih": 781,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "scrollW": 414,
+    "scrollH": 781
+  },
+  "counts": {
+    "wxView": 282,
+    "wxImage": 45,
+    "elements": 479,
+    "visibleElements": 87,
+    "hiddenElements": 392,
+    "textNodesInTree": 122,
+    "cssSheets": 6,
+    "cssRules": 2481,
+    "fontFaces": 12,
+    "assets": 113,
+    "pseudos": 7
+  },
+  "otherFrames": [
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    }
+  ],
+  "screenshot": {
+    "file": "screenshot.png",
+    "bytes": 63623,
+    "sha256": "02a6f3c0ddd6508acf14de680b0997c1f22f0276c100e763f8e1831da64c8075",
+    "viewport": [
+      414,
+      781
+    ]
+  },
+  "shotFrameBodyIs": "pages/editor/editor",
+  "shotSource": "windows-gdi（真实画面）",
+  "visibleFrames": [
+    "pages/editor/editor"
+  ],
+  "frameConsistent": true,
+  "actions": [
+    {
+      "a": "type",
+      "css": "textarea",
+      "text": "今天天气不错，我们一起去公园散步吧。",
+      "ok": true,
+      "typed": "今天天气不错，我们一起去公园散步吧。",
+      "detail": {
+        "ok": true,
+        "field": "textarea",
+        "len": 18,
+        "value": "今天天气不错，我们一起去公园散步吧。"
+      }
+    },
+    {
+      "a": "wait",
+      "ms": 1208,
+      "ok": true
+    }
+  ],
+  "provenances": {
+    "tree": "业务 frame 内 DOM 遍历（层级/全属性/文本/内联样式）",
+    "computed": "业务 frame getComputedStyle + getBoundingClientRect（运行时生效值，含 ::before/::after）",
+    "css": "业务 frame CSSOM cssRules.cssText（保留选择器、顺序、@media、@font-face、CSS 变量）",
+    "domSnapshot": "CDP DOMSnapshot（交叉校验）",
+    "screenshot": "CDP Page.captureScreenshot"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "probedAt": "2026-12-18T13:13:20.627Z",
+  "appid": "wx6b79d2581cd08d33",
+  "conditions": {
+    "urlCheck": false,
+    "h5": "http://127.0.0.1:5180/",
+    "note": "仅本地开发条件；生产需配置 web-view 业务域名(https)"
+  },
+  "steps": {
+    "baseEditor": {
+      "route": "pages/editor/editor",
+      "state": "default",
+      "ok": true,
+      "sha256": "e4c9fadac4557b27635772452609554ae63c51c2ac3461cf866670a42cf6c5cf"
+    },
+    "higherWebview": {
+      "route": "pkg-audition/integrated/integrated",
+      "h5Url": "http://127.0.0.1:5180/",
+      "mode": "local-dev",
+      "stack": 2,
+      "ok": true,
+      "sha256": "053d0622d51ad2eb88dad16044add457c0d936a7f0f807988acdff206bbbe33b",
+      "note": "web-view 内容无法用 evaluate 读 DOM；加载状态需人工看截图 integration_higher_webview.png"
+    },
+    "backToBase": {
+      "route": "pages/editor/editor",
+      "state": "default",
+      "stack": 1,
+      "ok": true
+    },
+    "extractWebview": {
+      "route": "pkg-tool/extract/extract",
+      "state": "link-extract-panel",
+      "h5Url": "http://127.0.0.1:5180/extract.html?mode=link",
+      "mode": "link",
+      "container": "mini-program-web-view",
+      "stack": 2,
+      "ok": true,
+      "sha256": "5039574721c19b09e5ac666db54b2002c582c5e60a607732e7b6a7fcd4f45dfd",
+      "note": "web-view 内 H5 渲染不能通过 evaluate 读 DOM；业务状态与交互由 V18 验收 verification/webview_v18_test.mjs（H5 独立 99 项）+ verification/native/run_webview_v18.cjs（容器内显示 14 项）断言"
+    },
+    "orderWebview": {
+      "route": "pkg-mine/order/order",
+      "state": "records",
+      "h5Url": "http://127.0.0.1:5180/order.html",
+      "container": "mini-program-web-view",
+      "stack": 3,
+      "ok": true,
+      "sha256": "c7a703ca85408e288e878dc2802441a98304fdff45924703c78f2fd3fa5b5697",
+      "note": "消费记录 H5 模块由 V18 验收 verification/webview_v18_test.mjs 覆盖（三段标签/月份筛选/空态/错误重试/详情展开/开票历史子页）"
+    },
+    "backFromBusinessWebviews": {
+      "route": "pages/editor/editor",
+      "state": "default",
+      "stack": 1,
+      "ok": true
+    }
+  },
+  "verdict": "PASS (local-dev conditions)"
+}

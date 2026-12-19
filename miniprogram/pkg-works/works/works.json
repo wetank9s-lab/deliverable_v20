@@ -1,0 +1,8 @@
+{
+ "usingComponents": {},
+ "disableScroll": false,
+ "navigationStyle": "default",
+ "navigationBarTitleText": "配音作品",
+ "navigationBarBackgroundColor": "#ffffff",
+ "navigationBarTextStyle": "black"
+}

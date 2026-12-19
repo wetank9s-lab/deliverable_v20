@@ -1,0 +1,245 @@
+{
+ "description": "魔音工坊 416 重建：脱敏 HAR → 离线 Mock（V15）",
+ "source": "live_capture/**/network.sanitized.har",
+ "policy": [
+  "仅读取已脱敏 HAR；生成前二次扫描 JWT/token，命中即跳过",
+  "上报/埋点接口不重放（SdkReport/volceapplog/log）",
+  "静态资源走 miniprogram/assets 本地索引，不落 fixture",
+  "未匹配请求由 mock_server 直接失败并写入 mock_miss.jsonl"
+ ],
+ "fixtures": {
+  "GET /tts/polyphoneDictList": {
+   "file": "fixtures/get_29237cb671c4b80b.json",
+   "sha256_16": "29237cb671c4b80b",
+   "from": "h5/article__default/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /moyin-account/v1/user/personalSetting/get": {
+   "file": "fixtures/get_8872b948c7fa61bc.json",
+   "sha256_16": "8872b948c7fa61bc",
+   "from": "h5/article__default/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /tts-web-api/v1/history": {
+   "file": "fixtures/get_cc31fe347f753623.json",
+   "sha256_16": "cc31fe347f753623",
+   "from": "h5/article__default/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /moyin-account/v1/vip/status": {
+   "file": "fixtures/get_64f7dd2611adb94b.json",
+   "sha256_16": "64f7dd2611adb94b",
+   "from": "h5/article__default/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /tts-web-api/v1/company": {
+   "file": "fixtures/get_69df48da11d1a1c7.json",
+   "sha256_16": "69df48da11d1a1c7",
+   "from": "h5/article__default/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /tts-web-api/v1/mediaPlayer/getUserSpeakerByType": {
+   "file": "fixtures/get_f2bef186821fdce8.json",
+   "sha256_16": "f2bef186821fdce8",
+   "from": "h5/article__default/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /tts-web-api/v1/mediaPlayer/getSpeakerByType": {
+   "file": "fixtures/get_e2ca50f0fff92cb7.json",
+   "sha256_16": "e2ca50f0fff92cb7",
+   "from": "h5/article__default/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /tts-web-api/v1/speaker/useHistory2": {
+   "file": "fixtures/get_638c0c6d3d22286e.json",
+   "sha256_16": "638c0c6d3d22286e",
+   "from": "h5/article__default/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /tts-web-api/v1/storeSpeakerV2/getStoreSearchCriteria": {
+   "file": "fixtures/get_da3cb07c8eae60e4.json",
+   "sha256_16": "da3cb07c8eae60e4",
+   "from": "h5/article__default/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /tts-web-api/v1/speaker/getSpeakerEmotionList": {
+   "file": "fixtures/get_1be81c3110932370.json",
+   "sha256_16": "1be81c3110932370",
+   "from": "h5/article__default/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /moyin-account/v1/synthesis-ticket/price": {
+   "file": "fixtures/get_d27f2158792a2cb4.json",
+   "sha256_16": "d27f2158792a2cb4",
+   "from": "h5/article__default/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /tts-web-api/v1/articles/79404538": {
+   "file": "fixtures/get_d16136bcbfef1e86.json",
+   "sha256_16": "d16136bcbfef1e86",
+   "from": "h5/article__default/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "POST /moyin-account/api/ga4/report": {
+   "file": "fixtures/post_b56d305d1f177b92.json",
+   "sha256_16": "b56d305d1f177b92",
+   "from": "pages/pages__mine-new__mine-new/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /moyin-account/v1/vipGuide/isShowGuide": {
+   "file": "fixtures/get_e35fffbbbb569087.json",
+   "sha256_16": "e35fffbbbb569087",
+   "from": "pages/pages__mine-new__mine-new/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /moyin-tool/info/category": {
+   "file": "fixtures/get_b72d3472cb66f914.json",
+   "sha256_16": "b72d3472cb66f914",
+   "from": "pages/pages__mine-new__mine-new/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /moyin-account/v1/activity/registerNewUser/getActivityInfo": {
+   "file": "fixtures/get_8a495be3a5cf99b0.json",
+   "sha256_16": "8a495be3a5cf99b0",
+   "from": "pages/pages__mine-new__mine-new/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /moyin-account/v1/wallet/getWalletInfo": {
+   "file": "fixtures/get_e72ee932f68d7a27.json",
+   "sha256_16": "e72ee932f68d7a27",
+   "from": "pages/pages__mine-new__mine-new/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /tts-web-api/v2/voice/clone/count": {
+   "file": "fixtures/get_e83a05026405c5f8.json",
+   "sha256_16": "e83a05026405c5f8",
+   "from": "pages/pages__mine-new__mine-new/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /moyin-account/v1/txg/user/myTradeOrder": {
+   "file": "fixtures/get_9f6db45d6632cf11.json",
+   "sha256_16": "9f6db45d6632cf11",
+   "from": "pages/pages__mine-new__mine-new/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /moyin-account/v1/coupon/usableCount": {
+   "file": "fixtures/get_e83a05026405c5f8.json",
+   "sha256_16": "e83a05026405c5f8",
+   "from": "pages/pages__mine-new__mine-new/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /moyin-account/v1/wallet/showBtn": {
+   "file": "fixtures/get_64585398cf90e591.json",
+   "sha256_16": "64585398cf90e591",
+   "from": "pages/pages__mine-new__mine-new/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /moyin-account/v1/wallet/getUserPackageAuth": {
+   "file": "fixtures/get_69df48da11d1a1c7.json",
+   "sha256_16": "69df48da11d1a1c7",
+   "from": "pages/pages__mine-new__mine-new/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /moyin-account/v1/channel/checkUserChannelProperty": {
+   "file": "fixtures/get_64585398cf90e591.json",
+   "sha256_16": "64585398cf90e591",
+   "from": "pages/pages__mine-new__mine-new/wallet/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /tts-web-api/v1/wallet/getQrCode": {
+   "file": "fixtures/get_139f7366f35acfb5.json",
+   "sha256_16": "139f7366f35acfb5",
+   "from": "pages/pages__mine-new__mine-new/wallet/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /moyin-account/v1/wallet/getWalletRecord": {
+   "file": "fixtures/get_4d4a9ca571807ba0.json",
+   "sha256_16": "4d4a9ca571807ba0",
+   "from": "pages/pages__mine-new__mine-new/wallet/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /moyin-page-module/v1/banner/bannerListByParam": {
+   "file": "fixtures/get_55f1721e43e80da3.json",
+   "sha256_16": "55f1721e43e80da3",
+   "from": "pages/pages__tool__tool/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /moyin-page-module/v1/tool/links": {
+   "file": "fixtures/get_51e062539203e551.json",
+   "sha256_16": "51e062539203e551",
+   "from": "pages/pages__tool__tool/onekey-parse/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /tts-web-api/v5/speaker/store/search-criteria": {
+   "file": "fixtures/get_de9e324812c28902.json",
+   "sha256_16": "de9e324812c28902",
+   "from": "pages/pages__voice-shop__voice-shop/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /tts-web-api/v1/sale-off/getSaleOffPrice": {
+   "file": "fixtures/get_84ed34eec69e4fe3.json",
+   "sha256_16": "84ed34eec69e4fe3",
+   "from": "pages/pages__voice-shop__voice-shop/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "POST /tts-web-api/v5/speaker/store/index": {
+   "file": "fixtures/post_e6aec266e4034ff0.json",
+   "sha256_16": "e6aec266e4034ff0",
+   "from": "pages/pages__voice-shop__voice-shop/default/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /tts-web-api/v4/speaker/search/info": {
+   "file": "fixtures/get_787a18946e8ab6ad.json",
+   "sha256_16": "787a18946e8ab6ad",
+   "from": "pages/pages__voice-shop__voice-shop/voice-detail/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /tts-web-api/v1/storeSpeakerV2/getSpeakerExpireTimeAndWordCount": {
+   "file": "fixtures/get_84ed34eec69e4fe3.json",
+   "sha256_16": "84ed34eec69e4fe3",
+   "from": "pages/pages__voice-shop__voice-shop/voice-detail/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /tts-web-api/v1/audios/getVideoTagsBySpeaker": {
+   "file": "fixtures/get_bc20f9d59aac16dc.json",
+   "sha256_16": "bc20f9d59aac16dc",
+   "from": "pages/pages__voice-shop__voice-shop/voice-detail/network.sanitized.har",
+   "mime": "application/json"
+  },
+  "GET /tts-web-api/v1/audios/searchHotVideo": {
+   "file": "fixtures/get_fa3e404af7e130ac.json",
+   "sha256_16": "fa3e404af7e130ac",
+   "from": "pages/pages__voice-shop__voice-shop/voice-detail/network.sanitized.har",
+   "mime": "application/json"
+  }
+ },
+ "noReplay": [
+  "/obj/data-static/log-sdk/collect/5.0/collect-rangers-v5.0.0.js",
+  "/list",
+  "/SdkReport"
+ ],
+ "skippedSensitive": [],
+ "staticAssets": {
+  "dir": "../miniprogram/assets",
+  "count": 65
+ },
+ "localServices": {
+  "file": "services.json",
+  "anonymous": true,
+  "production": false,
+  "note": "V17/V18 本地业务 Mock：/api/* 全部由 mock_server.mjs 本地响应，未匹配 404，不转发生产",
+  "endpoints": [
+   "GET /api/health",
+   "POST /api/extract/link",
+   "POST /api/extract/file",
+   "GET /api/extract/history",
+   "POST /api/video/parse",
+   "GET /api/wallet",
+   "GET /api/vip/plans",
+   "GET /api/order/list",
+   "POST /api/cdk/redeem",
+   "GET /api/voice/search",
+   "GET /api/voice/detail"
+  ]
+ }
+}

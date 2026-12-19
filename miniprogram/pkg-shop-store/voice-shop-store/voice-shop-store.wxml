@@ -1,0 +1,1189 @@
+<!-- 由 tools/build_mp.py 从 live_capture 证据机械生成，请勿手改。
+     页面：pages/voice-shop/voice-shop（416 版本，状态 4 个）
+     证据等级：机械恢复（节点层级/class/文本/资源引用来自运行时 DOM）。
+     wx-image / wx-textarea / wx-swiper / wx-scroll-view 的宿主内部实现已剔除或透明展开。 -->
+<view class="page-root">
+  <view data-eid="n0" class="{{cls.n0}} mn" style="{{sty.n0}}" hover-class="none" hover-start-time="50" hover-stay-time="400">
+    <view data-eid="n1" class="voice-shop-main mn">
+      <view data-eid="n2" class="h5-view mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n3" class="voice-shop-top-tab mn">
+          <view data-eid="n4" class="speaker-menu mn">
+            <image data-eid="n5" mode="scaleToFill" src="/pkg-shop-store/assets/c833db667d5aae37ef9ed24e0661376285b2a9b2fcd1d7dd6723b036cbeae92c.png" class="mn" />
+          </view>
+          <view data-eid="n8" class="content search-main mn">
+            <view data-eid="n9" class="{{cls.n9}} mn" style="{{sty.n9}}">
+              <text data-eid="n10" class="h5-i nutui-iconfont nut-icon nut-icon-search search-icon search-icon-top mn" style="font-size: 12px; width: 12px; height: 12px;"></text>
+              <input data-eid="n12" class="h5-input search-input mn" focus="{{state === 'search-focus'}}" bindfocus="onSearchFocus" bindblur="onSearchBlur" maxlength="140" name="" placeholder="关键词搜索" placeholder-class="placholder" type="text" value="{{q}}" bindinput="onSearch" confirm-type="search" />
+              <view data-eid="n17" class="{{cls.n17}} mn" style="{{sty.n17}}" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <image data-eid="n18" mode="scaleToFill" src="/assets/9fe2dc9537dcb808db8bcd13fecc4cbf199395e4dd13148f645067e5920c3d7c.png" class="mn" />
+              </view>
+            </view>
+            <view data-eid="n21" class="search-img-wrapper mn">
+              <image data-eid="n22" mode="scaleToFill" src="/assets/ebf178bc61410b9b17313773697027d8934619b9d3971c5a6fdc046d12a612b4.png" class="mn" />
+            </view>
+          </view>
+          <view data-eid="n25" class="h5-div menu-main-list mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <view data-eid="n26" class="h5-div menu-top mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <view data-eid="n27" class="h5-ul mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n28" class="h5-li mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  <view data-eid="n29" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    抖音最火
+                  </view>
+                </view>
+                <view data-eid="n30" class="h5-li mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  <view data-eid="n31" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    特色声音
+                  </view>
+                </view>
+                <view data-eid="n32" class="h5-li mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  <image data-eid="n33" style="width: 75.8333px;" mode="heightFix" src="/assets/87aa5858d2f68f70c7f91bfc1f8ed749a1cca6fe76f7e1a30842f4f2cae7b106.png" class="mn" />
+                </view>
+                <view data-eid="n36" class="h5-li mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  <view data-eid="n37" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    声咖合集
+                  </view>
+                </view>
+                <view data-eid="n38" class="h5-li mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  <view data-eid="n39" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    魔音新声
+                  </view>
+                </view>
+              </view>
+              <view data-eid="n40" class="h5-div more mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n41" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  更多
+                </view>
+                <image data-eid="n42" mode="scaleToFill" src="/assets/2799d9ae9cd4b89db83934409ea8e08c889aa749e11733e261faac3023163dfc.png" class="mn" />
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <scroll-view data-eid="n45" class="main-content mn" style="top: 218px;" lower-threshold="50" refresher-background="#FFF" refresher-default-style="black" refresher-threshold="45" scroll-top="scrollTop" upper-threshold="50">
+      <view data-eid="n49" class="voice-shop-wrapper mn">
+        <view data-eid="n50" class="voice-shop-content voice-shop-content1 mn">
+          <view data-eid="n51" class="{{cls.n51}} mn" style="{{sty.n51}}">
+            <view data-eid="n52" class="voice-list mn">
+              <view data-eid="n53" class="voice-num mn">
+                共
+                <view data-eid="n54" class="num mn">
+                  <view data-eid="n55" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    1,120
+                  </view>
+                </view>
+                个发音人，
+                <view data-eid="n56" class="num mn">
+                  <view data-eid="n57" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    1,807
+                  </view>
+                </view>
+                款声音风格～
+              </view>
+              <view data-eid="n58" class="default-list mn">
+                <view data-eid="n59" class="{{cls.n59}} mn" style="{{sty.n59}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="魔云熙">
+                  <view data-eid="n60" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n61" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n62" mode="scaleToFill" src="/assets/8e564e1cc823f80c2f854342d0c59f7d1daf9d5b4f55fbd935a1e86c8303537d.webp" class="mn" />
+                    </view>
+                    <view data-eid="n65" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n66" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        魔云熙
+                        <image data-eid="n67" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n70" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        燃爆解说界的超感青年男声！🔥
+                      </view>
+                      <view data-eid="n71" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n72" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n73" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n76" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n77" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n78" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                </view>
+                <view data-eid="n79" class="{{cls.n79}} mn" style="{{sty.n79}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="魔晓梦">
+                  <view data-eid="n80" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n81" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n82" mode="scaleToFill" src="/assets/c1960d7c584583aaf6856bd6faa66e4f051f215033c157dd4ba753de0b825390.webp" class="mn" />
+                    </view>
+                    <view data-eid="n85" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n86" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        魔晓梦
+                        <image data-eid="n87" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n90" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        元气少女魔晓梦，超强情感炸裂全场！
+                      </view>
+                      <view data-eid="n91" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n92" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n93" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n96" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n97" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n98" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                </view>
+                <view data-eid="n99" class="{{cls.n99}} mn" style="{{sty.n99}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="魔暖婶Pro">
+                  <view data-eid="n100" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n101" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n102" mode="scaleToFill" src="/assets/e035cd64d7f7df48c364cdd6a39b6516576970d58b7a2902878ec182651c99a2.webp" class="mn" />
+                    </view>
+                    <view data-eid="n105" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n106" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        魔暖婶Pro
+                        <image data-eid="n107" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n110" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        高昂厚实，碎碎念生活大婶！
+                      </view>
+                      <view data-eid="n111" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n112" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n113" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n116" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n117" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n118" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                  <view data-eid="n119" class="top-tag-item new-tag mn">
+                    新
+                  </view>
+                </view>
+                <view data-eid="n120" class="{{cls.n120}} mn" style="{{sty.n120}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="魔乐爷Pro">
+                  <view data-eid="n121" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n122" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n123" mode="scaleToFill" src="/assets/d13e15012f37de0dd18c7db6e739d40e0ff80d3be310a2f0d79cbedfff4a4588.webp" class="mn" />
+                    </view>
+                    <view data-eid="n126" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n127" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        魔乐爷Pro
+                        <image data-eid="n128" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n131" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        沧桑醇厚，松弛搞笑大爷！
+                      </view>
+                      <view data-eid="n132" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n133" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n134" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n137" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n138" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n139" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                  <view data-eid="n140" class="top-tag-item new-tag mn">
+                    新
+                  </view>
+                </view>
+                <view data-eid="n141" class="{{cls.n141}} mn" style="{{sty.n141}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="魔念安Pro">
+                  <view data-eid="n142" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n143" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n144" mode="scaleToFill" src="/assets/f03d026d34ecfdf0e3389077dabf5a3f8ad73a7d7abbe46b02be8192fe7a7eda.webp" class="mn" />
+                    </view>
+                    <view data-eid="n147" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n148" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        魔念安Pro
+                        <image data-eid="n149" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n152" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        少年干净嗓音，温柔讲述感！
+                      </view>
+                      <view data-eid="n153" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n154" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n155" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n158" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n159" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n160" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                  <view data-eid="n161" class="top-tag-item new-tag mn">
+                    新
+                  </view>
+                </view>
+                <view data-eid="n162" class="{{cls.n162}} mn" style="{{sty.n162}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="魔嘟嘟Pro">
+                  <view data-eid="n163" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n164" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n165" mode="scaleToFill" src="/assets/b94788829cf715d932874f4714fb72f0ea3a8a25ccdcfb91224742f9591e4a71.webp" class="mn" />
+                    </view>
+                    <view data-eid="n168" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n169" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        魔嘟嘟Pro
+                        <image data-eid="n170" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n173" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        软萌稚嫩，天真活泼萌兽！
+                      </view>
+                      <view data-eid="n174" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n175" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n176" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n179" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n180" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n181" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                  <view data-eid="n182" class="top-tag-item new-tag mn">
+                    新
+                  </view>
+                </view>
+                <view data-eid="n183" class="{{cls.n183}} mn" style="{{sty.n183}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="魔凛姬Pro">
+                  <view data-eid="n184" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n185" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n186" mode="scaleToFill" src="/assets/c745eb62641cba61b4112bfc9f124532735120b373baacbcb03da31a7af09e03.webp" class="mn" />
+                    </view>
+                    <view data-eid="n189" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n190" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        魔凛姬Pro
+                        <image data-eid="n191" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n194" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        清脆穿透力，强势角色声线！
+                      </view>
+                      <view data-eid="n195" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n196" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n197" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n200" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n201" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n202" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                  <view data-eid="n203" class="top-tag-item new-tag mn">
+                    新
+                  </view>
+                </view>
+                <view data-eid="n204" class="{{cls.n204}} mn" style="{{sty.n204}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="魔甜柠Pro">
+                  <view data-eid="n205" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n206" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n207" mode="scaleToFill" src="/assets/1f4d3d671dc157fb7df8ee112ade22f80b7d0a72dffd0b25d187511de9bb092a.webp" class="mn" />
+                    </view>
+                    <view data-eid="n210" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n211" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        魔甜柠Pro
+                        <image data-eid="n212" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n215" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        甜美软糯，台湾腔撒娇学妹！
+                      </view>
+                      <view data-eid="n216" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n217" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n218" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n221" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n222" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n223" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                  <view data-eid="n224" class="top-tag-item new-tag mn">
+                    新
+                  </view>
+                </view>
+                <view data-eid="n225" class="{{cls.n225}} mn" style="{{sty.n225}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="魔魅姬Pro">
+                  <view data-eid="n226" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n227" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n228" mode="scaleToFill" src="/assets/ccf4fd4af5afb30569412f1a3ae8aff503fe66f81d668fc9fe08115b469cf88b.webp" class="mn" />
+                    </view>
+                    <view data-eid="n231" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n232" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        魔魅姬Pro
+                        <image data-eid="n233" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n236" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        韩语低沉沙哑，危险迷人女声！
+                      </view>
+                      <view data-eid="n237" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n238" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n239" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n242" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n243" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n244" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                  <view data-eid="n245" class="top-tag-item new-tag mn">
+                    新
+                  </view>
+                </view>
+                <view data-eid="n246" class="{{cls.n246}} mn" style="{{sty.n246}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="魔暗爪Pro">
+                  <view data-eid="n247" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n248" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n249" mode="scaleToFill" src="/assets/24c9bf3e89b384b9caf448d624167d514301993bf0aeb82bedb1c3e8deb822cb.webp" class="mn" />
+                    </view>
+                    <view data-eid="n252" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n253" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        魔暗爪Pro
+                        <image data-eid="n254" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n257" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        英语原始粗粝，反派角色声线！
+                      </view>
+                      <view data-eid="n258" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n259" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n260" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n263" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n264" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n265" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                  <view data-eid="n266" class="top-tag-item new-tag mn">
+                    新
+                  </view>
+                </view>
+                <view data-eid="n267" class="{{cls.n267}} mn" style="{{sty.n267}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="魔渺音Pro">
+                  <view data-eid="n268" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n269" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n270" mode="scaleToFill" src="/assets/e736a78757a6582f5f666ff37e71fec48633154e02301a0e37e4fcf175368002.webp" class="mn" />
+                    </view>
+                    <view data-eid="n273" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n274" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        魔渺音Pro
+                        <image data-eid="n275" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n278" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        干净纯真，迷茫少女情感声线！
+                      </view>
+                      <view data-eid="n279" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n280" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n281" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n284" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n285" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n286" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                  <view data-eid="n287" class="top-tag-item new-tag mn">
+                    新
+                  </view>
+                </view>
+                <view data-eid="n288" class="{{cls.n288}} mn" style="{{sty.n288}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="魔天河">
+                  <view data-eid="n289" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n290" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n291" mode="scaleToFill" src="/assets/e18ce71af5403c68d9fe1681b87dd4f7f32f1feee5784f0afe0753ad3bbf4f47.webp" class="mn" />
+                    </view>
+                    <view data-eid="n294" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n295" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        魔天河
+                        <image data-eid="n296" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n299" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        磁性低音炮，情绪拉满的百变大叔音！
+                      </view>
+                      <view data-eid="n300" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n301" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n302" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n305" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n306" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n307" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                </view>
+                <view data-eid="n308" class="{{cls.n308}} mn" style="{{sty.n308}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="采采">
+                  <view data-eid="n309" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n310" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n311" mode="scaleToFill" src="/assets/102c85afe3de3e9da34c6ab2f5097136c934b7666c8b12292d847667db5e7aee.webp" class="mn" />
+                    </view>
+                    <view data-eid="n314" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n315" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        采采
+                        <image data-eid="n316" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n319" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        温柔甜妹音，种草八卦全能王！
+                      </view>
+                      <view data-eid="n320" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n321" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n322" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n325" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n326" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n327" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                </view>
+                <view data-eid="n328" class="{{cls.n328}} mn" style="{{sty.n328}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="魔宏声">
+                  <view data-eid="n329" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n330" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n331" mode="scaleToFill" src="/assets/5550b15f06b2f1a43998bd1c092f401a838eb8e3f740f099d412b536f99af6db.webp" class="mn" />
+                    </view>
+                    <view data-eid="n334" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n335" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        魔宏声
+                        <image data-eid="n336" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n339" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        深沉大叔音，影视解说稳如老戏骨！
+                      </view>
+                      <view data-eid="n340" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n341" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n342" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n345" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n346" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n347" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                </view>
+                <view data-eid="n348" class="{{cls.n348}} mn" style="{{sty.n348}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="魔小昭">
+                  <view data-eid="n349" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n350" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n351" mode="scaleToFill" src="/assets/f7a9b35a618c5f46de24abfd711ad6af411c32b9283bf3328148b06c13396aac.webp" class="mn" />
+                    </view>
+                    <view data-eid="n354" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n355" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        魔小昭
+                        <image data-eid="n356" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n359" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        元气御姐音，温柔又可爱！
+                      </view>
+                      <view data-eid="n360" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n361" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n362" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n365" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n366" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n367" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                </view>
+                <view data-eid="n368" class="{{cls.n368}} mn" style="{{sty.n368}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="小柔">
+                  <view data-eid="n369" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n370" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n371" mode="scaleToFill" src="/assets/b5a8ac661c425f895b0ec3a3e02ae078df36d682a19196da056a0634aef90cef.webp" class="mn" />
+                    </view>
+                    <view data-eid="n374" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n375" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        小柔
+                        <image data-eid="n376" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n379" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        温柔甜妹音，治愈力MAX！
+                      </view>
+                      <view data-eid="n380" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n381" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n382" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n385" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n386" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n387" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                </view>
+                <view data-eid="n388" class="{{cls.n388}} mn" style="{{sty.n388}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="魔天轮">
+                  <view data-eid="n389" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n390" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n391" mode="scaleToFill" src="/assets/a3f5ab0e63df49c3a250bd2290298cb74c515ada728d87c63575b43f3745b888.webp" class="mn" />
+                    </view>
+                    <view data-eid="n394" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n395" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        魔天轮
+                        <image data-eid="n396" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n399" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        温柔气泡音男神，磁性撩人超苏！
+                      </view>
+                      <view data-eid="n400" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n401" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n402" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n405" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n406" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n407" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                </view>
+                <view data-eid="n408" class="{{cls.n408}} mn" style="{{sty.n408}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="满超ZN">
+                  <view data-eid="n409" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n410" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n411" mode="scaleToFill" src="/assets/00c90731fc60415debdf2f15008c29fa8a88ba4ea1e8d2e855dd0189e200960e.webp" class="mn" />
+                    </view>
+                    <view data-eid="n414" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n415" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        满超ZN
+                        <image data-eid="n416" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n419" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        磁性悬疑嗓，带你穿越武侠与战场！
+                      </view>
+                      <view data-eid="n420" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n421" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n422" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n425" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n426" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n427" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                </view>
+                <view data-eid="n428" class="{{cls.n428}} mn" style="{{sty.n428}}" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="onSpeaker" data-name="魔丽媛">
+                  <view data-eid="n429" class="h5-dl speaker mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n430" class="h5-dt mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n431" mode="scaleToFill" src="/assets/f79588007365952fc5303b9cd2cf6a9b0c054062db5699c529fa0b269d3941b9.webp" class="mn" />
+                    </view>
+                    <view data-eid="n434" class="h5-dd mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="n435" class="h5-h3 mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        魔丽媛
+                        <image data-eid="n436" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                      </view>
+                      <view data-eid="n439" class="h5-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        元气少女聊实事，自然又接地气！
+                      </view>
+                      <view data-eid="n440" class="h5-view style mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        风格选择：
+                        <view data-eid="n441" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                          默认
+                          <image data-eid="n442" mode="scaleToFill" src="/assets/848b1d6f93a1710d2c60419a02dbfb88c2bde358459281d7bedb5b28a8170c95.png" class="mn" />
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="n445" class="h5-div set-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <view data-eid="n446" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                    <view data-eid="n447" class="h5-div audio mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                  </view>
+                </view>
+              </view>
+            </view>
+          </view>
+          <view data-eid="n448" class="{{cls.n448}} mn" style="{{sty.n448}}">
+            {{txt.n448}}
+            <block wx:if="{{state === 'search-empty'}}">
+              <text data-eid="fsearch_empty_0_0" class="h5-i kong mn"></text>
+              <text data-eid="fsearch_empty_1_0" class="h5-span mn">
+                暂无发音人
+              </text>
+            </block>
+          </view>
+        </view>
+      </view>
+    </scroll-view>
+    <view data-eid="n451" hover-class="none" hover-start-time="50" hover-stay-time="400" class="mn">
+      <view data-eid="n452" class="{{cls.n452}} mn" style="{{sty.n452}}" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n453" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <block wx:if="{{state === 'voice-detail'}}">
+            <view data-eid="fvoice_detail_0_0" class="h5-view voice-detail-window voice-store-window active speacker-detail mn">
+              <view data-eid="fvoice_detail_0_1" class="container container-new nav-bar mn" style="height: 64px;">
+                <view data-eid="fvoice_detail_0_2" class="nav mn" style="height: 64px;">
+                  <view data-eid="fvoice_detail_0_3" class="status mn" style="height: 20px;"></view>
+                  <view data-eid="fvoice_detail_0_4" class="navbar mn" style="position: relative; height: 44px;">
+                    <view data-eid="fvoice_detail_0_5" class="h5-view custom-icon mn" style="width: 17px; height: 17px; padding: 5px;" hover-class="none" hover-start-time="50" hover-stay-time="400" bindtap="onDetailBack">
+                      <image data-eid="fvoice_detail_0_6" mode="scaleToFill" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAAXNSR0IArs4c6QAAAEJQTFRFAAAASUlJOzs7MTExMDAwMjIyMDAwMTExMDAwMTExMTExLy8vMDAwMDAwLy8vMDAwMDAwLy8vLy8vMDAwLy8vLy8vUgjYFAAAABV0Uk5TAAcNOTpCRUlLU1Rmrra4xcry+Pv+aKcs0wAAAQ1JREFUWMPt18sOgjAQheGCooxyU+n7v6pALLTQ25nZGVg2fP9Gkh6VOh/z3JsCev/Sla5/6xYpXF+6L12vkcLktV1YPFBYvF1otEYKP68/N3NStEhh9Y/tDCn4PFLw+/xCyOcWwj6vEPM5hbhPF1I+VUj7eCHHxwp5PlzI9aFCvvcXEO8rYP5YQP2+gHu3wPF2oWJ5q6B5fl/AvVvgeLvA80pVJjAULG9+P+zW83pWwfGMwvr9DbzC6gm7N48evXmPnlNwPV7Ye/Z+IOF+IOF+IOF+IOF+IOF+IOF+IOF+IOF+IOF+oHM/sAodbz+MtTkpe85+GJ/byVxA94Pt5wK6H1w/FW7gzVv/z3/mL7JURNfY5GBYAAAAAElFTkSuQmCC" class="mn" />
+                    </view>
+                  </view>
+                </view>
+              </view>
+              <scroll-view data-eid="fvoice_detail_0_9" class="inner inner1 mn" style="height: calc(100vh - 68px - 65px);" lower-threshold="50" refresher-background="#FFF" refresher-default-style="black" refresher-threshold="45" upper-threshold="50">
+                <view data-eid="fvoice_detail_0_13" class="voice-user-info mn">
+                  <view data-eid="fvoice_detail_0_14" class="user-info-wrapper mn">
+                    <view data-eid="fvoice_detail_0_15" class="voice-item-img svip mn">
+                      <image data-eid="fvoice_detail_0_16" class="voice-header-image mn" mode="scaleToFill" src="/assets/8e564e1cc823f80c2f854342d0c59f7d1daf9d5b4f55fbd935a1e86c8303537d.webp" />
+                    </view>
+                    <view data-eid="fvoice_detail_0_19" class="user-info mn">
+                      <view data-eid="fvoice_detail_0_20" class="introduction-wrapper mn">
+                        <view data-eid="fvoice_detail_0_21" class="name-wrapper mn">
+                          <view data-eid="fvoice_detail_0_22" class="name mn">
+                            魔云熙
+                          </view>
+                          <image data-eid="fvoice_detail_0_23" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" class="mn" />
+                        </view>
+                        <view data-eid="fvoice_detail_0_26" class="h5-div collect mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                      </view>
+                      <view data-eid="fvoice_detail_0_27" class="name-desc-1 mn">
+                        <view data-eid="fvoice_detail_0_28" class="num mn">
+                          11种风格 |
+                        </view>
+                        <view data-eid="fvoice_detail_0_29" class="style mn">
+                          燃爆解说界的超感青年男声！🔥
+                        </view>
+                      </view>
+                      <view data-eid="fvoice_detail_0_30" class="voice-type-wrapper mn">
+                        <view data-eid="fvoice_detail_0_31" class="voice-type mn">
+                          影视
+                        </view>
+                        <view data-eid="fvoice_detail_0_32" class="voice-type mn">
+                          情感
+                        </view>
+                        <view data-eid="fvoice_detail_0_33" class="voice-type mn">
+                          游戏
+                        </view>
+                        <view data-eid="fvoice_detail_0_34" class="voice-type mn">
+                          动漫
+                        </view>
+                      </view>
+                    </view>
+                  </view>
+                  <view data-eid="fvoice_detail_0_35" class="sub-num mn">
+                    <view data-eid="fvoice_detail_0_36" class="h5-span red-icon mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      *
+                    </view>
+                    该声音每次合成1个文字消耗2个字符
+                  </view>
+                </view>
+                <view data-eid="fvoice_detail_0_38" class="voice-user-info-tips mn">
+                  <text data-eid="fvoice_detail_0_39" class="mn">
+                    成为SVIP，可免费使用「魔云熙」的声音
+                  </text>
+                </view>
+                <view data-eid="fvoice_detail_0_41" class="voice-test mn">
+                  <view data-eid="fvoice_detail_0_42" class="test-text mn">
+                    这个伙计叫阿福，看起来五大三粗浑身肌肉，可却是个人尽皆知的废柴。每天只能在洪泰武馆端茶扫地，教头无聊就拿他当靶子，要求他打不还手骂不还口。阿福受尽屈辱，可他却没有实力反抗。面对欺压只能凉水冲脸，缓解内心窘境。
+                  </view>
+                  <view data-eid="fvoice_detail_0_43" class="test-audio-list mn">
+                    <view data-eid="fvoice_detail_0_44" class="audio-item mn">
+                      <view data-eid="fvoice_detail_0_45" class="h5-div default audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        <image data-eid="fvoice_detail_0_46" class="audio-btn mn" mode="scaleToFill" src="/assets/cde79597efb2ed700b23a33ddd9a62be416907f8ae95ccb16a412d71b9f841e3.png" />
+                      </view>
+                      <view data-eid="fvoice_detail_0_49" class="audio-type mn">
+                        默认
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_50" class="audio-item mn">
+                      <view data-eid="fvoice_detail_0_51" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        <image data-eid="fvoice_detail_0_52" class="audio-btn mood-btn mn" mode="scaleToFill" src="/assets/315e4af84753e29756bd07585b8f34d06f44d313119e091c19718cc8a4df1e88.png" />
+                      </view>
+                      <view data-eid="fvoice_detail_0_55" class="audio-type mn">
+                        悲伤
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_56" class="audio-item mn">
+                      <view data-eid="fvoice_detail_0_57" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        <image data-eid="fvoice_detail_0_58" class="audio-btn mood-btn mn" mode="scaleToFill" src="/pkg-shop-store/assets/a5bcbf86fb08af282ba3abda3a0f427d3e2cb8fc3983675f27357e89ab69e0d5.png" />
+                      </view>
+                      <view data-eid="fvoice_detail_0_61" class="audio-type mn">
+                        冷静
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_62" class="audio-item mn">
+                      <view data-eid="fvoice_detail_0_63" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        <image data-eid="fvoice_detail_0_64" class="audio-btn mood-btn mn" mode="scaleToFill" src="/assets/53973b8f1b43abc9c9e2853600dd34c4902931f476558ab485c79d1a0ab4b0ff.png" />
+                      </view>
+                      <view data-eid="fvoice_detail_0_67" class="audio-type mn">
+                        生气
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_68" class="audio-item mn">
+                      <view data-eid="fvoice_detail_0_69" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        <image data-eid="fvoice_detail_0_70" class="audio-btn mood-btn mn" mode="scaleToFill" src="/assets/af24637b312c44b256bd2a1a9ed1eb57a41b3abaee8bfdca0c52f8c7b19c9e5f.png" />
+                      </view>
+                      <view data-eid="fvoice_detail_0_73" class="audio-type mn">
+                        恐惧
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_74" class="audio-item mn">
+                      <view data-eid="fvoice_detail_0_75" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        <image data-eid="fvoice_detail_0_76" class="audio-btn mood-btn mn" mode="scaleToFill" src="/pkg-shop-store/assets/402c9f7133e5bb5b5f14f72b8e4d74ada49a16d7f9fa063165821d0417c6f043.png" />
+                      </view>
+                      <view data-eid="fvoice_detail_0_79" class="audio-type mn">
+                        严肃
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_80" class="audio-item mn">
+                      <view data-eid="fvoice_detail_0_81" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        <image data-eid="fvoice_detail_0_82" class="audio-btn mood-btn mn" mode="scaleToFill" src="/assets/847031839ffec5193f90419e0b4e198ca19c7b3098bab005f0de4c17a652a929.png" />
+                      </view>
+                      <view data-eid="fvoice_detail_0_85" class="audio-type mn">
+                        欢快
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_86" class="audio-item mn">
+                      <view data-eid="fvoice_detail_0_87" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        <image data-eid="fvoice_detail_0_88" class="audio-btn mood-btn mn" mode="scaleToFill" src="/pkg-shop-store/assets/8f401cb2ac144f8e73f35d0aa22453d898b6cf770785e1d00eefd470d636ef7f.png" />
+                      </view>
+                      <view data-eid="fvoice_detail_0_91" class="audio-type mn">
+                        助理
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_92" class="audio-item mn">
+                      <view data-eid="fvoice_detail_0_93" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        <image data-eid="fvoice_detail_0_94" class="audio-btn mood-btn mn" mode="scaleToFill" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" />
+                      </view>
+                      <view data-eid="fvoice_detail_0_97" class="audio-type mn">
+                        失望
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_98" class="audio-item mn">
+                      <view data-eid="fvoice_detail_0_99" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        <image data-eid="fvoice_detail_0_100" class="audio-btn mood-btn mn" mode="scaleToFill" src="/pkg-shop-store/assets/37c96ed727b1370459f7b6a83baf1557089988e20522aef82d8a48572ecc19d8.png" />
+                      </view>
+                      <view data-eid="fvoice_detail_0_103" class="audio-type mn">
+                        抱怨
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_104" class="audio-item mn">
+                      <view data-eid="fvoice_detail_0_105" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                        <image data-eid="fvoice_detail_0_106" class="audio-btn mood-btn mn" mode="scaleToFill" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" />
+                      </view>
+                      <view data-eid="fvoice_detail_0_109" class="audio-type mn">
+                        不安
+                      </view>
+                    </view>
+                  </view>
+                </view>
+                <view data-eid="fvoice_detail_0_110" class="voice-works mn">
+                  <view data-eid="fvoice_detail_0_111" class="title-wrapper mn">
+                    <view data-eid="fvoice_detail_0_112" class="mn">
+                      精彩作品
+                    </view>
+                  </view>
+                  <view data-eid="fvoice_detail_0_113" class="tag-wrapper mn">
+                    <view data-eid="fvoice_detail_0_114" class="h5-view tag-item tag-active mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      影视
+                    </view>
+                    <view data-eid="fvoice_detail_0_115" class="h5-view tag-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      动漫
+                    </view>
+                    <view data-eid="fvoice_detail_0_116" class="h5-view tag-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      动物
+                    </view>
+                    <view data-eid="fvoice_detail_0_117" class="h5-view tag-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      生活
+                    </view>
+                    <view data-eid="fvoice_detail_0_118" class="h5-view tag-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      娱乐
+                    </view>
+                    <view data-eid="fvoice_detail_0_119" class="h5-view tag-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      商业
+                    </view>
+                    <view data-eid="fvoice_detail_0_120" class="h5-view tag-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      科教
+                    </view>
+                    <view data-eid="fvoice_detail_0_121" class="h5-view tag-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      体育
+                    </view>
+                  </view>
+                  <view data-eid="fvoice_detail_0_122" class="work-list mn">
+                    <view data-eid="fvoice_detail_0_123" class="h5-view work-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="fvoice_detail_0_124" class="work-img mn" style="background-image: url(&quot;data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==&quot;);">
+                        <view data-eid="fvoice_detail_0_125" class="work-img-mask mn"></view>
+                        <view data-eid="fvoice_detail_0_126" class="author mn">
+                          @高胖胖影视
+                        </view>
+                        <view data-eid="fvoice_detail_0_127" class="good-wrapper mn">
+                          <text data-eid="fvoice_detail_0_128" class="like-count mn">
+                            188.5W
+                          </text>
+                        </view>
+                      </view>
+                      <view data-eid="fvoice_detail_0_130" class="work-title mn">
+                        第1集 | 你相信一见钟情吗
+                      </view>
+                      <view data-eid="fvoice_detail_0_131" class="work-desc mn">
+                        你相信一见钟情吗#五月的青春 #韩剧推荐 #爱情
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_132" class="h5-view work-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="fvoice_detail_0_133" class="work-img mn" style="background-image: url(&quot;data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==&quot;);">
+                        <view data-eid="fvoice_detail_0_134" class="work-img-mask mn"></view>
+                        <view data-eid="fvoice_detail_0_135" class="author mn">
+                          @灰灰探影
+                        </view>
+                        <view data-eid="fvoice_detail_0_136" class="good-wrapper mn">
+                          <text data-eid="fvoice_detail_0_137" class="like-count mn">
+                            185.2W
+                          </text>
+                        </view>
+                      </view>
+                      <view data-eid="fvoice_detail_0_139" class="work-title mn">
+                        第1集 | 大兵在战场捡到美女照片，希望这个世界没有战争！
+                      </view>
+                      <view data-eid="fvoice_detail_0_140" class="work-desc mn">
+                        大兵在战场捡到美女照片，希望这个世界没有战争！
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_141" class="h5-view work-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="fvoice_detail_0_142" class="work-img mn" style="background-image: url(&quot;data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==&quot;);">
+                        <view data-eid="fvoice_detail_0_143" class="work-img-mask mn"></view>
+                        <view data-eid="fvoice_detail_0_144" class="author mn">
+                          @阿生说剧
+                        </view>
+                        <view data-eid="fvoice_detail_0_145" class="good-wrapper mn">
+                          <text data-eid="fvoice_detail_0_146" class="like-count mn">
+                            176.8W
+                          </text>
+                        </view>
+                      </view>
+                      <view data-eid="fvoice_detail_0_148" class="work-title mn">
+                        第1集 | 雷队胆子真大竟然市长的车也敢搜查，结果真精彩
+                      </view>
+                      <view data-eid="fvoice_detail_0_149" class="work-desc mn">
+                        雷队胆子真大竟然市长的车也敢搜查，结果真精彩#军旅
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_150" class="h5-view work-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="fvoice_detail_0_151" class="work-img mn" style="background-image: url(&quot;data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==&quot;);">
+                        <view data-eid="fvoice_detail_0_152" class="work-img-mask mn"></view>
+                        <view data-eid="fvoice_detail_0_153" class="author mn">
+                          @贝拉追剧
+                        </view>
+                        <view data-eid="fvoice_detail_0_154" class="good-wrapper mn">
+                          <text data-eid="fvoice_detail_0_155" class="like-count mn">
+                            131.3W
+                          </text>
+                        </view>
+                      </view>
+                      <view data-eid="fvoice_detail_0_157" class="work-title mn">
+                        第1集 | 原来最极致的悲伤是-沉默！
+                      </view>
+                      <view data-eid="fvoice_detail_0_158" class="work-desc mn">
+                        原来最极致的悲伤是-沉默！ #推荐电影 #高分电影 #破碎人生 #电影解说
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_159" class="h5-view work-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="fvoice_detail_0_160" class="work-img mn" style="background-image: url(&quot;data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==&quot;);">
+                        <view data-eid="fvoice_detail_0_161" class="work-img-mask mn"></view>
+                        <view data-eid="fvoice_detail_0_162" class="author mn">
+                          @老白影视
+                        </view>
+                        <view data-eid="fvoice_detail_0_163" class="good-wrapper mn">
+                          <text data-eid="fvoice_detail_0_164" class="like-count mn">
+                            109.3W
+                          </text>
+                        </view>
+                      </view>
+                      <view data-eid="fvoice_detail_0_166" class="work-title mn">
+                        《王者》
+                      </view>
+                      <view data-eid="fvoice_detail_0_167" class="work-desc mn">
+                        混混发现学习能力超强  竟然参选总统 只为给朋友报仇#电影解说
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_168" class="h5-view work-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="fvoice_detail_0_169" class="work-img mn" style="background-image: url(&quot;data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==&quot;);">
+                        <view data-eid="fvoice_detail_0_170" class="work-img-mask mn"></view>
+                        <view data-eid="fvoice_detail_0_171" class="author mn">
+                          @高胖胖影视
+                        </view>
+                        <view data-eid="fvoice_detail_0_172" class="good-wrapper mn">
+                          <text data-eid="fvoice_detail_0_173" class="like-count mn">
+                            188.5W
+                          </text>
+                        </view>
+                      </view>
+                      <view data-eid="fvoice_detail_0_175" class="work-title mn">
+                        第1集 | 你相信一见钟情吗
+                      </view>
+                      <view data-eid="fvoice_detail_0_176" class="work-desc mn">
+                        你相信一见钟情吗#五月的青春 #韩剧推荐 #爱情
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_177" class="h5-view work-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="fvoice_detail_0_178" class="work-img mn" style="background-image: url(&quot;data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==&quot;);">
+                        <view data-eid="fvoice_detail_0_179" class="work-img-mask mn"></view>
+                        <view data-eid="fvoice_detail_0_180" class="author mn">
+                          @灰灰探影
+                        </view>
+                        <view data-eid="fvoice_detail_0_181" class="good-wrapper mn">
+                          <text data-eid="fvoice_detail_0_182" class="like-count mn">
+                            185.2W
+                          </text>
+                        </view>
+                      </view>
+                      <view data-eid="fvoice_detail_0_184" class="work-title mn">
+                        第1集 | 大兵在战场捡到美女照片，希望这个世界没有战争！
+                      </view>
+                      <view data-eid="fvoice_detail_0_185" class="work-desc mn">
+                        大兵在战场捡到美女照片，希望这个世界没有战争！
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_186" class="h5-view work-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="fvoice_detail_0_187" class="work-img mn" style="background-image: url(&quot;data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==&quot;);">
+                        <view data-eid="fvoice_detail_0_188" class="work-img-mask mn"></view>
+                        <view data-eid="fvoice_detail_0_189" class="author mn">
+                          @阿生说剧
+                        </view>
+                        <view data-eid="fvoice_detail_0_190" class="good-wrapper mn">
+                          <text data-eid="fvoice_detail_0_191" class="like-count mn">
+                            176.8W
+                          </text>
+                        </view>
+                      </view>
+                      <view data-eid="fvoice_detail_0_193" class="work-title mn">
+                        第1集 | 雷队胆子真大竟然市长的车也敢搜查，结果真精彩
+                      </view>
+                      <view data-eid="fvoice_detail_0_194" class="work-desc mn">
+                        雷队胆子真大竟然市长的车也敢搜查，结果真精彩#军旅
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_195" class="h5-view work-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="fvoice_detail_0_196" class="work-img mn" style="background-image: url(&quot;data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==&quot;);">
+                        <view data-eid="fvoice_detail_0_197" class="work-img-mask mn"></view>
+                        <view data-eid="fvoice_detail_0_198" class="author mn">
+                          @贝拉追剧
+                        </view>
+                        <view data-eid="fvoice_detail_0_199" class="good-wrapper mn">
+                          <text data-eid="fvoice_detail_0_200" class="like-count mn">
+                            131.3W
+                          </text>
+                        </view>
+                      </view>
+                      <view data-eid="fvoice_detail_0_202" class="work-title mn">
+                        第1集 | 原来最极致的悲伤是-沉默！
+                      </view>
+                      <view data-eid="fvoice_detail_0_203" class="work-desc mn">
+                        原来最极致的悲伤是-沉默！ #推荐电影 #高分电影 #破碎人生 #电影解说
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_204" class="h5-view work-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <view data-eid="fvoice_detail_0_205" class="work-img mn" style="background-image: url(&quot;data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==&quot;);">
+                        <view data-eid="fvoice_detail_0_206" class="work-img-mask mn"></view>
+                        <view data-eid="fvoice_detail_0_207" class="author mn">
+                          @老白影视
+                        </view>
+                        <view data-eid="fvoice_detail_0_208" class="good-wrapper mn">
+                          <text data-eid="fvoice_detail_0_209" class="like-count mn">
+                            109.3W
+                          </text>
+                        </view>
+                      </view>
+                      <view data-eid="fvoice_detail_0_211" class="work-title mn">
+                        《王者》
+                      </view>
+                      <view data-eid="fvoice_detail_0_212" class="work-desc mn">
+                        混混发现学习能力超强  竟然参选总统 只为给朋友报仇#电影解说
+                      </view>
+                    </view>
+                    <view data-eid="fvoice_detail_0_213" class="loading-wrapper mn">
+                      正在努力加载中...
+                    </view>
+                  </view>
+                </view>
+              </scroll-view>
+            </view>
+          </block>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n454" class="container container-new mn"></view>
+    <view data-eid="n455" class="fix-section mn">
+      <view data-eid="n456" class="container bottom-nav mn">
+        <view data-eid="n457" class="fix-section bottom-tabbar shadow mn">
+          <view data-eid="n458" class="item mn" hover-class="hover-class" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="goTab" data-to="pages/editor/editor">
+            <navigator data-eid="n459" style="cursor: pointer;" app-id="" delta="1" extra-data="null" hover-class="none" hover-start-time="50" hover-stay-time="600" open-type="redirect" path="" target="self" url="/pages/editor/editor" version="version" class="mn">
+              <image data-eid="n460" class="item-icon mn" mode="scaleToFill" src="/assets/ad3a824131899fdbd7977752ab57ec49f13006b064baec832218ca6a03f21bbd.png" />
+              <text data-eid="n463" class="item-name mn">
+                配音
+              </text>
+            </navigator>
+          </view>
+          <view data-eid="n465" class="item mn" hover-class="hover-class" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="goTab" data-to="pkg-tool/tool/tool">
+            <navigator data-eid="n466" style="cursor: pointer;" app-id="" delta="1" extra-data="null" hover-class="none" hover-start-time="50" hover-stay-time="600" open-type="redirect" path="" target="self" url="/pages/tool/tool" version="version" class="mn">
+              <image data-eid="n467" class="item-icon mn" mode="scaleToFill" src="/assets/7f42b10298f352d2a06781e17ac63e8fc0807fd2fef6ab1eacd3b1638fc526da.png" />
+              <view data-eid="n470" class="item-name mn">
+                工具
+              </view>
+            </navigator>
+          </view>
+          <view data-eid="n471" class="item active mn" hover-class="hover-class" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="goTab" data-to="pkg-shop/voice-shop/voice-shop">
+            <image data-eid="n472" class="item-icon mn" mode="scaleToFill" src="/pkg-shop-store/assets/25d796b616f97fbb70d5189f68f071d50f1e112f205cfe728172a65c4a2adf95.png" />
+            <view data-eid="n475" class="item-name active mn">
+              声音
+            </view>
+          </view>
+          <view data-eid="n476" class="item mn" hover-class="hover-class" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="goTab" data-to="pkg-mine/mine-new/mine-new">
+            <navigator data-eid="n477" style="cursor: pointer;" app-id="" delta="1" extra-data="null" hover-class="none" hover-start-time="50" hover-stay-time="600" open-type="redirect" path="" target="self" url="/pages/mine-new/mine-new" version="version" class="mn">
+              <image data-eid="n478" class="item-icon mn" mode="scaleToFill" src="/assets/8b190a0bb1840f9272c793cc9b2b404fdbe612d66d7e58ee74a6aacb54c70796.png" />
+              <view data-eid="n481" class="item-name mn">
+                我的
+              </view>
+            </navigator>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n482" hover-class="none" hover-start-time="50" hover-stay-time="400" class="mn">
+      <view data-eid="n483" class="h5-view nut-overlay mn" style="animation-duration: 0.3s; z-index: 2000; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+      <view data-eid="n484" class="h5-view nut-popup round popup-bottom van-popup-link mn" style="z-index: 2000; animation-duration: 0.3s; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n485" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n486" class="voice-search-title-wrapper mn">
+            <view data-eid="n487" class="h5-view close mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <image data-eid="n488" class="close_img mn" mode="scaleToFill" src="/assets/fdf06a185a9646955f66ef3c9a5d0c9cbdbbb02506081dabe4c9406e83c25ddc.png" />
+            </view>
+            <text data-eid="n491" class="title mn">
+              短视频链接搜索
+            </text>
+          </view>
+          <view data-eid="n493" class="search-content-wrapper mn">
+            <view data-eid="n494" class="search-content mn">
+              <textarea data-eid="n495" class="h5-textarea link-wrapper mn" confirm-type="return" maxlength="900" name="" placeholder="智能识别视频中的声音，匹配相似发音人，支持抖音、快手、西瓜视频等链接" placeholder-class="link-placeholder" value="{{text}}" bindinput="onInput"></textarea>
+              <view data-eid="n502" class="search-btn-wrapper mn">
+                <view data-eid="n503" class="h5-view btn clear mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  清空
+                </view>
+                <view data-eid="n504" class="h5-view btn paste mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  粘贴
+                </view>
+              </view>
+            </view>
+            <button data-eid="n505" class="h5-button nut-button nut-button--info nut-button--normal nut-button--round btn start-link-btn mn" hover-class="button-hover" hover-start-time="20" hover-stay-time="70" open-type="" size="default" aria-disabled="false">
+              <view data-eid="n506" class="nut-button__warp mn">
+                <view data-eid="n507" class="mn">
+                  开始搜索
+                </view>
+              </view>
+            </button>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n508" hover-class="none" hover-start-time="50" hover-stay-time="400" class="mn">
+      <view data-eid="n509" class="h5-view nut-overlay mn" style="animation-duration: 0.3s; z-index: 2000; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+      <view data-eid="n510" class="h5-view nut-popup round popup-bottom van-popup-change-style mn" style="z-index: 2000; animation-duration: 0.3s; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n511" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n512" class="change-style-title mn">
+            <view data-eid="n513" class="h5-view close mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <image data-eid="n514" class="close_img mn" mode="scaleToFill" src="/assets/fdf06a185a9646955f66ef3c9a5d0c9cbdbbb02506081dabe4c9406e83c25ddc.png" />
+            </view>
+            <text data-eid="n517" class="title mn">
+              情绪选择
+            </text>
+          </view>
+          <view data-eid="n519" class="style-list-main mn">
+            <view data-eid="n520" class="h5-ul mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+          </view>
+          <view data-eid="n521" class="change-btn mn">
+            <view data-eid="n522" class="h5-view inner btn mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              确认
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n523" hover-class="none" hover-start-time="50" hover-stay-time="400" class="mn">
+      <view data-eid="n524" class="h5-view nut-overlay mn" style="animation-duration: 0.3s; z-index: 2000; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+      <view data-eid="n525" class="h5-view nut-popup round popup-center mn" style="z-index: 2000; animation-duration: 0.3s; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n526" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n527" class="nut-dialog nut-cusDialog mn">
+            <view data-eid="n528" class="nut-dialog__header mn">
+              温馨提示
+            </view>
+            <view data-eid="n529" class="nut-dialog__content mn" style="text-align: center;">
+              <view data-eid="n530" class="mn"></view>
+            </view>
+            <view data-eid="n531" class="nut-dialog__footer horizontal mn">
+              <button data-eid="n532" class="h5-button nut-button nut-button--primary nut-button--small nut-button--round nut-button--plain nut-dialog__footer-cancel mn" hover-class="button-hover" hover-start-time="20" hover-stay-time="70" open-type="" size="default" aria-disabled="false">
+                <view data-eid="n533" class="nut-button__warp mn">
+                  <view data-eid="n534" class="mn">
+                    取消
+                  </view>
+                </view>
+              </button>
+              <button data-eid="n535" class="h5-button nut-button nut-button--primary nut-button--small nut-button--round nut-dialog__footer-ok mn" hover-class="button-hover" hover-start-time="20" hover-stay-time="70" open-type="" size="default" aria-disabled="false">
+                <view data-eid="n536" class="nut-button__warp mn">
+                  <view data-eid="n537" class="mn">
+                    去购买
+                  </view>
+                </view>
+              </button>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+<!-- V17：声音商店搜索状态条 + 发音人动态详情（原创设计，本地 Mock 驱动） -->
+<view wx:if="{{searching}}" class="v17-shop-status" data-testid="search-loading">正在搜索本地 Mock…</view>
+<view wx:if="{{searchError}}" class="v17-shop-status is-err" bindtap="onSearchRetry" data-testid="search-error">{{searchError}}（点此重试）</view>
+<view wx:if="{{!searching && !searchError && searchHits !== null && searchHits !== undefined && q}}" class="v17-shop-status" data-testid="search-count">找到 {{searchHits}} 位发音人</view>
+<view wx:if="{{detailVisible}}" class="v17-detail-mask" data-testid="speaker-detail" catchtap="closeSpeakerDetail">
+  <view class="v17-detail-card" catchtap="noop">
+    <view class="v17-detail-head">
+      <text class="v17-detail-title">{{detailSpeaker ? detailSpeaker.name : detailName}}</text>
+      <text class="v17-detail-close" catchtap="closeSpeakerDetail">关闭</text>
+    </view>
+    <view wx:if="{{detailLoading}}" class="v17-detail-state">正在加载发音人详情…</view>
+    <view wx:elif="{{detailError}}" class="v17-detail-state is-err">{{detailError}}</view>
+    <view wx:else class="v17-detail-body">
+      <view class="v17-detail-tags">
+        <text wx:for="{{detailSpeaker.tags}}" wx:key="*this" class="v17-tag">{{item}}</text>
+      </view>
+      <text class="v17-detail-meta">{{detailSpeaker.gender}} · {{detailSpeaker.lang}} · 示例发音人（本地 Mock）</text>
+      <text class="v17-detail-intro">{{detailSpeaker.intro}}</text>
+      <view class="v17-detail-row"><text class="v17-detail-label">情感</text><text>{{detailSpeaker.emotions}}</text></view>
+      <view class="v17-detail-row"><text class="v17-detail-label">风格</text><text>{{detailSpeaker.styles}}</text></view>
+      <view class="v17-detail-row"><text class="v17-detail-label">试听文本</text><text>{{detailSpeaker.sampleText}}</text></view>
+      <view class="v17-detail-actions">
+        <view class="v17-detail-btn" catchtap="closeSpeakerDetail">仅本地演示（不发起合成）</view>
+      </view>
+    </view>
+  </view>
+</view>
+</view>

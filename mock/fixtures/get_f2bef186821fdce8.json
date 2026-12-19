@@ -1,0 +1,27 @@
+{
+ "key": "GET /tts-web-api/v1/mediaPlayer/getUserSpeakerByType",
+ "fixture": {
+  "data": {
+   "历史": [
+    {
+     "speaker": "mercury_xiaoxiao_48k",
+     "originSpeaker": "mercury_xiaoxiao_48k",
+     "speed": "1.0",
+     "pitch": "0"
+    },
+    {
+     "speaker": "yangjingv_meet_24k@cheerful",
+     "originSpeaker": "yangjingv_meet_24k",
+     "speed": "1",
+     "pitch": "0"
+    }
+   ],
+   "已购": [],
+   "收藏": [],
+   "我的": [],
+   "体验会员": []
+  },
+  "code": 200,
+  "message": "OK"
+ }
+}

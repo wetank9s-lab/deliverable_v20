@@ -1,0 +1,122 @@
+{
+  "id": "pages/mine-new/mine-new#vip-service",
+  "page": "pages/mine-new/mine-new",
+  "state": "vip-service",
+  "label": "会员服务（成为会员页）",
+  "route": "pages/recharge-vip/recharge-vip",
+  "frameId": "9FF4266C5FDC55FCBCAC13BB3367C146",
+  "frameUrl": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+  "frameTitle": "Page-Frame",
+  "appVersion": "416",
+  "capturedAt": "2026-12-18T10:44:09.513Z",
+  "durationMs": 981,
+  "viewport": {
+    "iw": 414,
+    "ih": 781,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "scrollW": 414,
+    "scrollH": 781
+  },
+  "counts": {
+    "wxView": 317,
+    "wxImage": 147,
+    "elements": 929,
+    "visibleElements": 151,
+    "hiddenElements": 778,
+    "textNodesInTree": 127,
+    "cssSheets": 6,
+    "cssRules": 2516,
+    "fontFaces": 12,
+    "assets": 96,
+    "pseudos": 1
+  },
+  "otherFrames": [
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/mine-new/mine-new",
+      "wxView": 73
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    }
+  ],
+  "screenshot": {
+    "file": "screenshot.png",
+    "bytes": 114846,
+    "sha256": "c2b7e1b730c6eaf71b9c685eefa602195cedac2fab32f5b1a658a06887940290",
+    "viewport": [
+      414,
+      781
+    ]
+  },
+  "shotFrameBodyIs": "pages/recharge-vip/recharge-vip",
+  "shotSource": "windows-gdi（真实画面）",
+  "visibleFrames": [
+    "pages/mine-new/mine-new",
+    "pages/recharge-vip/recharge-vip"
+  ],
+  "frameTargetBasis": "top-most（遮挡关系判定）",
+  "frameVerdictChain": [
+    {
+      "marked": true,
+      "level": 1,
+      "index": 1,
+      "frames": 5,
+      "bodyIs": "pages/recharge-vip/recharge-vip",
+      "src": "page-frame.html",
+      "rect": [
+        0,
+        0,
+        414,
+        781
+      ],
+      "votes": [
+        [
+          1,
+          6
+        ]
+      ],
+      "hostBodyIs": null
+    },
+    {
+      "marked": false,
+      "reason": "no-iframe",
+      "hostBodyIs": "pages/recharge-vip/recharge-vip"
+    }
+  ],
+  "topFrameUnknown": false,
+  "frameConsistent": true,
+  "actions": [
+    {
+      "a": "wait",
+      "ms": 608,
+      "ok": true
+    }
+  ],
+  "provenances": {
+    "tree": "业务 frame 内 DOM 遍历（层级/全属性/文本/内联样式）",
+    "computed": "业务 frame getComputedStyle + getBoundingClientRect（运行时生效值，含 ::before/::after）",
+    "css": "业务 frame CSSOM cssRules.cssText（保留选择器、顺序、@media、@font-face、CSS 变量）",
+    "domSnapshot": "CDP DOMSnapshot（交叉校验）",
+    "screenshot": "Windows GDI 屏幕截取（真实画面）；CDP captureScreenshot 仅作回退并标注可能为旧帧"
+  }
+}

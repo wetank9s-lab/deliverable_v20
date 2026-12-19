@@ -1,0 +1,8 @@
+{
+ "key": "GET /moyin-account/v1/wallet/getUserPackageAuth",
+ "fixture": {
+  "data": [],
+  "code": 200,
+  "message": "OK"
+ }
+}

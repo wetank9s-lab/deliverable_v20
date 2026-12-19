@@ -1,0 +1,182 @@
+{
+  "id": "pages/mine-new/mine-new#default",
+  "page": "pages/mine-new/mine-new",
+  "state": "default",
+  "label": "我的 tab 默认态",
+  "route": "pages/mine-new/mine-new",
+  "frameId": "FA03036A99583262DFFB909655534F8E",
+  "frameUrl": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+  "frameTitle": "Page-Frame",
+  "appVersion": "416",
+  "capturedAt": "2026-12-13T13:44:10.020Z",
+  "durationMs": 897,
+  "viewport": {
+    "iw": 414,
+    "ih": 781,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "scrollW": 414,
+    "scrollH": 918
+  },
+  "counts": {
+    "wxView": 73,
+    "wxImage": 26,
+    "elements": 172,
+    "visibleElements": 126,
+    "hiddenElements": 46,
+    "textNodesInTree": 37,
+    "cssSheets": 6,
+    "cssRules": 2307,
+    "fontFaces": 12,
+    "assets": 92,
+    "pseudos": 1
+  },
+  "otherFrames": [
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 282
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 282
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 281
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 281
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 281
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 281
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 281
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    }
+  ],
+  "screenshot": {
+    "file": "screenshot.png",
+    "bytes": 121723,
+    "sha256": "3bdd5db500524eff716d4454598f411438ec471bb5f0b3f5cd30f55ff4c90cd2",
+    "viewport": [
+      414,
+      781
+    ]
+  },
+  "shotFrameBodyIs": "pages/mine-new/mine-new",
+  "shotSource": "windows-gdi（真实画面）",
+  "visibleFrames": [
+    "pages/editor/editor",
+    "pages/editor/editor",
+    "pages/editor/editor",
+    "pages/editor/editor",
+    "pages/editor/editor",
+    "pages/editor/editor",
+    "pages/editor/editor",
+    "pages/mine-new/mine-new"
+  ],
+  "frameTargetBasis": "top-most（遮挡关系判定）",
+  "frameVerdictChain": [
+    {
+      "marked": true,
+      "level": 1,
+      "index": 7,
+      "frames": 11,
+      "bodyIs": "pages/mine-new/mine-new",
+      "src": "page-frame.html",
+      "rect": [
+        0,
+        0,
+        414,
+        781
+      ],
+      "votes": [
+        [
+          7,
+          6
+        ]
+      ],
+      "hostBodyIs": null
+    },
+    {
+      "marked": false,
+      "reason": "no-iframe",
+      "hostBodyIs": "pages/mine-new/mine-new"
+    }
+  ],
+  "topFrameUnknown": false,
+  "frameConsistent": true,
+  "actions": [
+    {
+      "a": "tap",
+      "text": "我的",
+      "seq": "touch",
+      "wait": 3000,
+      "ok": true,
+      "at": {
+        "x": 362.3,
+        "y": 763
+      },
+      "el": {
+        "x": 362.25,
+        "y": 763,
+        "w": 26,
+        "h": 20,
+        "tag": "wx-view",
+        "cls": "item-name",
+        "sid": "_FoZ"
+      },
+      "dispatch": {
+        "ok": true,
+        "mode": "touch",
+        "events": [
+          "touch"
+        ],
+        "target": "wx-view",
+        "cls": "item-name"
+      }
+    }
+  ],
+  "provenances": {
+    "tree": "业务 frame 内 DOM 遍历（层级/全属性/文本/内联样式）",
+    "computed": "业务 frame getComputedStyle + getBoundingClientRect（运行时生效值，含 ::before/::after）",
+    "css": "业务 frame CSSOM cssRules.cssText（保留选择器、顺序、@media、@font-face、CSS 变量）",
+    "domSnapshot": "CDP DOMSnapshot（交叉校验）",
+    "screenshot": "Windows GDI 屏幕截取（真实画面）；CDP captureScreenshot 仅作回退并标注可能为旧帧"
+  }
+}

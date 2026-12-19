@@ -1,0 +1,8 @@
+{
+ "usingComponents": {},
+ "disableScroll": false,
+ "navigationStyle": "default",
+ "navigationBarTitleText": "魔音工坊",
+ "navigationBarBackgroundColor": "#ffffff",
+ "navigationBarTextStyle": "black"
+}

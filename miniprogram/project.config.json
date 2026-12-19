@@ -1,0 +1,16 @@
+{
+ "description": "Moyin 416 rebuild (V15 all captured pages)",
+ "projectname": "moyin-rebuild-416",
+ "appid": "wx6b79d2581cd08d33",
+ "compileType": "miniprogram",
+ "libVersion": "3.0.0",
+ "setting": {
+  "urlCheck": false,
+  "es6": true,
+  "enhance": false,
+  "postcss": false,
+  "minified": false,
+  "bigPackageSizeSupport": true
+ },
+ "condition": {}
+}

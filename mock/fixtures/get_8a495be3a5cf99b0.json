@@ -1,0 +1,7 @@
+{
+ "key": "GET /moyin-account/v1/activity/registerNewUser/getActivityInfo",
+ "fixture": {
+  "code": 90001,
+  "message": ""
+ }
+}

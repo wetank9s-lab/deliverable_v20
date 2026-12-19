@@ -1,0 +1,6 @@
+<!-- V17：消费记录 H5 业务容器页（业务 UI/状态在 /order.html 模块，本地 Mock /api/order/list）
+     V20：地址由集中环境配置注入；环境未配置时显示受阻提示（blocked），不加载 web-view。 -->
+<view class="page-root">
+  <view wx:if="{{blocked}}" class="env-blocked">{{blockedReason}}</view>
+  <web-view wx:elif="{{h5Url}}" src="{{h5Url}}" bindmessage="onMessage"></web-view>
+</view>

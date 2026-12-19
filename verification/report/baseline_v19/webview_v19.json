@@ -1,0 +1,1102 @@
+{
+ "at": "2026-12-18T13:07:56.358Z",
+ "version": "V19",
+ "tool": "Chromium(playwright-core) + vite dev 127.0.0.1:5180 + offline mock 127.0.0.1:5195",
+ "mockHealth": {
+  "ok": true,
+  "mode": "offline-mock",
+  "version": "v19",
+  "production": false,
+  "capabilities": {
+   "mediaParsing": false,
+   "durationValidation": "request-field-only",
+   "extraction": "mock-local",
+   "invoicing": "mock-only"
+  }
+ },
+ "checks": [
+  {
+   "group": "fab",
+   "name": "414×653：+ 按钮完整在视口内（46×46，底边距 22，不再被裁切）",
+   "ok": true,
+   "detail": {
+    "fab": {
+     "x": 354,
+     "y": 585,
+     "w": 46,
+     "h": 46,
+     "right": 400,
+     "bottom": 631
+    },
+    "vp": {
+     "w": 414,
+     "h": 653
+    }
+   }
+  },
+  {
+   "group": "fab",
+   "name": "414×653：+ 按钮 9 点命中测试全部命中（完整圆形点击区域）",
+   "ok": true,
+   "detail": {
+    "pts": 9,
+    "passed": 9
+   }
+  },
+  {
+   "group": "fab",
+   "name": "414×653：历史页无横向溢出",
+   "ok": true,
+   "detail": {
+    "sw": 414,
+    "cw": 414,
+    "sh": 653,
+    "ch": 653
+   }
+  },
+  {
+   "group": "fab",
+   "name": "点击 + 中心 → 打开提取方式弹层",
+   "ok": true
+  },
+  {
+   "group": "fab",
+   "name": "历史列表滚到底：最后一条记录不被 + 按钮遮挡（底部预留 ≥ 96px）",
+   "ok": true,
+   "detail": {
+    "lastBottom": 283.5,
+    "fabTop": 585,
+    "ok": true
+   }
+  },
+  {
+   "group": "fab",
+   "name": "安全区 34px：+ 按钮上移（底边距 22+34=56），底部边缘仍可命中",
+   "ok": true,
+   "detail": {
+    "fab": {
+     "x": 354,
+     "y": 551,
+     "w": 46,
+     "h": 46,
+     "right": 400,
+     "bottom": 597
+    },
+    "vp": {
+     "w": 414,
+     "h": 653
+    },
+    "hit": [
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "group": "fab",
+   "name": "320×480：+ 按钮仍完整可见（底边距 22）且无横向溢出",
+   "ok": true,
+   "detail": {
+    "fab": {
+     "x": 260,
+     "y": 412,
+     "w": 46,
+     "h": 46,
+     "right": 306,
+     "bottom": 458
+    },
+    "overflow": {
+     "sw": 320,
+     "cw": 320,
+     "sh": 480,
+     "ch": 480
+    }
+   }
+  },
+  {
+   "group": "toast",
+   "name": "申请开票 → 显示离线 Mock 提示",
+   "ok": true
+  },
+  {
+   "group": "toast",
+   "name": "切换分类（已开票订单）→ 提示立即清除（不残留）",
+   "ok": true,
+   "detail": {
+    "tipAfterTab": 0
+   }
+  },
+  {
+   "group": "toast",
+   "name": "已开票详情页：无任何残留提示（V18 截图残留修复）",
+   "ok": true
+  },
+  {
+   "group": "toast",
+   "name": "切换分类（其他订单）→ 无残留提示",
+   "ok": true
+  },
+  {
+   "group": "toast",
+   "name": "申请开票后打开月份弹层/切换月份 → 提示清除",
+   "ok": true,
+   "detail": {
+    "tipAfterOpenMonth": 0,
+    "tipAfterMonth": 0
+   }
+  },
+  {
+   "group": "toast",
+   "name": "进入开票历史子页：无残余提示",
+   "ok": true
+  },
+  {
+   "group": "toast",
+   "name": "返回消费记录并等待 2.4s：无延迟冒出的残留提示（定时器已随卸载清理）",
+   "ok": true,
+   "detail": {
+    "tipAfterBack": 0
+   }
+  },
+  {
+   "group": "toast",
+   "name": "提示 2.2s 后自动消失",
+   "ok": true
+  },
+  {
+   "group": "duration-client",
+   "name": "客户端：浏览器解码真实 3s MP4 元数据（file-meta 显示 00:03），请求携带 durationSec≈3",
+   "ok": true,
+   "detail": {
+    "meta": "2 KB · 00:03",
+    "post": {
+     "fileName": "wv_demo_3s.mp4",
+     "size": 1681,
+     "durationSec": 3
+    }
+   }
+  },
+  {
+   "group": "duration-client",
+   "name": "客户端：成功响应来自 Mock，并标注 validation.mediaParsed=false（说明响应时长不是服务端解析媒体所得）",
+   "ok": true,
+   "detail": {
+    "status": 200,
+    "validation": {
+     "mediaParsed": false,
+     "durationSource": "request-field"
+    }
+   }
+  },
+  {
+   "group": "duration-client",
+   "name": "客户端：真实 21min MP4 → 显示 21:00 并前端拦截（请求增量 0）",
+   "ok": true,
+   "detail": {
+    "meta": "18 KB · 21:00",
+    "postsDelta": 0,
+    "notice": "文件时长超过 20 分钟（上限 20:00），请裁剪后重试"
+   }
+  },
+  {
+   "group": "duration-mock",
+   "name": "Mock 字段校验：伪造 .mp4（无真实媒体）客户端不显示时长 → 请求字段改写 durationSec=1300 → Mock 422 DURATION_EXCEEDED",
+   "ok": true,
+   "detail": {
+    "meta": "2 KB",
+    "sent": {
+     "fileName": "wv_fake_no_media.mp4",
+     "size": 2048,
+     "durationSec": 1300
+    },
+    "status": 422,
+    "code": "DURATION_EXCEEDED"
+   }
+  },
+  {
+   "group": "duration-mock",
+   "name": "Mock 422 响应自证：validation.mediaParsed=false / durationSource=request-field（仅字段判断）",
+   "ok": true,
+   "detail": {
+    "mediaParsed": false,
+    "durationSource": "request-field"
+   }
+  },
+  {
+   "group": "duration-real-parse",
+   "name": "真实服务端媒体解析：未实现—伪造非媒体字节 + 字段 durationSec=3 仍被 Mock 200 接受（Mock 不读取文件字节）",
+   "ok": true,
+   "detail": {
+    "status": 200,
+    "validation": {
+     "mediaParsed": false,
+     "durationSource": "request-field"
+    }
+   }
+  },
+  {
+   "group": "duration-real-parse",
+   "name": "Mock 健康检查自述能力：mediaParsing=false / durationValidation=request-field-only",
+   "ok": true,
+   "detail": {
+    "mediaParsing": false,
+    "durationValidation": "request-field-only",
+    "extraction": "mock-local",
+    "invoicing": "mock-only"
+   }
+  },
+  {
+   "group": "viewports",
+   "name": "320×568（se1）：链接/文件/历史/消费记录 无横向溢出，主按钮/FAB/底部统计栏完整可见",
+   "ok": true,
+   "detail": {
+    "link": true,
+    "file": true,
+    "history": true,
+    "order": true
+   }
+  },
+  {
+   "group": "viewports",
+   "name": "360×640（android_s）：链接/文件/历史/消费记录 无横向溢出，主按钮/FAB/底部统计栏完整可见",
+   "ok": true,
+   "detail": {
+    "link": true,
+    "file": true,
+    "history": true,
+    "order": true
+   }
+  },
+  {
+   "group": "viewports",
+   "name": "375×667（iphone8）：链接/文件/历史/消费记录 无横向溢出，主按钮/FAB/底部统计栏完整可见",
+   "ok": true,
+   "detail": {
+    "link": true,
+    "file": true,
+    "history": true,
+    "order": true
+   }
+  },
+  {
+   "group": "viewports",
+   "name": "390×844（iphone14）：链接/文件/历史/消费记录 无横向溢出，主按钮/FAB/底部统计栏完整可见",
+   "ok": true,
+   "detail": {
+    "link": true,
+    "file": true,
+    "history": true,
+    "order": true
+   }
+  },
+  {
+   "group": "viewports",
+   "name": "414×896（iphone11）：链接/文件/历史/消费记录 无横向溢出，主按钮/FAB/底部统计栏完整可见",
+   "ok": true,
+   "detail": {
+    "link": true,
+    "file": true,
+    "history": true,
+    "order": true
+   }
+  },
+  {
+   "group": "viewports",
+   "name": "430×932（promax）：链接/文件/历史/消费记录 无横向溢出，主按钮/FAB/底部统计栏完整可见",
+   "ok": true,
+   "detail": {
+    "link": true,
+    "file": true,
+    "history": true,
+    "order": true
+   }
+  },
+  {
+   "group": "safe-area",
+   "name": "历史页安全区 34px：+ 按钮底边距 = 22+34 = 56",
+   "ok": true,
+   "detail": {
+    "fab": {
+     "x": 330,
+     "y": 742,
+     "w": 46,
+     "h": 46,
+     "right": 376,
+     "bottom": 788
+    }
+   }
+  },
+  {
+   "group": "safe-area",
+   "name": "消费记录安全区 34px：底部栏高度 63+34=97、底部留白 22+34=56、统计条本体 41px",
+   "ok": true,
+   "detail": {
+    "foot": {
+     "x": 0,
+     "y": 747,
+     "w": 390,
+     "h": 97,
+     "right": 390,
+     "bottom": 844
+    },
+    "barInfo": {
+     "height": "97px",
+     "paddingBottom": "56px",
+     "beforeH": "41px"
+    }
+   }
+  },
+  {
+   "group": "safe-area",
+   "name": "消费记录安全区：统计文案仍在统计条垂直区间内（不被安全区挤出）",
+   "ok": true,
+   "detail": {
+    "sum": {
+     "x": 22,
+     "y": 755.5,
+     "w": 156.3,
+     "h": 24,
+     "right": 178.3,
+     "bottom": 779.5
+    },
+    "foot": {
+     "x": 0,
+     "y": 747,
+     "w": 390,
+     "h": 97,
+     "right": 390,
+     "bottom": 844
+    }
+   }
+  },
+  {
+   "group": "safe-area",
+   "name": "月份弹层底部含 34px 安全区（贴合视口底边）",
+   "ok": true,
+   "detail": {
+    "sheet": {
+     "x": 0,
+     "y": 399.5,
+     "w": 390,
+     "h": 444.5,
+     "right": 390,
+     "bottom": 844
+    },
+    "sheetPb": "34px"
+   }
+  },
+  {
+   "group": "keyboard",
+   "name": "链接页软键盘（844→430）：输入值保留、无横向溢出、主按钮仍在视口内",
+   "ok": true,
+   "detail": {
+    "input": {
+     "active": "input-url",
+     "value": "https://v.example.com/work/kb-1"
+    },
+    "cta": {
+     "x": 35,
+     "y": 212,
+     "w": 320,
+     "h": 46,
+     "right": 355,
+     "bottom": 258
+    },
+    "overflowX": true
+   }
+  },
+  {
+   "group": "keyboard",
+   "name": "链接页软键盘状态下点击开始提取 → 成功",
+   "ok": true
+  },
+  {
+   "group": "keyboard",
+   "name": "提取历史软键盘（844→430）：+ 按钮随视口上移且完整可见（底边距 22）",
+   "ok": true,
+   "detail": {
+    "fab": {
+     "x": 330,
+     "y": 362,
+     "w": 46,
+     "h": 46,
+     "right": 376,
+     "bottom": 408
+    }
+   }
+  },
+  {
+   "group": "keyboard",
+   "name": "提取历史软键盘下点击 + → 弹层贴合收缩后的视口底边",
+   "ok": true,
+   "detail": {
+    "sheet": {
+     "x": 0,
+     "y": 247,
+     "w": 390,
+     "h": 183,
+     "right": 390,
+     "bottom": 430
+    }
+   }
+  },
+  {
+   "group": "keyboard",
+   "name": "消费记录软键盘（844→430）：底部统计栏贴合视口底边且文案可见",
+   "ok": true,
+   "detail": {
+    "foot": {
+     "x": 0,
+     "y": 367,
+     "w": 390,
+     "h": 63,
+     "right": 390,
+     "bottom": 430
+    },
+    "sum": {
+     "x": 22,
+     "y": 375.5,
+     "w": 156.3,
+     "h": 24,
+     "right": 178.3,
+     "bottom": 399.5
+    }
+   }
+  },
+  {
+   "group": "mp-shell",
+   "name": "小程序 web-view（UA 含 miniProgram）：开票历史隐藏 H5 子页头/标题 → 仅原生一层导航",
+   "ok": true,
+   "detail": {
+    "subhead": 0,
+    "h1": 0,
+    "title": "开票历史",
+    "items": 1,
+    "ua": true
+   }
+  },
+  {
+   "group": "mp-shell",
+   "name": "小程序 web-view：消费记录无 H5 标题/导航，document.title=消费记录",
+   "ok": true,
+   "detail": {
+    "subhead": 0,
+    "title": "消费记录",
+    "items": 1
+   }
+  },
+  {
+   "group": "mp-shell",
+   "name": "小程序 web-view：提取历史详情仅内容区（‹ 返回列表 为正文链接不是导航栏），document.title=提取历史",
+   "ok": true,
+   "detail": {
+    "h1": 1,
+    "title": "提取历史",
+    "detail": "示例链接内容（匿名测试）"
+   }
+  },
+  {
+   "group": "mp-shell",
+   "name": "浏览器独立运行（非小程序 UA）：开票历史保留 H5 子页头（返回 + 标题）",
+   "ok": true,
+   "detail": {
+    "subhead": 1,
+    "back": 1
+   }
+  },
+  {
+   "group": "console",
+   "name": "无未捕获页面异常",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "group": "console",
+   "name": "无非预期 console.error",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "group": "console",
+   "name": "网络错误日志仅来自 422 字段校验用例",
+   "ok": true,
+   "detail": {
+    "count": 1,
+    "sample": [
+     "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    ]
+   }
+  }
+ ],
+ "total": 44,
+ "failed": 0,
+ "groups": {
+  "fab": {
+   "total": 7,
+   "failed": 0
+  },
+  "toast": {
+   "total": 8,
+   "failed": 0
+  },
+  "duration-client": {
+   "total": 3,
+   "failed": 0
+  },
+  "duration-mock": {
+   "total": 2,
+   "failed": 0
+  },
+  "duration-real-parse": {
+   "total": 2,
+   "failed": 0
+  },
+  "viewports": {
+   "total": 6,
+   "failed": 0
+  },
+  "safe-area": {
+   "total": 4,
+   "failed": 0
+  },
+  "keyboard": {
+   "total": 5,
+   "failed": 0
+  },
+  "mp-shell": {
+   "total": 4,
+   "failed": 0
+  },
+  "console": {
+   "total": 3,
+   "failed": 0
+  }
+ },
+ "viewports": {
+  "320x568": {
+   "label": "se1",
+   "link": {
+    "overflowX": true,
+    "ctaIn": true,
+    "cta": {
+     "x": 35,
+     "y": 212,
+     "w": 250,
+     "h": 46,
+     "right": 285,
+     "bottom": 258
+    },
+    "cardIn": true,
+    "shot": true
+   },
+   "file": {
+    "overflowX": true,
+    "cardIn": true,
+    "ctaIn": true
+   },
+   "history": {
+    "overflowX": true,
+    "fabIn": true,
+    "fab": {
+     "x": 260,
+     "y": 500,
+     "w": 46,
+     "h": 46,
+     "right": 306,
+     "bottom": 546
+    },
+    "filtersIn": true
+   },
+   "order": {
+    "overflowX": true,
+    "footAtBottom": true,
+    "tabsIn": true,
+    "sumVisible": true
+   },
+   "empty": {
+    "overflowX": true,
+    "msg": "没有找到 2026-12 的相关记录"
+   }
+  },
+  "360x640": {
+   "label": "android_s",
+   "link": {
+    "overflowX": true,
+    "ctaIn": true,
+    "cta": {
+     "x": 35,
+     "y": 212,
+     "w": 290,
+     "h": 46,
+     "right": 325,
+     "bottom": 258
+    },
+    "cardIn": true
+   },
+   "file": {
+    "overflowX": true,
+    "cardIn": true,
+    "ctaIn": true
+   },
+   "history": {
+    "overflowX": true,
+    "fabIn": true,
+    "fab": {
+     "x": 300,
+     "y": 572,
+     "w": 46,
+     "h": 46,
+     "right": 346,
+     "bottom": 618
+    },
+    "filtersIn": true
+   },
+   "order": {
+    "overflowX": true,
+    "footAtBottom": true,
+    "tabsIn": true,
+    "sumVisible": true
+   },
+   "empty": {
+    "overflowX": true,
+    "msg": "没有找到 2026-12 的相关记录"
+   }
+  },
+  "375x667": {
+   "label": "iphone8",
+   "link": {
+    "overflowX": true,
+    "ctaIn": true,
+    "cta": {
+     "x": 35,
+     "y": 212,
+     "w": 305,
+     "h": 46,
+     "right": 340,
+     "bottom": 258
+    },
+    "cardIn": true,
+    "shot": true
+   },
+   "file": {
+    "overflowX": true,
+    "cardIn": true,
+    "ctaIn": true
+   },
+   "history": {
+    "overflowX": true,
+    "fabIn": true,
+    "fab": {
+     "x": 315,
+     "y": 599,
+     "w": 46,
+     "h": 46,
+     "right": 361,
+     "bottom": 645
+    },
+    "filtersIn": true
+   },
+   "order": {
+    "overflowX": true,
+    "footAtBottom": true,
+    "tabsIn": true,
+    "sumVisible": true
+   },
+   "empty": {
+    "overflowX": true,
+    "msg": "没有找到 2026-12 的相关记录"
+   }
+  },
+  "390x844": {
+   "label": "iphone14",
+   "link": {
+    "overflowX": true,
+    "ctaIn": true,
+    "cta": {
+     "x": 35,
+     "y": 212,
+     "w": 320,
+     "h": 46,
+     "right": 355,
+     "bottom": 258
+    },
+    "cardIn": true,
+    "shot": true
+   },
+   "file": {
+    "overflowX": true,
+    "cardIn": true,
+    "ctaIn": true
+   },
+   "history": {
+    "overflowX": true,
+    "fabIn": true,
+    "fab": {
+     "x": 330,
+     "y": 776,
+     "w": 46,
+     "h": 46,
+     "right": 376,
+     "bottom": 822
+    },
+    "filtersIn": true
+   },
+   "order": {
+    "overflowX": true,
+    "footAtBottom": true,
+    "tabsIn": true,
+    "sumVisible": true
+   },
+   "empty": {
+    "overflowX": true,
+    "msg": "没有找到 2026-12 的相关记录"
+   }
+  },
+  "414x896": {
+   "label": "iphone11",
+   "link": {
+    "overflowX": true,
+    "ctaIn": true,
+    "cta": {
+     "x": 35,
+     "y": 212,
+     "w": 344,
+     "h": 46,
+     "right": 379,
+     "bottom": 258
+    },
+    "cardIn": true
+   },
+   "file": {
+    "overflowX": true,
+    "cardIn": true,
+    "ctaIn": true
+   },
+   "history": {
+    "overflowX": true,
+    "fabIn": true,
+    "fab": {
+     "x": 354,
+     "y": 828,
+     "w": 46,
+     "h": 46,
+     "right": 400,
+     "bottom": 874
+    },
+    "filtersIn": true
+   },
+   "order": {
+    "overflowX": true,
+    "footAtBottom": true,
+    "tabsIn": true,
+    "sumVisible": true
+   },
+   "empty": {
+    "overflowX": true,
+    "msg": "没有找到 2026-12 的相关记录"
+   }
+  },
+  "430x932": {
+   "label": "promax",
+   "link": {
+    "overflowX": true,
+    "ctaIn": true,
+    "cta": {
+     "x": 35,
+     "y": 212,
+     "w": 360,
+     "h": 46,
+     "right": 395,
+     "bottom": 258
+    },
+    "cardIn": true,
+    "shot": true
+   },
+   "file": {
+    "overflowX": true,
+    "cardIn": true,
+    "ctaIn": true
+   },
+   "history": {
+    "overflowX": true,
+    "fabIn": true,
+    "fab": {
+     "x": 370,
+     "y": 864,
+     "w": 46,
+     "h": 46,
+     "right": 416,
+     "bottom": 910
+    },
+    "filtersIn": true
+   },
+   "order": {
+    "overflowX": true,
+    "footAtBottom": true,
+    "tabsIn": true,
+    "sumVisible": true
+   },
+   "empty": {
+    "overflowX": true,
+    "msg": "没有找到 2026-12 的相关记录"
+   }
+  }
+ },
+ "durationEvidence": {
+  "clientMediaDecode": "浏览器 <video preload=metadata> 解码 ffmpeg 生成的真实 MP4 容器（3s→00:03；21min→21:00 前端拦截）",
+  "mockRequestFieldValidation": "POST /api/extract/file 仅按 JSON 字段 durationSec（及文件名 .mp4）校验，响应带 validation:{mediaParsed:false,durationSource:'request-field'}",
+  "realServerMediaParse": "未实现：Mock 不接收/不解析媒体字节（伪造 .mp4 + 字段 durationSec=3 也会返回 200），生产环境需由真实服务端解析上传文件"
+ },
+ "screenshots": {
+  "fab_history_414": {
+   "file": "verification/shots/wv_v19_fab_history_414.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 87176,
+   "sha256": "b7e3c034e595e425",
+   "at": "2026-12-18T13:07:33.896Z"
+  },
+  "fab_sheet_414": {
+   "file": "verification/shots/wv_v19_fab_sheet_414.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 94716,
+   "sha256": "7beb5f90a81d5359",
+   "at": "2026-12-18T13:07:34.161Z"
+  },
+  "fab_safearea_history_414": {
+   "file": "verification/shots/wv_v19_fab_safearea_history_414.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 87181,
+   "sha256": "3d81dccc582a9c2b",
+   "at": "2026-12-18T13:07:34.658Z"
+  },
+  "fab_history_320x480": {
+   "file": "verification/shots/wv_v19_fab_history_320x480.png",
+   "width": 640,
+   "height": 960,
+   "bytes": 79434,
+   "sha256": "32079c8c6c1eefa3",
+   "at": "2026-12-18T13:07:35.021Z"
+  },
+  "toast_order_tip": {
+   "file": "verification/shots/wv_v19_toast_order_tip.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 111478,
+   "sha256": "4e10ef7359a290ae",
+   "at": "2026-12-18T13:07:35.679Z"
+  },
+  "order_invoiced_detail": {
+   "file": "verification/shots/wv_v19_order_invoiced_detail.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 96663,
+   "sha256": "c8a62249163fb902",
+   "at": "2026-12-18T13:07:36.219Z"
+  },
+  "order_other": {
+   "file": "verification/shots/wv_v19_order_other.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 86702,
+   "sha256": "beb67411b315e857",
+   "at": "2026-12-18T13:07:36.714Z"
+  },
+  "toast_month_switch_clean": {
+   "file": "verification/shots/wv_v19_toast_month_switch_clean.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 62319,
+   "sha256": "b221c8930bb97ff1",
+   "at": "2026-12-18T13:07:37.680Z"
+  },
+  "vp_320x568_link": {
+   "file": "verification/shots/wv_v19_vp_320x568_link.png",
+   "width": 640,
+   "height": 1136,
+   "bytes": 62099,
+   "sha256": "444918a7a4a26458",
+   "at": "2026-12-18T13:07:45.722Z"
+  },
+  "vp_320x568_history": {
+   "file": "verification/shots/wv_v19_vp_320x568_history.png",
+   "width": 640,
+   "height": 1136,
+   "bytes": 80474,
+   "sha256": "b984d2747ae7f691",
+   "at": "2026-12-18T13:07:46.054Z"
+  },
+  "vp_375x667_link": {
+   "file": "verification/shots/wv_v19_vp_375x667_link.png",
+   "width": 750,
+   "height": 1334,
+   "bytes": 74047,
+   "sha256": "51262227ef5ae79e",
+   "at": "2026-12-18T13:07:47.585Z"
+  },
+  "vp_375x667_file": {
+   "file": "verification/shots/wv_v19_vp_375x667_file.png",
+   "width": 750,
+   "height": 1334,
+   "bytes": 41791,
+   "sha256": "76e65a3fca50ec24",
+   "at": "2026-12-18T13:07:47.752Z"
+  },
+  "vp_375x667_order": {
+   "file": "verification/shots/wv_v19_vp_375x667_order.png",
+   "width": 750,
+   "height": 1334,
+   "bytes": 55553,
+   "sha256": "79eec501a67d565e",
+   "at": "2026-12-18T13:07:48.217Z"
+  },
+  "vp_390x844_link": {
+   "file": "verification/shots/wv_v19_vp_390x844_link.png",
+   "width": 780,
+   "height": 1688,
+   "bytes": 75467,
+   "sha256": "28bdabebc50c5110",
+   "at": "2026-12-18T13:07:48.728Z"
+  },
+  "vp_390x844_file": {
+   "file": "verification/shots/wv_v19_vp_390x844_file.png",
+   "width": 780,
+   "height": 1688,
+   "bytes": 42981,
+   "sha256": "82a694e5e8a3dcfa",
+   "at": "2026-12-18T13:07:48.896Z"
+  },
+  "vp_390x844_history": {
+   "file": "verification/shots/wv_v19_vp_390x844_history.png",
+   "width": 780,
+   "height": 1688,
+   "bytes": 88619,
+   "sha256": "6bec9e825c905b36",
+   "at": "2026-12-18T13:07:49.179Z"
+  },
+  "vp_390x844_order": {
+   "file": "verification/shots/wv_v19_vp_390x844_order.png",
+   "width": 780,
+   "height": 1688,
+   "bytes": 57143,
+   "sha256": "ac517ccb80af8f2c",
+   "at": "2026-12-18T13:07:49.493Z"
+  },
+  "vp_390x844_order_empty": {
+   "file": "verification/shots/wv_v19_vp_390x844_order_empty.png",
+   "width": 780,
+   "height": 1688,
+   "bytes": 64002,
+   "sha256": "a8ce124fc367d42e",
+   "at": "2026-12-18T13:07:49.833Z"
+  },
+  "vp_430x932_link": {
+   "file": "verification/shots/wv_v19_vp_430x932_link.png",
+   "width": 860,
+   "height": 1864,
+   "bytes": 74404,
+   "sha256": "fb98526cf2f09d99",
+   "at": "2026-12-18T13:07:50.995Z"
+  },
+  "vp_430x932_history": {
+   "file": "verification/shots/wv_v19_vp_430x932_history.png",
+   "width": 860,
+   "height": 1864,
+   "bytes": 89586,
+   "sha256": "d6b2a314fe4d6782",
+   "at": "2026-12-18T13:07:51.365Z"
+  },
+  "vp_430x932_order": {
+   "file": "verification/shots/wv_v19_vp_430x932_order.png",
+   "width": 860,
+   "height": 1864,
+   "bytes": 57603,
+   "sha256": "9e0ce13f18f1409c",
+   "at": "2026-12-18T13:07:51.660Z"
+  },
+  "safearea_history_390x844": {
+   "file": "verification/shots/wv_v19_safearea_history_390x844.png",
+   "width": 780,
+   "height": 1688,
+   "bytes": 88683,
+   "sha256": "1637f318cc50b74e",
+   "at": "2026-12-18T13:07:52.440Z"
+  },
+  "safearea_order_390x844": {
+   "file": "verification/shots/wv_v19_safearea_order_390x844.png",
+   "width": 780,
+   "height": 1688,
+   "bytes": 57143,
+   "sha256": "2bd194910e3e9e19",
+   "at": "2026-12-18T13:07:52.771Z"
+  },
+  "safearea_sheet_390x844": {
+   "file": "verification/shots/wv_v19_safearea_sheet_390x844.png",
+   "width": 780,
+   "height": 1688,
+   "bytes": 79139,
+   "sha256": "96b9180ca16cd91e",
+   "at": "2026-12-18T13:07:53.220Z"
+  },
+  "keyboard_link_390x430": {
+   "file": "verification/shots/wv_v19_keyboard_link_390x430.png",
+   "width": 780,
+   "height": 860,
+   "bytes": 32219,
+   "sha256": "483f18d26694071d",
+   "at": "2026-12-18T13:07:53.809Z"
+  },
+  "keyboard_link_success_390x430": {
+   "file": "verification/shots/wv_v19_keyboard_link_success_390x430.png",
+   "width": 780,
+   "height": 860,
+   "bytes": 89287,
+   "sha256": "855d8d271cd11a68",
+   "at": "2026-12-18T13:07:53.945Z"
+  },
+  "keyboard_history_390x430": {
+   "file": "verification/shots/wv_v19_keyboard_history_390x430.png",
+   "width": 780,
+   "height": 860,
+   "bytes": 83735,
+   "sha256": "753ade8f2aa25ec6",
+   "at": "2026-12-18T13:07:54.369Z"
+  },
+  "keyboard_history_sheet_390x430": {
+   "file": "verification/shots/wv_v19_keyboard_history_sheet_390x430.png",
+   "width": 780,
+   "height": 860,
+   "bytes": 71050,
+   "sha256": "d934bfadbe6ec5fd",
+   "at": "2026-12-18T13:07:54.782Z"
+  },
+  "keyboard_order_390x430": {
+   "file": "verification/shots/wv_v19_keyboard_order_390x430.png",
+   "width": 780,
+   "height": 860,
+   "bytes": 52843,
+   "sha256": "6008c5ed93804595",
+   "at": "2026-12-18T13:07:55.197Z"
+  },
+  "invoice_history": {
+   "file": "verification/shots/wv_v19_mp_invoice_history.png",
+   "width": 828,
+   "height": 1306,
+   "sha256": "217c7a3755b1ea65"
+  },
+  "history_detail": {
+   "file": "verification/shots/wv_v19_mp_history_detail.png",
+   "width": 828,
+   "height": 1306,
+   "sha256": "82099edb9807cb36"
+  }
+ },
+ "consoleErrors": [],
+ "pageErrors": [],
+ "netConsoleLogs": [
+  "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+ ],
+ "verdict": "PASS"
+}

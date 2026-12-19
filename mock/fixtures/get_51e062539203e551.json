@@ -1,0 +1,16 @@
+{
+ "key": "GET /moyin-page-module/v1/tool/links",
+ "fixture": {
+  "code": 200,
+  "message": "OK",
+  "data": [
+   {
+    "id": 3,
+    "name": "parseVideoHelpList",
+    "title": "视频如何复制链接",
+    "path": "https://mp.weixin.qq.com/s/MW59mD-atL3glSWFPf0zdQ",
+    "sequence": 100
+   }
+  ]
+ }
+}

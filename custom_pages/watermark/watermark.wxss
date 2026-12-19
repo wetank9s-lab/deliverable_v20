@@ -1,0 +1,36 @@
+/* V17 自建功能页：一键解析视频（原创设计） */
+page{background:#f6f6fa}
+.v17-page{min-height:100vh;padding:0 16px 28px;box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#1c2033}
+.v17-nav{display:flex;align-items:center;height:48px;gap:8px}
+.v17-back{width:34px;height:34px;font-size:28px;line-height:32px;text-align:center;color:#1c2033}
+.v17-navtitle{flex:1;text-align:center;font-size:17px;font-weight:600}
+.v17-label-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.v17-help{font-size:12px;color:#5b5bf0;padding:4px 6px}
+.v17-card{background:#fff;border-radius:14px;padding:14px;margin-top:10px;box-shadow:0 4px 16px rgba(28,32,51,.05)}
+.v17-label{font-size:13px;color:#7a8099;margin-bottom:8px}
+.v17-textarea{width:100%;height:92px;box-sizing:border-box;border:1px solid #e9ebf3;border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.5;background:#fafbff}
+.v17-row{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.v17-btn{flex:1;min-width:84px;text-align:center;padding:9px 10px;border-radius:10px;font-size:14px;font-weight:600}
+.v17-btn.primary{background:#5b5bf0;color:#fff}
+.v17-btn.ghost{background:#f0f1f7;color:#1c2033}
+.v17-btn.small{flex:none;padding:7px 14px;font-size:12px;margin-top:8px}
+.v17-tip{font-size:11px;color:#9aa0b5;margin-top:10px;line-height:1.5}
+.v17-notice{color:#d64545;font-size:12px;margin-top:8px}
+.v17-state{display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px 0;color:#7a8099;font-size:13px}
+.v17-state.err{background:#fff2f2;border-radius:12px;margin-top:12px;color:#d64545;padding:16px 12px}
+.v17-spinner{width:22px;height:22px;border-radius:50%;border:2px solid #e9ebf3;border-top-color:#5b5bf0;animation:v17spin .8s linear infinite}
+@keyframes v17spin{to{transform:rotate(360deg)}}
+.v17-errmsg{font-size:13px;text-align:center}
+.v17-result-top{margin-bottom:10px}
+.v17-result-title{font-size:15px;font-weight:600}
+.v17-result-meta{font-size:12px;color:#7a8099;margin-top:3px}
+.v17-formats{display:flex;flex-direction:column;gap:8px}
+.v17-format{display:flex;justify-content:space-between;align-items:center;border:1px solid #e9ebf3;border-radius:10px;padding:10px 12px;background:#fafbff}
+.v17-format-name{font-size:13px;font-weight:600}
+.v17-format-size{font-size:12px;color:#7a8099}
+.v17-excerpt{margin-top:10px;font-size:13px;line-height:1.7;color:#3a3f55;background:#f7f8ff;border-radius:10px;padding:10px 12px}
+.v17-mask{position:fixed;left:0;top:0;right:0;bottom:0;background:rgba(0,0,0,.45);z-index:3000;display:flex;align-items:flex-end}
+.v17-sheet{width:100%;background:#fff;border-radius:18px 18px 0 0;padding:18px 18px 26px;box-sizing:border-box}
+.v17-sheet-title{font-size:16px;font-weight:700;margin-bottom:10px}
+.v17-sheet-line{font-size:14px;color:#1c2033;padding:5px 0}
+.v17-sheet-line.sub{font-size:12px;color:#7a8099;margin-bottom:10px}

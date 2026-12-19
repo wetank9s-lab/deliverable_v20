@@ -1,0 +1,122 @@
+{
+  "id": "pages/voice-shop/voice-shop#tab-sound",
+  "page": "pages/voice-shop/voice-shop",
+  "state": "tab-sound",
+  "label": "声音 tab 入口（声音商店）",
+  "route": "pages/voice-shop/voice-shop",
+  "frameId": "6F343199FBACACC5CAB61F90A22CD7E8",
+  "frameUrl": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+  "frameTitle": "Page-Frame",
+  "appVersion": "416",
+  "capturedAt": "2026-12-13T13:32:54.151Z",
+  "durationMs": 929,
+  "viewport": {
+    "iw": 414,
+    "ih": 781,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "scrollW": 414,
+    "scrollH": 781
+  },
+  "counts": {
+    "wxView": 302,
+    "wxImage": 68,
+    "elements": 551,
+    "visibleElements": 335,
+    "hiddenElements": 216,
+    "textNodesInTree": 126,
+    "cssSheets": 6,
+    "cssRules": 2732,
+    "fontFaces": 12,
+    "assets": 110,
+    "pseudos": 53
+  },
+  "otherFrames": [
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 282
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 282
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    }
+  ],
+  "screenshot": {
+    "file": "screenshot.png",
+    "bytes": 134263,
+    "sha256": "e1c4c99ab82510dda962606d510017c43886cdb3520c596e47b99a7ec111a033",
+    "viewport": [
+      414,
+      781
+    ]
+  },
+  "shotFrameBodyIs": "pages/voice-shop/voice-shop",
+  "shotSource": "windows-gdi（真实画面）",
+  "visibleFrames": [
+    "pages/editor/editor",
+    "pages/editor/editor",
+    "pages/voice-shop/voice-shop"
+  ],
+  "frameTargetBasis": "top-most（遮挡关系判定）",
+  "frameVerdictChain": [
+    {
+      "marked": true,
+      "level": 1,
+      "index": 2,
+      "frames": 6,
+      "bodyIs": "pages/voice-shop/voice-shop",
+      "src": "page-frame.html",
+      "rect": [
+        0,
+        0,
+        414,
+        781
+      ],
+      "votes": [
+        [
+          2,
+          6
+        ]
+      ],
+      "hostBodyIs": null
+    },
+    {
+      "marked": false,
+      "reason": "no-iframe",
+      "hostBodyIs": "pages/voice-shop/voice-shop"
+    }
+  ],
+  "topFrameUnknown": false,
+  "frameConsistent": true,
+  "note": "底部「声音」tab 直接进入，路由与「更换」入口同为 pages/voice-shop/voice-shop，但无返回箭头，分类 tab 为 抖音最火/特色声音/会员限免/声咖会/更多；同一路由两种入口形态，恢复工程需按入口区分。",
+  "provenances": {
+    "tree": "业务 frame 内 DOM 遍历（层级/全属性/文本/内联样式）",
+    "computed": "业务 frame getComputedStyle + getBoundingClientRect（运行时生效值，含 ::before/::after）",
+    "css": "业务 frame CSSOM cssRules.cssText（保留选择器、顺序、@media、@font-face、CSS 变量）",
+    "domSnapshot": "CDP DOMSnapshot（交叉校验）",
+    "screenshot": "Windows GDI 屏幕截取（真实画面）；CDP captureScreenshot 仅作回退并标注可能为旧帧"
+  }
+}

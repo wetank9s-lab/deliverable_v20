@@ -1,0 +1,71 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 3419968 */
+  src: url('./font_psvk0t2z6a.woff2') format('woff2'),
+       url('./font_psvk0t2z6a.woff') format('woff'),
+       url('./font_psvk0t2z6a.ttf') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.moyin-icon_bgm_nor:before {
+  content: "\e62c";
+}
+
+.moyin-icon_discount_nor:before {
+  content: "\e62d";
+}
+
+.moyin-icon_edit_nor:before {
+  content: "\e62e";
+}
+
+.moyin-icon_make_nor:before {
+  content: "\e62f";
+}
+
+.moyin-icon_mark_nor:before {
+  content: "\e630";
+}
+
+.moyin-icon_frequency_nor:before {
+  content: "\e631";
+}
+
+.moyin-icon_soundtrack_nor:before {
+  content: "\e632";
+}
+
+.moyin-icon_sound_nor:before {
+  content: "\e633";
+}
+
+.moyin-icon_moyingongfang_nor:before {
+  content: "\e634";
+}
+
+.moyin-icon_upgrade_nor:before {
+  content: "\e635";
+}
+
+.moyin-icon_subtitle_nor:before {
+  content: "\e636";
+}
+
+.moyin-icon_video_nor:before {
+  content: "\e637";
+}
+
+.moyin-icon_vip_nor:before {
+  content: "\e638";
+}
+
+.moyin-icon_voice_nor:before {
+  content: "\e639";
+}
+

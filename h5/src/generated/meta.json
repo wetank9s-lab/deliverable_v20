@@ -1,0 +1,18 @@
+{
+ "generatedAt": "2026-12-13",
+ "source": "live_capture/h5/article__<state>",
+ "states": [
+  "default",
+  "text",
+  "header-expanded",
+  "emotion-picker",
+  "pitch-picker",
+  "speed-picker",
+  "voice-picker"
+ ],
+ "baseNodes": 167,
+ "assetsCopied": 4,
+ "cssMissingUrls": [],
+ "markupMissingAssets": [],
+ "evidence": "机械恢复（DOM）+ 机械恢复（CSSOM）"
+}

@@ -1,0 +1,752 @@
+<!-- 由 tools/build_mp.py 从 live_capture 证据机械生成，请勿手改。
+     页面：pages/editor/editor（416 版本，状态 6 个）
+     证据等级：机械恢复（节点层级/class/文本/资源引用来自运行时 DOM）。
+     wx-image / wx-textarea / wx-swiper / wx-scroll-view 的宿主内部实现已剔除或透明展开。 -->
+<view class="page-root">
+  <view data-eid="n0" class="h5-div editor-page mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+    <view data-eid="n1" class="h5-div fixed-top mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+      <view data-eid="n2" class="container container-new mn" style="height: 64px;">
+        <view data-eid="n3" style="height: 64px;" class="mn">
+          <view data-eid="n4" class="status mn" style="height: 20px;"></view>
+          <view data-eid="n5" class="navbar mn" style="position: relative; height: 44px;">
+            <view data-eid="n6" class="h5-div type-tabs mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <view data-eid="n7" class="h5-div tab active mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                基础版
+              </view>
+              <view data-eid="n8" class="h5-div tab mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                高阶版
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <image data-eid="n9" class="h5-img bg-img mn" mode="scaleToFill" src="/assets/739ca72d75b6017658566bd2fdb8a2cc7454b685be680de217a5e5e74e18fc04.webp" />
+    <view data-eid="n12" class="h5-div editor-box mn" style="top: 76px;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+      <view data-eid="n13" class="h5-div editor-area mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <textarea data-eid="n14" class="h5-textarea text-area mn" confirm-type="return" focus="0" maxlength="5000" name="" placeholder="请输入配音文本" placeholder-class="textarea-placeholder" value="{{text}}" bindinput="onInput"></textarea>
+        <view data-eid="n21" class="h5-div editor-bott mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n22" class="{{cls.n22}} mn" style="{{sty.n22}}" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            {{count}}/5000
+          </view>
+          <view data-eid="n23" class="h5-div notice mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            含AI生成内容，仅供参考
+          </view>
+          <view data-eid="n24" class="h5-div btns mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <view data-eid="n25" class="h5-div btn paste mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <image data-eid="n26" class="h5-img btn-icon mn" mode="scaleToFill" src="/assets/ca85ca1cf8517714eb12e3e74326da910beea29e5aa4767f9cc67f00e4031711.png" />
+              粘贴
+            </view>
+            <block wx:if="{{state === 'keyboard-collapsed'}}">
+              <view data-eid="fkeyboard_collapsed_0_0" class="h5-div btn delete mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <image data-eid="fkeyboard_collapsed_0_1" class="h5-img btn-icon mn" mode="scaleToFill" src="/assets/cada15f51f104e449f0b54025813ec054dfba4239fb1f8637249f068bdb89fcd.png" />
+                删除
+              </view>
+            </block>
+            <block wx:if="{{state === 'multi-pronunciation'}}">
+              <view data-eid="fmulti_pronunciation_0_0" class="h5-div btn delete mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <image data-eid="fmulti_pronunciation_0_1" class="h5-img btn-icon mn" mode="scaleToFill" src="/assets/cada15f51f104e449f0b54025813ec054dfba4239fb1f8637249f068bdb89fcd.png" />
+                删除
+              </view>
+            </block>
+            <block wx:if="{{state === 'pause-panel'}}">
+              <view data-eid="fpause_panel_0_0" class="h5-div btn delete mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <image data-eid="fpause_panel_0_1" class="h5-img btn-icon mn" mode="scaleToFill" src="/assets/cada15f51f104e449f0b54025813ec054dfba4239fb1f8637249f068bdb89fcd.png" />
+                删除
+              </view>
+            </block>
+            <block wx:if="{{state === 'text-input'}}">
+              <view data-eid="ftext_input_0_0" class="h5-div btn delete mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <image data-eid="ftext_input_0_1" class="h5-img btn-icon mn" mode="scaleToFill" src="/assets/cada15f51f104e449f0b54025813ec054dfba4239fb1f8637249f068bdb89fcd.png" />
+                删除
+              </view>
+            </block>
+            <block wx:if="{{state === 'voice-settings'}}">
+              <view data-eid="fvoice_settings_0_0" class="h5-div btn delete mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <image data-eid="fvoice_settings_0_1" class="h5-img btn-icon mn" mode="scaleToFill" src="/assets/cada15f51f104e449f0b54025813ec054dfba4239fb1f8637249f068bdb89fcd.png" />
+                删除
+              </view>
+            </block>
+          </view>
+        </view>
+      </view>
+      <view data-eid="n29" class="h5-div curr-speaker-area mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n30" class="h5-div speaker-box mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n31" class="h5-div avatar left default mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <image data-eid="n32" class="avatar-icon mn" mode="scaleToFill" src="/assets/1356942b654ed33e937e6ef2e3c7a4501a546395d854f3e357b983aa0b69ed0b.webp" />
+          </view>
+          <view data-eid="n35" class="h5-div center mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <view data-eid="n36" class="h5-div name mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              魔殊琪
+              <image data-eid="n37" class="vip-speaker-icon mn" mode="scaleToFill" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png" />
+            </view>
+            <view data-eid="n40" class="h5-div desc mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              温柔御姐音，散文朗读绝绝子～
+            </view>
+          </view>
+          <view data-eid="n41" class="h5-div right mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <image data-eid="n42" class="h5-img mn" mode="scaleToFill" src="/assets/01dde365acef62ef3ced22a4fb781fe9dc8af48758c7d94c2641854c5a1fe2c0.png" />
+            更换
+          </view>
+        </view>
+        <view data-eid="n45" class="h5-div speaker-other mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n46" class="h5-div left mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            默认
+            <image data-eid="n47" class="h5-img img-icon mn" mode="scaleToFill" src="/assets/b154304634f5a616e327e9a9b76ff94647c3cac9770854b717d2ae397949d44e.png" />
+          </view>
+          <view data-eid="n50" class="h5-div center mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            1.0x 语速
+            <image data-eid="n51" class="h5-img img-icon mn" mode="scaleToFill" src="/assets/b154304634f5a616e327e9a9b76ff94647c3cac9770854b717d2ae397949d44e.png" />
+          </view>
+          <view data-eid="n54" class="h5-div right mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            0 语调
+            <image data-eid="n55" class="h5-img img-icon mn" mode="scaleToFill" src="/assets/b154304634f5a616e327e9a9b76ff94647c3cac9770854b717d2ae397949d44e.png" />
+          </view>
+        </view>
+      </view>
+      <view data-eid="n58" class="h5-div save-btn mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        生成配音
+      </view>
+    </view>
+    <view data-eid="n59" hover-class="none" hover-start-time="50" hover-stay-time="400" class="mn">
+      <view data-eid="n60" class="h5-view nut-overlay mn" style="animation-duration: 0.3s; z-index: 2000; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+      <view data-eid="n61" class="h5-view nut-popup popup-center guide-popup mn" style="z-index: 2000; animation-duration: 0.3s; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n62" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n63" class="h5-div guide-box mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <image data-eid="n64" class="h5-img guide-img-bg mn" mode="scaleToFill" src="/assets/544e51542e1ec6092fd838eb404d388650fda5e2e1b61ec22fa487136276ac54.webp" />
+            <view data-eid="n67" class="h5-div guide-text-box mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <view data-eid="n68" class="h5-div guide-text mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                仅需四步，轻松完成从文字到语音的华丽变身，点击「立即开始」，让每句话都动听起来吧！
+              </view>
+              <view data-eid="n69" class="h5-div btns mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n70" class="h5-div btn start mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  立即开始
+                </view>
+                <view data-eid="n71" class="h5-div btn skip mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  暂时跳过
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n72" hover-class="none" hover-start-time="50" hover-stay-time="400" class="mn">
+      <view data-eid="n73" class="h5-view nut-overlay mn" style="animation-duration: 0.3s; z-index: 2000; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+      <view data-eid="n74" class="h5-view nut-popup popup-center guide-popup1 mn" style="z-index: 2000; animation-duration: 0.3s; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n75" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n76" class="h5-div step-desc mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <view data-eid="n77" class="h5-div title mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              01 粘贴/输入配音文案
+            </view>
+            <view data-eid="n78" class="h5-div desc mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              在这里输入您的文案，无论是影视解说，还是故事创意，让我们一起来探索声音的无限可能！
+            </view>
+            <view data-eid="n79" class="h5-div step-btns mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <view data-eid="n80" class="h5-div left mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                {{count}}/4
+              </view>
+              <view data-eid="n81" class="h5-div right mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n82" class="h5-div skip btn mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  跳过教学
+                </view>
+                <view data-eid="n83" class="h5-div next-step btn mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  下一步
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n84" hover-class="none" hover-start-time="50" hover-stay-time="400" class="mn">
+      <view data-eid="n85" class="h5-view nut-overlay mn" style="animation-duration: 0s; z-index: 2000; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+      <view data-eid="n86" class="h5-view nut-popup popup-center guide-popup2 mn" style="z-index: 2000; animation-duration: initial; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n87" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n88" class="h5-div step-desc mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <view data-eid="n89" class="h5-div step-close mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <image data-eid="n90" class="close_icon mn" mode="scaleToFill" src="/assets/1427924d066cc21a73cf37be92f68f82bc36684c5788277cdf6c59524a4a1986.png" />
+            </view>
+            <view data-eid="n93" class="h5-div title mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              02 挑选匹配的声音
+            </view>
+            <view data-eid="n94" class="h5-div desc mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              超过1600种声音风格供您选择，覆盖40余种语言和方言，满足您各类不同场景和文案题材的需求。
+            </view>
+            <view data-eid="n95" class="h5-div step-btns mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <view data-eid="n96" class="h5-div left mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                {{count}}/4
+              </view>
+              <view data-eid="n97" class="h5-div right mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n98" class="h5-div skip btn mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  上一步
+                </view>
+                <view data-eid="n99" class="h5-div next-step btn mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  下一步
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n100" hover-class="none" hover-start-time="50" hover-stay-time="400" class="mn">
+      <view data-eid="n101" class="h5-view nut-overlay mn" style="animation-duration: 0s; z-index: 2000; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+      <view data-eid="n102" class="h5-view nut-popup popup-top guide-popup3 mn" style="z-index: 2000; animation-duration: initial; bottom: 80px; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n103" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n104" class="h5-div step3-desc-box mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <view data-eid="n105" class="h5-div step-desc mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <view data-eid="n106" class="h5-div step-close mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <image data-eid="n107" class="close_icon mn" mode="scaleToFill" src="/assets/1427924d066cc21a73cf37be92f68f82bc36684c5788277cdf6c59524a4a1986.png" />
+              </view>
+              <view data-eid="n110" class="h5-div title mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                03 个性化声音编辑
+              </view>
+              <view data-eid="n111" class="h5-div desc mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                通过定位光标，可以对文案的发音、停顿进行个性化的编辑和调节，让配音更自然更流畅！
+              </view>
+              <view data-eid="n112" class="h5-div step-btns mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n113" class="h5-div left mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  {{count}}/4
+                </view>
+                <view data-eid="n114" class="h5-div right mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  <view data-eid="n115" class="h5-div skip btn mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    上一步
+                  </view>
+                  <view data-eid="n116" class="h5-div next-step btn mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    下一步
+                  </view>
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n117" hover-class="none" hover-start-time="50" hover-stay-time="400" class="mn">
+      <view data-eid="n118" class="h5-view nut-overlay mn" style="animation-duration: 0.3s; z-index: 2000; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+      <view data-eid="n119" class="h5-view nut-popup popup-center guide-popup4 mn" style="z-index: 2000; animation-duration: 0.3s; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n120" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n121" class="h5-div step-desc mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <view data-eid="n122" class="h5-div step-close mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <image data-eid="n123" class="close_icon mn" mode="scaleToFill" src="/assets/1427924d066cc21a73cf37be92f68f82bc36684c5788277cdf6c59524a4a1986.png" />
+            </view>
+            <view data-eid="n126" class="h5-div title mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              04 合成/下载配音
+            </view>
+            <view data-eid="n127" class="h5-div desc mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              点击「生成配音」合成音频，合成后音频可下载，现在就开始探索配音的无限可能吧！
+            </view>
+            <view data-eid="n128" class="h5-div step-btns mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <view data-eid="n129" class="h5-div left mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                {{count}}/4
+              </view>
+              <view data-eid="n130" class="h5-div right mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n131" class="h5-div skip btn mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  上一步
+                </view>
+                <view data-eid="n132" class="h5-div next-step btn mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  生成配音
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n133" hover-class="none" hover-start-time="50" hover-stay-time="400" class="mn">
+      <view data-eid="n134" class="h5-view nut-overlay mn" style="animation-duration: 0s; z-index: 2000; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+      <view data-eid="n135" class="h5-view nut-popup round popup-bottom dubbing-list-popup self-popup mn" style="z-index: 2000; animation-duration: initial; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n136" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n137" class="h5-div close-box mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <image data-eid="n138" class="close_icon mn" mode="scaleToFill" src="/assets/1427924d066cc21a73cf37be92f68f82bc36684c5788277cdf6c59524a4a1986.png" />
+          </view>
+          <view data-eid="n141" class="h5-div mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <view data-eid="n142" class="h5-div title mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              配音清单
+            </view>
+            <view data-eid="n143" class="h5-div dubbing-list mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <view data-eid="n144" class="h5-div list-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n145" class="h5-div item-name mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  合成字数
+                </view>
+                <view data-eid="n146" class="h5-div item-value mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  0字
+                </view>
+              </view>
+              <view data-eid="n147" class="h5-div list-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n148" class="h5-div item-name mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  每个字消耗字符数
+                </view>
+                <view data-eid="n149" class="h5-div item-value mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  字符
+                </view>
+              </view>
+              <view data-eid="n150" class="h5-div list-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n151" class="h5-div item-name mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  今日剩余次数
+                </view>
+                <view data-eid="n152" class="h5-div item-value mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  次
+                </view>
+              </view>
+              <view data-eid="n153" class="h5-div list-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n154" class="h5-div item-name mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  配音师
+                </view>
+                <view data-eid="n155" class="h5-div item-value mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  魔殊琪
+                </view>
+              </view>
+              <view data-eid="n156" class="h5-div list-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n157" class="h5-div item-name mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  合成速度
+                </view>
+                <view data-eid="n158" class="h5-div item-value mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  1.0X
+                </view>
+              </view>
+            </view>
+            <view data-eid="n159" class="h5-div bottom-btn mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <view data-eid="n160" class="h5-div btn mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                会员免费合成
+              </view>
+              <view data-eid="n161" class="h5-div mark mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <image data-eid="n162" class="check-icon mn" mode="scaleToFill" src="/assets/b4c446effc9866abe7633f30ef51aeece4036cdd4600f6e449106064951b5a35.png" />
+                <view data-eid="n165" class="h5-div mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  添加魔音工坊水印
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n166" class="{{cls.n166}} mn" style="{{sty.n166}}" hover-class="none" hover-start-time="50" hover-stay-time="400">
+      <view data-eid="n167" class="h5-div bottom-nav-wrapper fixed mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n168" class="{{cls.n168}} mn" style="{{sty.n168}}" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n169" class="h5-div nav-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <image data-eid="n170" class="h5-img nav-tool-icon mn" mode="scaleToFill" src="/assets/d1af6266a9e58ef0bcd67b99a364c39ad98d43cfe7949a6dcbf0782e3c1a4d98.png" />
+            <view data-eid="n173" class="h5-div mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              收起键盘
+            </view>
+          </view>
+          <view data-eid="n174" class="{{cls.n174}} mn" style="{{sty.n174}}" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <image data-eid="n175" class="{{cls.n175}} mn" style="{{sty.n175}}" mode="scaleToFill" src="{{src.n175}}" />
+            <view data-eid="n178" class="h5-div mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              多音字
+            </view>
+          </view>
+          <view data-eid="n179" class="{{cls.n179}} mn" style="{{sty.n179}}" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <image data-eid="n180" class="{{cls.n180}} mn" style="{{sty.n180}}" mode="scaleToFill" src="{{src.n180}}" />
+            <view data-eid="n183" class="h5-div mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              停顿调节
+            </view>
+          </view>
+        </view>
+        <view data-eid="n184" class="h5-div right mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n185" class="h5-div nav-shadow mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <image data-eid="n186" class="h5-img shadow_icon mn" mode="scaleToFill" src="/assets/ba417c6720650033d1442b315df005bdc5f761c64301a6902fbeb74ddc574e03.png" />
+          </view>
+          <view data-eid="n189" class="h5-div confirm-icon mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <image data-eid="n190" class="h5-img done_icon mn" mode="scaleToFill" src="/assets/0b69868c39217444547bb9678564aa9e0b18dc6b66b9fc1dce27df2dff185f23.png" />
+          </view>
+        </view>
+      </view>
+      <view data-eid="n193" class="h5-div nav-item-box mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n194" class="{{cls.n194}} mn" style="{{sty.n194}}" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n195" class="h5-div sheets-box polyphone-box mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <view data-eid="n196" class="h5-div menu-title mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <view data-eid="n197" class="h5-div nav-name mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                多音字
+              </view>
+            </view>
+            <view data-eid="n198" class="h5-div sub-title mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              光标定位到多音字后，点击设置发音
+            </view>
+            <view data-eid="n199" class="h5-div edit-group choose-group mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <view data-eid="n200" class="h5-div edit-option word-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n201" class="h5-div mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  光标前：
+                </view>
+                <view data-eid="n202" class="{{cls.n202}} mn" style="{{sty.n202}}" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  {{txt.n202}}
+                </view>
+              </view>
+              <view data-eid="n203" class="{{cls.n203}} mn" style="{{sty.n203}}" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <image data-eid="n204" class="h5-img add-icon mn" mode="scaleToFill" src="/assets/4aff9be3a5869db6d2d0b280712674954cd88e5b56de331aeab81c8742008ba1.png" />
+                自定义
+              </view>
+              <view data-eid="n207" class="h5-div edit-option del-polyphone disable mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <image data-eid="n208" class="del-icon mn" mode="scaleToFill" src="/assets/c845d6013db79a4ceea8e7561414cc15bca8a38133e24a8cbc162eecf0f5af52.png" />
+                移除
+              </view>
+            </view>
+          </view>
+          <view data-eid="n211" hover-class="none" hover-start-time="50" hover-stay-time="400" class="mn">
+            <view data-eid="n212" class="h5-view nut-overlay mn" style="animation-duration: 0.3s; z-index: 2000; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+            <view data-eid="n213" class="h5-view nut-popup round popup-bottom custom-input-popup mn" style="z-index: 2000; animation-duration: 0.3s; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <view data-eid="n214" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n215" class="h5-div close-box mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  <image data-eid="n216" class="close_icon mn" mode="scaleToFill" src="/assets/1427924d066cc21a73cf37be92f68f82bc36684c5788277cdf6c59524a4a1986.png" />
+                </view>
+                <view data-eid="n219" class="h5-div mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  <view data-eid="n220" class="h5-div title mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    自定义发音
+                  </view>
+                  <view data-eid="n221" class="h5-div search-box mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    <input data-eid="n222" class="h5-input search-input mn" maxlength="140" name="" placeholder="请输入拼音对应的英文字母" placeholder-class="input-placeholder" type="text" value="{{q}}" bindinput="onSearch" confirm-type="search" />
+                    <view data-eid="n227" class="h5-div close-search-box mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n228" class="h5-img close-icon mn" mode="scaleToFill" src="/assets/ae5608e3dbe0d7761eb90b1afee823b5dd8fae8eeb57f19d92a23c670d66c9a4.png" />
+                    </view>
+                  </view>
+                  <view data-eid="n231" class="h5-ul tone-list mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+        <view data-eid="n232" class="{{cls.n232}} mn" style="{{sty.n232}}" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n233" class="h5-div sheets-box mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <view data-eid="n234" class="h5-div menu-title mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <view data-eid="n235" class="h5-div nav-name mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                停顿调节
+              </view>
+            </view>
+            <view data-eid="n236" class="h5-div sub-title mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              光标处点击，设置左右词间的停顿级别
+            </view>
+            <view data-eid="n237" class="h5-ul edit-group choose-group mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <view data-eid="n238" class="h5-li edit-option menu-content-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n239" class="h5-div edit-option-content mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  <view data-eid="n240" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    无停顿
+                  </view>
+                </view>
+              </view>
+              <view data-eid="n241" class="h5-li edit-option menu-content-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n242" class="h5-div edit-option-content mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  <view data-eid="n243" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    短
+                  </view>
+                </view>
+              </view>
+              <view data-eid="n244" class="h5-li edit-option menu-content-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n245" class="h5-div edit-option-content mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  <view data-eid="n246" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    中
+                  </view>
+                </view>
+              </view>
+              <view data-eid="n247" class="h5-li edit-option menu-content-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n248" class="h5-div edit-option-content mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  <view data-eid="n249" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    长
+                  </view>
+                </view>
+              </view>
+              <view data-eid="n250" class="h5-li edit-option del-polyphone disable mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <image data-eid="n251" class="del-icon mn" mode="scaleToFill" src="/assets/c845d6013db79a4ceea8e7561414cc15bca8a38133e24a8cbc162eecf0f5af52.png" />
+                移除
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n254" hover-class="none" hover-start-time="50" hover-stay-time="400" class="mn">
+      <view data-eid="n255" class="{{cls.n255}} mn" style="{{sty.n255}}" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+      <view data-eid="n256" class="{{cls.n256}} mn" style="{{sty.n256}}" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n257" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n258" class="h5-div close-box mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <image data-eid="n259" class="close_icon mn" mode="scaleToFill" src="/assets/1427924d066cc21a73cf37be92f68f82bc36684c5788277cdf6c59524a4a1986.png" />
+          </view>
+          <view data-eid="n262" class="h5-div set-voice-popup-content mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <view data-eid="n263" class="h5-div title mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              声音设置
+            </view>
+            <view data-eid="n264" class="h5-div reset mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              重置
+            </view>
+            <view data-eid="n265" class="h5-div set-lists mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <view data-eid="n266" class="h5-div speed-pitch-box mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n267" class="h5-div speed-bar bar mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  <view data-eid="n268" class="h5-div bar-name mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    语速
+                  </view>
+                  <slider data-eid="n269" class="self-slider mn" active-color="#006EFF" background-color="#E9EEF7" block-color="#006EFF" block-size="16" color="#F5F6F7" max="2" aria-valuemin="0" aria-valuemax="2" aria-valuenow="1" min="0" name="" selected-color="#1aad19" step="0.05" value="1"></slider>
+                  <view data-eid="n280" class="h5-div bar-value mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    1.0
+                  </view>
+                </view>
+                <view data-eid="n281" class="h5-div pitch-bar bar mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  <view data-eid="n282" class="h5-div bar-name mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    语调
+                  </view>
+                  <slider data-eid="n283" class="self-slider mn" active-color="#006EFF" background-color="#E9EEF7" block-color="#006EFF" block-size="16" color="#F5F6F7" max="10" aria-valuemin="-10" aria-valuemax="10" aria-valuenow="0" min="-10" name="" selected-color="#1aad19" step="1" value="0"></slider>
+                  <view data-eid="n294" class="h5-div bar-value mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                    0
+                  </view>
+                </view>
+              </view>
+              <view data-eid="n295" class="h5-div emotion-box mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n296" class="h5-div subtitle mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  情绪选择
+                </view>
+                <view data-eid="n297" class="h5-div style-list-main voice-test mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  <view data-eid="n298" class="h5-view audio-item current mn">
+                    <view data-eid="n299" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n300" class="audio-btn mood-btn mn" mode="scaleToFill" src="/assets/cde79597efb2ed700b23a33ddd9a62be416907f8ae95ccb16a412d71b9f841e3.png" />
+                    </view>
+                    <view data-eid="n303" class="audio-type mn">
+                      默认
+                    </view>
+                  </view>
+                  <view data-eid="n304" class="audio-item mn">
+                    <view data-eid="n305" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n306" class="audio-btn mood-btn mn" mode="scaleToFill" src="/assets/5e2a6a3a27bc3e640415e51c06660b2faeb7f3c2f59f3ecde980905a3f9d1ecb.png" />
+                    </view>
+                    <view data-eid="n309" class="audio-type mn">
+                      温柔
+                    </view>
+                  </view>
+                  <view data-eid="n310" class="audio-item mn">
+                    <view data-eid="n311" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n312" class="audio-btn mood-btn mn" mode="scaleToFill" src="/assets/81f1ffec96fac36829343aafe88d129a7f8afffe57a2bade6a7c230470507849.png" />
+                    </view>
+                    <view data-eid="n315" class="audio-type mn">
+                      柔情
+                    </view>
+                  </view>
+                  <view data-eid="n316" class="audio-item mn">
+                    <view data-eid="n317" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n318" class="audio-btn mood-btn mn" mode="scaleToFill" src="/assets/53973b8f1b43abc9c9e2853600dd34c4902931f476558ab485c79d1a0ab4b0ff.png" />
+                    </view>
+                    <view data-eid="n321" class="audio-type mn">
+                      生气
+                    </view>
+                  </view>
+                  <view data-eid="n322" class="audio-item mn">
+                    <view data-eid="n323" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n324" class="audio-btn mood-btn mn" mode="scaleToFill" src="/assets/e241956c3c2cca3a72f83f1211e962822c329220f0428a0125ca824338b2c10e.png" />
+                    </view>
+                    <view data-eid="n327" class="audio-type mn">
+                      娱乐
+                    </view>
+                  </view>
+                  <view data-eid="n328" class="audio-item mn">
+                    <view data-eid="n329" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n330" class="audio-btn mood-btn mn" mode="scaleToFill" src="/assets/eb4d8e13d6cfda1e0fa45abea0ff832a73fadc6c4972403bc63f6de7aaf9f94f.png" />
+                    </view>
+                    <view data-eid="n333" class="audio-type mn">
+                      生动
+                    </view>
+                  </view>
+                  <view data-eid="n334" class="audio-item mn">
+                    <view data-eid="n335" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n336" class="audio-btn mood-btn mn" mode="scaleToFill" src="/assets/af24637b312c44b256bd2a1a9ed1eb57a41b3abaee8bfdca0c52f8c7b19c9e5f.png" />
+                    </view>
+                    <view data-eid="n339" class="audio-type mn">
+                      恐惧
+                    </view>
+                  </view>
+                  <view data-eid="n340" class="audio-item mn">
+                    <view data-eid="n341" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n342" class="audio-btn mood-btn mn" mode="scaleToFill" src="/assets/315e4af84753e29756bd07585b8f34d06f44d313119e091c19718cc8a4df1e88.png" />
+                    </view>
+                    <view data-eid="n345" class="audio-type mn">
+                      悲伤
+                    </view>
+                  </view>
+                  <view data-eid="n346" class="audio-item mn">
+                    <view data-eid="n347" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n348" class="audio-btn mood-btn mn" mode="scaleToFill" src="/assets/f080fe75d5620666e2754b4e285bdfc46ec984b7d6ae1d59a5f68a49acc78849.png" />
+                    </view>
+                    <view data-eid="n351" class="audio-type mn">
+                      惊讶
+                    </view>
+                  </view>
+                  <view data-eid="n352" class="audio-item mn">
+                    <view data-eid="n353" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n354" class="audio-btn mood-btn mn" mode="scaleToFill" src="/assets/91516e698f64d7227eb9489b33a60f6e2ea435f3c3466b83183b46273933563c.png" />
+                    </view>
+                    <view data-eid="n357" class="audio-type mn">
+                      抒情
+                    </view>
+                  </view>
+                  <view data-eid="n358" class="audio-item mn">
+                    <view data-eid="n359" class="h5-div audio-main mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                      <image data-eid="n360" class="audio-btn mood-btn mn" mode="scaleToFill" src="/assets/847031839ffec5193f90419e0b4e198ca19c7b3098bab005f0de4c17a652a929.png" />
+                    </view>
+                    <view data-eid="n363" class="audio-type mn">
+                      欢快
+                    </view>
+                  </view>
+                </view>
+              </view>
+            </view>
+            <view data-eid="n364" class="h5-div voice-bottom-box mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <view data-eid="n365" class="h5-div btn mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                确认
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n366" class="h5-view mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+      <view data-eid="n367" class="h5-view nut-overlay mn" style="animation-duration: 0.3s; z-index: 2000; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+      <view data-eid="n368" class="h5-view nut-popup popup-center vip-guide-popup mn" style="z-index: 2000; animation-duration: 0.3s; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n369" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n370" class="vip-guide mn">
+            <image data-eid="n371" class="vip-guide-bg mn" style="height: 0px;" mode="widthFix" src="/assets/f47cc17214d737c192c959325e2b0a2f9a1a7626b08dd35ba0846f9b90781646.webp" />
+            <image data-eid="n374" class="bvd-title-img mn" mode="scaleToFill" src="/assets/6f7964bf56ebb492e63534ca9c87beca0636211f4956c651f4f4b2ff74b47cb5.webp" />
+            <view data-eid="n377" class="h5-view vip-guide-content mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              <view data-eid="n378" class="h5-view vip-option vip-option-primary mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n379" class="vip-option-left mn">
+                  <text data-eid="n380" class="vip-option-title mn">
+                    开通会员
+                  </text>
+                  <view data-eid="n382" class="vip-option-tag mn">
+                    推荐
+                  </view>
+                </view>
+                <text data-eid="n383" class="vip-option-desc mn">
+                  畅享更多功能，长期使用更划算
+                </text>
+                <image data-eid="n385" class="vip-option-btn-img vip-option-btn-primary mn" style="height: 0px;" mode="widthFix" src="/assets/87265eb1fb87b4db86893b0005995e59973c619a7a56d78fd9556b111ec8c0a4.webp" />
+              </view>
+              <view data-eid="n388" class="h5-view vip-option vip-option-secondary mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <view data-eid="n389" class="vip-option-left mn">
+                  <text data-eid="n390" class="vip-option-title mn">
+                    单次使用 ¥15.00
+                  </text>
+                </view>
+                <text data-eid="n392" class="vip-option-desc mn">
+                  立即完成本次创作
+                </text>
+                <view data-eid="n394" class="vip-option-btn vip-option-btn-secondary mn">
+                  立即购买 ＞
+                </view>
+              </view>
+            </view>
+            <view data-eid="n395" class="h5-view vip-guide-close mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n396" hover-class="none" hover-start-time="50" hover-stay-time="400" class="mn">
+      <view data-eid="n397" class="h5-view nut-overlay mn" style="animation-duration: 0.3s; z-index: 2000; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+      <view data-eid="n398" class="h5-view nut-popup round popup-center mn" style="z-index: 2000; animation-duration: 0.3s; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n399" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n400" class="nut-dialog nut-cusDialog mn">
+            <view data-eid="n401" class="nut-dialog__header mn">
+              温馨提示
+            </view>
+            <view data-eid="n402" class="nut-dialog__content mn" style="text-align: center;">
+              <view data-eid="n403" class="mn"></view>
+            </view>
+            <view data-eid="n404" class="nut-dialog__footer horizontal mn">
+              <button data-eid="n405" class="h5-button nut-button nut-button--primary nut-button--small nut-button--round nut-button--plain nut-dialog__footer-cancel mn" hover-class="button-hover" hover-start-time="20" hover-stay-time="70" open-type="" size="default" aria-disabled="false">
+                <view data-eid="n406" class="nut-button__warp mn">
+                  <view data-eid="n407" class="mn">
+                    取消
+                  </view>
+                </view>
+              </button>
+              <button data-eid="n408" class="h5-button nut-button nut-button--primary nut-button--small nut-button--round nut-dialog__footer-ok mn" hover-class="button-hover" hover-start-time="20" hover-stay-time="70" open-type="" size="default" aria-disabled="false">
+                <view data-eid="n409" class="nut-button__warp mn">
+                  <view data-eid="n410" class="mn">
+                    知道了
+                  </view>
+                </view>
+              </button>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n411" hover-class="none" hover-start-time="50" hover-stay-time="400" class="mn">
+      <view data-eid="n412" class="h5-view nut-overlay mn" style="animation-duration: 0.3s; z-index: 2000; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+      <view data-eid="n413" class="h5-view nut-popup round popup-center mn" style="z-index: 2000; animation-duration: 0.3s; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n414" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n415" class="nut-dialog nut-cusDialog mn">
+            <view data-eid="n416" class="nut-dialog__header mn">
+              温馨提示
+            </view>
+            <view data-eid="n417" class="nut-dialog__content mn" style="text-align: center;">
+              <view data-eid="n418" class="mn">
+                检测到你有0次单次合成的权益，是否使用？
+              </view>
+            </view>
+            <view data-eid="n419" class="nut-dialog__footer horizontal mn">
+              <button data-eid="n420" class="h5-button nut-button nut-button--primary nut-button--small nut-button--round nut-button--plain nut-dialog__footer-cancel mn" hover-class="button-hover" hover-start-time="20" hover-stay-time="70" open-type="" size="default" aria-disabled="false">
+                <view data-eid="n421" class="nut-button__warp mn">
+                  <view data-eid="n422" class="mn">
+                    取消
+                  </view>
+                </view>
+              </button>
+              <button data-eid="n423" class="h5-button nut-button nut-button--primary nut-button--small nut-button--round nut-dialog__footer-ok mn" hover-class="button-hover" hover-start-time="20" hover-stay-time="70" open-type="" size="default" aria-disabled="false">
+                <view data-eid="n424" class="nut-button__warp mn">
+                  <view data-eid="n425" class="mn">
+                    使用
+                  </view>
+                </view>
+              </button>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n426" class="h5-view mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+      <view data-eid="n427" class="h5-view nut-overlay mn" style="animation-duration: 0.3s; z-index: 2000; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+      <view data-eid="n428" class="h5-view nut-popup popup-center low-word-popup mn" style="z-index: 2000; animation-duration: 0.3s; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n429" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n430" class="h5-view low-word mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <image data-eid="n431" class="low-word-bg mn" style="height: 0px;" mode="widthFix" src="/assets/69758818ea1ef60e7558a34c692ff91859542252b483a520188d82721636e200.webp" />
+            <view data-eid="n434" class="h5-view low-word-btn mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+              立即续费
+            </view>
+            <view data-eid="n435" class="h5-view low-word-close mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n436" class="{{cls.n436}} mn" style="{{sty.n436}}">
+      <view data-eid="n437" class="fix-section bottom-tabbar shadow mn">
+        <view data-eid="n438" class="item active mn" hover-class="hover-class" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="goTab" data-to="pages/editor/editor">
+          <image data-eid="n439" class="item-icon mn" mode="scaleToFill" src="/assets/73f636fb3490e72c6757dc0e5eab7fa06c5d9a296f2e3f7f79dee08ba3e86eac.png" />
+          <view data-eid="n442" class="item-name active mn">
+            配音
+          </view>
+        </view>
+        <view data-eid="n443" class="item mn" hover-class="hover-class" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="goTab" data-to="pkg-tool/tool/tool">
+          <navigator data-eid="n444" style="cursor: pointer;" app-id="" delta="1" extra-data="null" hover-class="none" hover-start-time="50" hover-stay-time="600" open-type="redirect" path="" target="self" url="/pages/tool/tool" version="version" class="mn">
+            <image data-eid="n445" class="item-icon mn" mode="scaleToFill" src="/assets/7f42b10298f352d2a06781e17ac63e8fc0807fd2fef6ab1eacd3b1638fc526da.png" />
+            <view data-eid="n448" class="item-name mn">
+              工具
+            </view>
+          </navigator>
+        </view>
+        <view data-eid="n449" class="item item-voiceshop mn" hover-class="hover-class" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="goTab" data-to="pkg-shop/voice-shop/voice-shop">
+          <navigator data-eid="n450" style="cursor: pointer;" app-id="" delta="1" extra-data="null" hover-class="none" hover-start-time="50" hover-stay-time="600" open-type="redirect" path="" target="self" url="/pages/voice-shop/voice-shop" version="version" class="mn">
+            <image data-eid="n451" class="item-icon mn" mode="scaleToFill" src="/assets/6e625ee595ca08de2e75022311cc0d49aa9f0d4d5887a96c6da9a8c33a3aa546.png" />
+            <view data-eid="n454" class="item-name mn">
+              声音
+            </view>
+          </navigator>
+        </view>
+        <view data-eid="n455" class="item mn" hover-class="hover-class" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="goTab" data-to="pkg-mine/mine-new/mine-new">
+          <navigator data-eid="n456" style="cursor: pointer;" app-id="" delta="1" extra-data="null" hover-class="none" hover-start-time="50" hover-stay-time="600" open-type="redirect" path="" target="self" url="/pages/mine-new/mine-new" version="version" class="mn">
+            <image data-eid="n457" class="item-icon mn" mode="scaleToFill" src="/assets/8b190a0bb1840f9272c793cc9b2b404fdbe612d66d7e58ee74a6aacb54c70796.png" />
+            <view data-eid="n460" class="item-name mn">
+              我的
+            </view>
+          </navigator>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n461" class="container container-new mn"></view>
+  </view>
+</view>

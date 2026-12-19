@@ -1,0 +1,8 @@
+{
+ "usingComponents": {},
+ "navigationStyle": "default",
+ "navigationBarTitleText": "消费记录",
+ "navigationBarBackgroundColor": "#ffffff",
+ "navigationBarTextStyle": "black",
+ "disableScroll": false
+}

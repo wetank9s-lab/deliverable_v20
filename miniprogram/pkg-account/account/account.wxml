@@ -1,0 +1,35 @@
+<!-- 由 tools/build_mp.py 从 live_capture 证据机械生成，请勿手改。
+     页面：mine-package/pages/account/account（416 版本，状态 1 个）
+     证据等级：机械恢复（节点层级/class/文本/资源引用来自运行时 DOM）。
+     wx-image / wx-textarea / wx-swiper / wx-scroll-view 的宿主内部实现已剔除或透明展开。 -->
+<view class="page-root">
+  <view data-eid="n0" class="container mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+    <view data-eid="n1" class="account mn">
+      <view data-eid="n2" class="h5-view delete-account account-li mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n3" class="left mn">
+          <view data-eid="n4" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            关于魔音工坊
+          </view>
+        </view>
+        <view data-eid="n5" class="right mn">
+          <image data-eid="n6" class="image32 mn" mode="scaleToFill" src="data:image/webp;base64,UklGRg4BAABXRUJQVlA4WAoAAAAQAAAAPwAAPwAAQUxQSG4AAAABcFJt27M8/0jwyz1YmkMSLCFIAFUoQAMOErsL4H5Fh0ehbjYmIhQEBICIM/pyLBqWZGPvSpKVbV8rkM50F9PNjLf4Jbf8MCvxtsJrMeZ3DOgvAXw3oB/9y5/S60KvG73W9Er39nko0mg8ifXjUFZQOCB6AAAAEAYAnQEqQABAAD49GIpDoiGhG/UAIAPEtIAAVjnJs5+4Z8k2x8XELBExedOKokzDHszyZuIGwtAAAP7+BzP8kG+d///RSf/5+Y//9G6d/xOAABm//8TSc/4V8SpRE6rXt68jb//iHRGxiZvIzBNNo06//xWinwAAAAA=" />
+        </view>
+      </view>
+    </view>
+    <view data-eid="n9" class="account mn">
+      <view data-eid="n10" class="h5-view logout account-li mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        退出当前账号
+      </view>
+      <view data-eid="n11" class="h5-view delete-account account-li mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n12" class="left mn">
+          <view data-eid="n13" class="h5-span mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            账号注销
+          </view>
+        </view>
+        <view data-eid="n14" class="right mn">
+          <image data-eid="n15" class="image32 mn" mode="scaleToFill" src="data:image/webp;base64,UklGRg4BAABXRUJQVlA4WAoAAAAQAAAAPwAAPwAAQUxQSG4AAAABcFJt27M8/0jwyz1YmkMSLCFIAFUoQAMOErsL4H5Fh0ehbjYmIhQEBICIM/pyLBqWZGPvSpKVbV8rkM50F9PNjLf4Jbf8MCvxtsJrMeZ3DOgvAXw3oB/9y5/S60KvG73W9Er39nko0mg8ifXjUFZQOCB6AAAAEAYAnQEqQABAAD49GIpDoiGhG/UAIAPEtIAAVjnJs5+4Z8k2x8XELBExedOKokzDHszyZuIGwtAAAP7+BzP8kG+d///RSf/5+Y//9G6d/xOAABm//8TSc/4V8SpRE6rXt68jb//iHRGxiZvIzBNNo06//xWinwAAAAA=" />
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,192 @@
+<!DOCTYPE html><html class=app-container-html><head><meta charset=utf-8><link rel="shortcut icon" href=./favicon.ico type=image/x-icon><meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0"><meta name=description content=魔音工坊国内知名配音网站，提供真人配音服务，上千配音师任您挑选。已经为1w+客户提供超百万字配音。><link href=./css/vant.min.css rel=stylesheet><script></script><style type=text/css>@media only screen and (min-width: 1200px) {
+      .app-container-html {
+        font-size: 100px !important;
+      }
+    }
+
+    html,
+    body {
+      height: 100%;
+      -webkit-text-size-adjust: 100%;
+      -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+      overflow: hidden;
+    }
+
+    #app {
+      height: 100%;
+      position: relative;
+      z-index: 0;
+    }
+
+    .app-loading {
+      animation-duration: 0.6s;
+      animation-timing-function: ease-in-out;
+      animation-fill-mode: both;
+      display: inline-block;
+      width: 32px;
+      height: 32px;
+      margin: auto;
+      position: absolute;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      right: 0;
+      vertical-align: middle;
+      z-index: 1000;
+    }
+
+    .app-loading-inner {
+      width: 100%;
+      height: 100%;
+      display: inline-block;
+      box-sizing: border-box;
+      border: solid 2px transparent;
+      border-top-color: #1890ff;
+      border-left-color: #1890ff;
+      border-radius: 50%;
+      animation: nprogress-spinner 600ms linear infinite;
+    }
+
+    @keyframes nprogress-spinner {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      100% {
+        transform: rotate(360deg);
+      }
+    }</style><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-010fc414.7df40c23.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-054f07ee.9ab3e433.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-064bb92d.5ba3bd30.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-0a498f8b.adbd4436.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-0b092fc0.a22ec85b.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-0c9a76f2.e20ffbce.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-0e6b3587.05abad74.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-101e5f80.07394e47.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-158e8bbc.eefc116a.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-166c18a3.2569b80e.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-179272cc.2dae4caf.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-1b8788b8.fa9888b1.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-1bdb29c4.b67b495d.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-23747f90.5f296a76.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-275c80ba.f2d1cf23.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-28343789.b94e9ef6.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-2910a01b.c3e42ed0.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-2b2b7ce5.94f370bd.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-2c43d4da.ffaf79ef.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-2cea608c.10559439.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-2ee98430.37ecddc7.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-32f6312c.c5c6085b.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-3341d4e1.70f246b0.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-33eaa287.8a88b0e7.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-34bf611a.84c7b77f.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-35d1b984.e3885289.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-395103be.2e20bc77.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-3f8d6ef7.2eca087a.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-40149cd8.d4f956cb.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-418c5b3a.c23d4e5b.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-439af7db.4283ad93.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-48a0df4e.83906db4.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-48f3d1f2.dec3c900.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-4b9d7590.44d62cbf.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-57167524.9a558787.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-5a79174b.7e157fd3.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-5ab0508d.e492054b.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-5f55ff10.df50119c.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-6445074a.312e7a1d.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-69997f8e.840da21f.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-6a03dd19.80f536e7.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-6ac4382e.9390bcaf.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-6ae2407a.cb66634e.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-71a8468a.a72b6c74.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-7907bdd7.b66704be.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-7a86740c.060d2bf6.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-7afce00b.30bc85d3.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-7d589856.0aa1543d.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-80d2c85c.5ecbc8a8.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-8258ae28.8fb6e227.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-82fad47c.f6c703e8.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-846f192c.af447292.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-8cc2095c.dcf92ea4.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-8efd165a.38241816.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-8f2e7d8c.d81ba25b.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-91ee8324.0e433876.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-aaf237e4.00738499.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-b1ddea06.f60fdac6.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-b265e91a.aa42c907.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-b9b9d912.d160614a.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-be609cb8.4f4ceb7c.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-bfff34fc.7c3c0590.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-cfc9efb6.28528240.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-d20656ea.3c61a393.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-d89d5860.32228576.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-f478b624.0425a33c.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-f4f35b38.4fb36c5f.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/chunk-fa47e44a.0d2bbb4a.css rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-010fc414.bcab84c9.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-054f07ee.01897460.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-060efaa3.a89e52a6.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-064bb92d.bea953da.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-0a498f8b.9491750d.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-0b092fc0.2657f8ce.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-0c9a76f2.23fbc9a0.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-0e6b3587.a344ef52.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-101e5f80.522d7163.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-158e8bbc.532a96b6.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-166c18a3.51c83dcc.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-179272cc.8b4e0c60.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-1b8788b8.f46bb2b1.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-1bdb29c4.5dff21ee.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-21cb7b55.f82e3201.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-23747f90.009a0bfe.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-275c80ba.d29c782a.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-28343789.13b1e969.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-2910a01b.c45594af.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-2b2b7ce5.02cc7a89.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-2c43d4da.f4430c64.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-2cea608c.2dffa575.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-2ee98430.7c1863a1.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-32f6312c.2c447ac4.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-3341d4e1.27d7bdf9.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-33eaa287.f899f05a.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-34bf611a.13d8415f.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-35d1b984.45785dc6.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-395103be.396b488b.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-3c22c23a.77a44768.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-3f8d6ef7.36b02ddb.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-40149cd8.6a044db2.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-418c5b3a.d7eb381b.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-439af7db.6d9409d6.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-48a0df4e.47aaeaff.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-48f3d1f2.4b2d2563.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-4b9d7590.388e4991.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-57167524.f61ef882.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-5a79174b.e829066c.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-5ab0508d.8fb7f31d.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-5f55ff10.2f6c37d3.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-6445074a.79ddbcb3.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-69997f8e.9b79fe5f.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-6a03dd19.e61729fa.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-6ac4382e.6acac5b8.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-6ae2407a.3bede2a4.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-70d33ada.58f78c3b.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-71a8468a.2afe88f3.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-7907bdd7.b26c3db3.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-7a86740c.6c2e731f.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-7afce00b.74dc4f36.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-7d589856.d120f592.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-80d2c85c.ef1ebd8d.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-8258ae28.8e0d5616.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-82fad47c.9cd1aac8.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-846f192c.2c9636a9.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-8cc2095c.cc437e2e.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-8efd165a.7d4945e8.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-8f2e7d8c.06abb301.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-91ee8324.0cdc7bf2.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-aaf237e4.1cb63839.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-b1ddea06.9cc230c0.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-b265e91a.24c89182.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-b9b9d912.8a858f4f.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-be609cb8.1201f145.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-bfff34fc.717dd63b.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-cfc9efb6.8155a1a1.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-d20656ea.e5d35128.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-d89d5860.ef267955.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-f478b624.35cc16a3.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-f4f35b38.f9084507.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-fa47e44a.3d3d1937.js rel=prefetch><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/app.739ee742.css rel=preload as=style><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/app.9cc5a7e5.js rel=preload as=script><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-libs.6d4ed390.js rel=preload as=script><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-vant.475bbecf.js rel=preload as=script><link href=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/css/app.739ee742.css rel=stylesheet></head><body class=sn-robot><div id=app></div><div id=app-loading class=app-loading><div class=app-loading-inner></div></div><script>var href = window.location.href;
+    function getQueryVariable(variable) {
+      var query = href.split("?")[1]
+      if(!query){
+        return
+      }
+      var vars = query.split("&");
+      for (var i = 0;i < vars.length;i++) {
+        var pair = vars[i].split("=");
+        if (pair[0] == variable) {
+          return pair[1];
+        }
+      }
+      return false;
+    }
+
+    var platform = getQueryVariable('platform')||getQueryVariable('source');
+    var sdkUrl;
+
+   if (platform == 'tt') {
+      sdkUrl = 'https://lf1-cdn-tos.bytegoofy.com/goofy/developer/jssdk/jssdk-1.1.0.js';
+    } else {
+      sdkUrl = 'https://res.wx.qq.com/open/js/jweixin-1.3.2.js';
+    }
+
+    // Dynamically load SDK based on platform
+    var script = document.createElement('script');
+    script.src = sdkUrl;
+
+    script.onload = function () {
+      if (platform == 'wechat') {
+        window.taroRawSdk = wx;
+        // Use taroRawSdk for further operations on WeChat SDK.
+      } else if (platform == 'tt') {
+        window.taroRawSdk = tt;
+       
+        // Use taroRawSdk for further operations on Douyin SDK.
+      }else{
+        window.taroRawSdk = wx;
+      }
+    };
+
+    document.head.appendChild(script);
+
+    window.onload = () => {
+      let herf = window.location.href
+      if (herf.indexOf("isLoading=0") != -1) {
+        document.querySelector("#app-loading").style.display = "none"
+      }
+    };
+    // 引入一段 SDK 的脚本文件
+    setTimeout((function (win,export_obj) {
+      win['LogAnalyticsObject'] = export_obj;
+      if (!win[export_obj]) {
+        function _collect() {
+          _collect.q.push(arguments);
+        }
+        _collect.q = _collect.q || [];
+        win[export_obj] = _collect;
+      }
+        win[export_obj].l = +new Date();
+    })(window, 'collectEvent'), 500);</script><script async src=https://gw.alipayobjects.com/as/g/h5-lib/alipayjsapi/3.1.1/alipayjsapi.min.js></script><script async src=https://lf3-data.volccdn.com/obj/data-static/log-sdk/collect/5.0/collect-rangers-v5.0.0.js></script><script>var href = window.location.href;
+  var HS_appId;
+  if(href.includes('m.moyin.com') || href.includes('voice-maker-mobile.mobvoi.com')){
+    HS_appId = 327126
+  }else{
+    HS_appId = 328975
+  }
+  function __getUrlKeyWord(val) {
+    let href = window.location.href
+    val = val + '='
+    let keyAfter = href.split(val)[1]
+    let value = ''
+    if (keyAfter) {
+      value = keyAfter.split('&')[0]
+    }
+    return value
+  }
+    // 1.2 初始化SDK
+    // 定义一个全局函数 window.collectEvent，用来配置和发送事件。
+    setTimeout(function () {
+      window.collectEvent('init',{
+        app_id: HS_appId,
+        channel: 'cn',  ////数据发送地址
+        log: false, // 开启调试日志
+        // enable_ab_test: true, // boolean类型，是否开启A/B实验功能
+        autotrack: false,  //开启全埋点采集,默认关闭，需要热力图及圈选功能可开启
+        disable_sdk_monitor: true, // 禁止默认sdk的load事件&error事件
+        disable_session: true,// 禁止心跳检测
+        disable_tracer: true, // 禁止统计事件
+        spa: true,
+
+    });
+   //    //平台类型
+    let ua = window.navigator.userAgent.toLocaleLowerCase();
+    let isIOS = /iphone|ipad|ipod/.test(ua);
+    let isAndroid = /android/.test(ua);
+    let isAPP = window.location.href.indexOf('source=app') !== -1;
+    let device_platform='mp';
+    if(isAPP&&isIOS){
+        device_platform= 'ios';
+    }else if(isAPP&&isAndroid){
+        device_platform= 'Android';
+    }else{
+        device_platform= 'mp';
+    }
+
+    let bd_vid, promotsource, promottype;
+    let href = location.href
+    promottype = __getUrlKeyWord('promottype')
+    console.log('promottype: ',promottype)
+    let bd_Obj = localStorage.getItem('bd_Obj')
+    if (promottype) {
+      promotsource = __getUrlKeyWord('promotsource')
+      bd_vid = __getUrlKeyWord('bd_vid')
+    } else if (__getUrlKeyWord('channelCode') && href.indexOf('promottype') == -1 && href.indexOf('bd_vid') == -1 && href.indexOf('promotsource') == -1) {
+      promotsource = 'H5'
+      promottype = 'FENXIAO'
+    } else if (bd_Obj) {
+      ({ bd_vid, promotsource, promottype } = JSON.parse(bd_Obj))
+    }
+    if (promottype) {
+      window.collectEvent('config', { bd_vid, promotsource, promottype })
+    }
+    window.collectEvent('start')//通知 SDK 所有设置已经完备，可以真正开始发送事件了。
+  }, 10)</script><script>//拦截企业微信信回调页面
+  var url=window.location.href;
+  if(url.indexOf('/WXLOGINX/')>0 && url.indexOf('code=')>0 ){
+  console.log(url);
+  // https://m-pre.moyin.com/#/realVoicePay?code=011YCm1w3EMNwZ2aYB1w3eFqBy1YCm1Z&state=332-f9972005f462e0c36726eac97ab027ba
+    var code=__getUrlKeyWord('code');
+    var state=__getUrlKeyWord('state');
+    var newUrl="/#/realVoicePay?code=" + code+"&state="+state;
+    window.location.href=newUrl;
+  }</script><script src=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-vant.475bbecf.js></script><script src=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/chunk-libs.6d4ed390.js></script><script src=https://tc-nj-backend-ms-pub-cdn.mobvoi.com/voice-maker-h5-prd/js/app.9cc5a7e5.js></script></body></html>

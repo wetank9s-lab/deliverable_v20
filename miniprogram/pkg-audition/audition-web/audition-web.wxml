@@ -1,0 +1,6 @@
+<!-- 由 tools/build_mp.py 从 live_capture 证据机械生成，请勿手改。
+     页面：pages/audition-web/audition-web（416 版本，状态 1 个）
+     证据等级：机械恢复（节点层级/class/文本/资源引用来自运行时 DOM）。
+     wx-image / wx-textarea / wx-swiper / wx-scroll-view 的宿主内部实现已剔除或透明展开。 -->
+<view class="page-root">
+</view>

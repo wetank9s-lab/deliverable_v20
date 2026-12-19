@@ -1,0 +1,17 @@
+{
+ "key": "GET /tts-web-api/v1/audios/getVideoTagsBySpeaker",
+ "fixture": {
+  "data": [
+   "影视",
+   "动漫",
+   "动物",
+   "生活",
+   "娱乐",
+   "商业",
+   "科教",
+   "体育"
+  ],
+  "code": 200,
+  "message": "OK"
+ }
+}

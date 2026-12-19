@@ -1,0 +1,12 @@
+{
+ "key": "GET /moyin-account/v1/txg/user/myTradeOrder",
+ "fixture": {
+  "data": {
+   "tradeCount": 0,
+   "withDrawMoney": 0,
+   "bankCardCount": 0
+  },
+  "code": 200,
+  "message": "OK"
+ }
+}

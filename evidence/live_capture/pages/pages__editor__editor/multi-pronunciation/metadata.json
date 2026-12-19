@@ -1,0 +1,80 @@
+{
+  "id": "pages/editor/editor#multi-pronunciation",
+  "page": "pages/editor/editor",
+  "state": "multi-pronunciation",
+  "label": "多音字面板",
+  "route": "pages/editor/editor",
+  "frameId": "31476CCC1400C85E3D87358BC72459CC",
+  "frameUrl": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+  "frameTitle": "Page-Frame",
+  "appVersion": "416",
+  "capturedAt": "2026-12-13T13:23:27.548Z",
+  "durationMs": 847,
+  "viewport": {
+    "iw": 414,
+    "ih": 781,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "scrollW": 414,
+    "scrollH": 781
+  },
+  "counts": {
+    "wxView": 282,
+    "wxImage": 45,
+    "elements": 479,
+    "visibleElements": 103,
+    "hiddenElements": 376,
+    "textNodesInTree": 122,
+    "cssSheets": 6,
+    "cssRules": 2481,
+    "fontFaces": 12,
+    "assets": 113,
+    "pseudos": 7
+  },
+  "otherFrames": [
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    }
+  ],
+  "screenshot": {
+    "file": "screenshot.png",
+    "bytes": 46009,
+    "sha256": "901a34f3ec0a781eb37acff36b7674e0a2388cbd9c3a410ec7f69fcc34fd3965",
+    "viewport": [
+      414,
+      781
+    ]
+  },
+  "shotFrameBodyIs": "pages/editor/editor",
+  "shotSource": "windows-gdi（真实画面）",
+  "visibleFrames": [
+    "pages/editor/editor"
+  ],
+  "frameConsistent": true,
+  "note": "面板由工具条「多音字」按钮点按打开；本状态直接采集（动作日志见 earlier actions）。面板 sheets-polyphone display:block, h=315；光标前内容为 []，add-polyphone 与自定义发音弹窗为 0x0（需光标落在多音字上才启用）。",
+  "provenances": {
+    "tree": "业务 frame 内 DOM 遍历（层级/全属性/文本/内联样式）",
+    "computed": "业务 frame getComputedStyle + getBoundingClientRect（运行时生效值，含 ::before/::after）",
+    "css": "业务 frame CSSOM cssRules.cssText（保留选择器、顺序、@media、@font-face、CSS 变量）",
+    "domSnapshot": "CDP DOMSnapshot（交叉校验）",
+    "screenshot": "CDP Page.captureScreenshot"
+  }
+}

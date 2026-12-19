@@ -1,0 +1,8 @@
+{
+ "key": "GET /tts-web-api/v1/storeSpeakerV2/getSpeakerExpireTimeAndWordCount",
+ "fixture": {
+  "data": null,
+  "code": 200,
+  "message": "OK"
+ }
+}

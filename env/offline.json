@@ -1,0 +1,11 @@
+{
+  "mode": "offline",
+  "label": "本地离线完整版（A）",
+  "description": "使用本机离线 Mock(5195) 与本地 H5 服务(5180)，开发者工具 urlCheck=false；不访问任何外部网络，也不连接生产服务。",
+  "apiBase": "http://127.0.0.1:5195",
+  "webviewBase": "http://127.0.0.1:5180",
+  "assetBase": "",
+  "allowedHosts": ["127.0.0.1", "localhost"],
+  "urlCheck": false,
+  "production": false
+}

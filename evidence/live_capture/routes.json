@@ -1,0 +1,404 @@
+{
+ "version": 3,
+ "generatedAt": "2026-12-13T14:25:26.430Z",
+ "basis": "唯一事实来源为 live_capture 实测状态（manifest.json）；旧版清单仅用于差异对比，不用于推断页面内容。",
+ "appVersion": "416",
+ "totals": {
+  "capturedRoutes": 7,
+  "capturedStates": 14,
+  "h5Routes": 1,
+  "h5States": 7,
+  "oldRouteListCount": 52,
+  "oldOnlyCount": 45,
+  "newOnlyCount": 0
+ },
+ "captured": [
+  {
+   "route": "mine-package/pages/account/account",
+   "version": "416",
+   "subpackage": "mine-package",
+   "entries": [
+    "我的 → 更多功能 →「设置」"
+   ],
+   "notes": [
+    "实际打开的是「账号管理」：关于魔音工坊 / 退出当前账号 / 账号注销",
+    "退出与注销均未执行"
+   ],
+   "stateCount": 1,
+   "states": [
+    "default"
+   ],
+   "maxElements": 31,
+   "maxCssRules": 2186,
+   "maxAssets": 66
+  },
+  {
+   "route": "mine-package/pages/works/works",
+   "version": "416",
+   "subpackage": "mine-package",
+   "entries": [
+    "我的 →「我的作品」"
+   ],
+   "notes": [
+    "只读草稿列表：未生成音频、更新时间、字数、发音人、播放/配音/下载"
+   ],
+   "stateCount": 1,
+   "states": [
+    "default"
+   ],
+   "maxElements": 164,
+   "maxCssRules": 2294,
+   "maxAssets": 70
+  },
+  {
+   "route": "pages/audition-web/audition-web",
+   "version": "416",
+   "subpackage": null,
+   "entries": [
+    "配音页「高阶版」"
+   ],
+   "notes": [
+    "web-view 包装页：业务 frame 内 wx-view=0、无 iframe，H5 内容由原生 web-view 层渲染",
+    "因此高阶版内部 DOM/CSS 无法通过 CDP 取得，属不可采集范围，已如实标注"
+   ],
+   "stateCount": 1,
+   "states": [
+    "default"
+   ],
+   "maxElements": 18,
+   "maxCssRules": 2180,
+   "maxAssets": 65
+  },
+  {
+   "route": "pages/editor/editor",
+   "version": "416",
+   "subpackage": null,
+   "entries": [
+    "底部 tab「配音」",
+    "应用启动默认页"
+   ],
+   "notes": [
+    "配音主页：文案输入 + 发音人卡片 + 语速/语调 + 生成配音",
+    "基础版/高阶版为页内模式切换，高阶版跳转 audition-web"
+   ],
+   "stateCount": 6,
+   "states": [
+    "default",
+    "keyboard-collapsed",
+    "multi-pronunciation",
+    "pause-panel",
+    "text-input",
+    "voice-settings"
+   ],
+   "maxElements": 479,
+   "maxCssRules": 2481,
+   "maxAssets": 113
+  },
+  {
+   "route": "pages/mine-new/mine-new",
+   "version": "416",
+   "subpackage": null,
+   "entries": [
+    "底部 tab「我的」"
+   ],
+   "notes": [
+    "会员状态卡片、我的作品、会员服务、我的魔音、更多功能"
+   ],
+   "stateCount": 2,
+   "states": [
+    "default",
+    "scrolled"
+   ],
+   "maxElements": 172,
+   "maxCssRules": 2307,
+   "maxAssets": 92
+  },
+  {
+   "route": "pages/tool/tool",
+   "version": "416",
+   "subpackage": null,
+   "entries": [
+    "底部 tab「工具」"
+   ],
+   "notes": [
+    "含双12活动运营位、一键解析视频、文案提取、一键生成"
+   ],
+   "stateCount": 1,
+   "states": [
+    "default"
+   ],
+   "maxElements": 167,
+   "maxCssRules": 2240,
+   "maxAssets": 82
+  },
+  {
+   "route": "pages/voice-shop/voice-shop",
+   "version": "416",
+   "subpackage": null,
+   "entries": [
+    "配音配置区「更换」→ 找好声音（带返回）",
+    "底部 tab「声音」→ 声音商店（无返回）"
+   ],
+   "notes": [
+    "同一路由两种入口形态：分类 tab 与是否显示返回箭头不同，恢复工程必须按入口区分",
+    "找好声音分类：抖音最火/特色声音/最近使用/收藏/更多；声音商店分类：抖音最火/特色声音/会员限免/声咖会/更多",
+    "页内数据：共 1,120 个发音人 / 1,807 款声音风格（默认分类）；特色声音分类为 78 / 155"
+   ],
+   "stateCount": 2,
+   "states": [
+    "default",
+    "tab-sound"
+   ],
+   "maxElements": 551,
+   "maxCssRules": 2732,
+   "maxAssets": 110
+  }
+ ],
+ "h5": {
+  "note": "高阶版是 web-view 承载的 H5（m.moyin.com/#/article），由同源 H5 直采；不属于小程序路由表，也不在旧版 52 条清单内。",
+  "routes": [
+   {
+    "route": "#/article",
+    "kind": "h5",
+    "states": [
+     "default",
+     "emotion-picker",
+     "header-expanded",
+     "pitch-picker",
+     "speed-picker",
+     "text",
+     "voice-picker"
+    ],
+    "host": "m.moyin.com"
+   }
+  ]
+ },
+ "newOnly": [],
+ "oldOnly": [
+  {
+   "route": "pages/recharge-vip/recharge-vip",
+   "pkg": "main",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "pages/login/login",
+   "pkg": "main",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "pages/poster-pic/poster-pic",
+   "pkg": "main",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "pages/webview/webview",
+   "pkg": "main",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "pages/video-play/video-play",
+   "pkg": "main",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "pages/distribution/distribution",
+   "pkg": "main",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "pages/bind-phone/bind-phone",
+   "pkg": "main",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "pages/upkeep/upkeep",
+   "pkg": "main",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "pages/rebind/rebind",
+   "pkg": "main",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "pages/vip-payment-success/vip-payment-success",
+   "pkg": "main",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "pages/exchange-coupon/exchange-coupon",
+   "pkg": "main",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "pages/synthesis-ticket-pay/index",
+   "pkg": "main",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "tool-package/pages/watermark/watermark",
+   "pkg": "tool-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "tool-package/pages/imgs-view/index",
+   "pkg": "tool-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "tool-package/pages/bill-list/bill-list",
+   "pkg": "tool-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "tool-package/pages/order/index",
+   "pkg": "tool-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "tool-package/pages/invoicing/index",
+   "pkg": "tool-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/message/message",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/voice-make-money/voice-make-money",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/introduce/introduce",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/service/service",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/service-ios-pay/service-ios-pay",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/moyin-code/moyin-code",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/custom-poster/custom-poster",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/download/download",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/import-item-detail-new/import-item-detail-new",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/delete-account/delete-account",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/wallet/wallet",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/withdrawal-detail/withdrawal-detail",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/distribution-detail/distribution-detail",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/cdk-create/cdk-create",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/buy-word/buy-word",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/complain/complain",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/payment-success/payment-success",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/payment/payment",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "mine-package/pages/env-setting/env-setting",
+   "pkg": "mine-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "packageA/pages/service/service",
+   "pkg": "packageA",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "packageA/pages/associate-member-success/associate-member-success",
+   "pkg": "packageA",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "packageA/pages/associate-member/associate-member",
+   "pkg": "packageA",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "sameStyle-package/pages/compose-result/compose-result",
+   "pkg": "sameStyle-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "sameStyle-package/pages/composing/composing",
+   "pkg": "sameStyle-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "sameStyle-package/pages/cut-product-list/cut-product-list",
+   "pkg": "sameStyle-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "sameStyle-package/pages/open-by-share/open-by-share",
+   "pkg": "sameStyle-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "success-package/pages/compose-success/compose-success",
+   "pkg": "success-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  },
+  {
+   "route": "captcha-package/pages/placeholder/index",
+   "pkg": "captcha-package",
+   "status": "旧版存在，本轮未实测（不视为不存在）"
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "pages/audition-web/audition-web#default",
+  "page": "pages/audition-web/audition-web",
+  "state": "default",
+  "label": "高阶版（web-view 包装页）",
+  "route": "pages/audition-web/audition-web",
+  "frameId": "7AE14E63A417A72CB366B1916070D2B0",
+  "frameUrl": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+  "frameTitle": "Page-Frame",
+  "appVersion": "416",
+  "capturedAt": "2026-12-13T13:34:03.899Z",
+  "durationMs": 836,
+  "viewport": {
+    "iw": 414,
+    "ih": 717,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "scrollW": 414,
+    "scrollH": 717
+  },
+  "counts": {
+    "wxView": 0,
+    "wxImage": 0,
+    "elements": 18,
+    "visibleElements": 6,
+    "hiddenElements": 12,
+    "textNodesInTree": 13,
+    "cssSheets": 5,
+    "cssRules": 2180,
+    "fontFaces": 12,
+    "assets": 65,
+    "pseudos": 0
+  },
+  "otherFrames": [
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 282
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 282
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 281
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    }
+  ],
+  "screenshot": {
+    "file": "screenshot.png",
+    "bytes": 14399,
+    "sha256": "f816c3f835b1d7a91d86100a1a46de7548ee21b83d9b5b8d5a3568703d861e28",
+    "viewport": [
+      414,
+      717
+    ]
+  },
+  "shotFrameBodyIs": "pages/audition-web/audition-web",
+  "shotSource": "windows-gdi（真实画面）",
+  "visibleFrames": [
+    "pages/editor/editor",
+    "pages/editor/editor",
+    "pages/editor/editor",
+    "pages/audition-web/audition-web"
+  ],
+  "frameTargetBasis": "top-most（遮挡关系判定）",
+  "frameVerdictChain": [
+    {
+      "marked": true,
+      "level": 1,
+      "index": 3,
+      "frames": 7,
+      "bodyIs": "pages/audition-web/audition-web",
+      "src": "page-frame.html",
+      "rect": [
+        0,
+        64,
+        414,
+        717
+      ],
+      "votes": [
+        [
+          3,
+          5
+        ]
+      ],
+      "hostBodyIs": null
+    },
+    {
+      "marked": false,
+      "reason": "no-iframe",
+      "hostBodyIs": "pages/audition-web/audition-web"
+    }
+  ],
+  "topFrameUnknown": false,
+  "frameConsistent": true,
+  "note": "高阶版 tab 进入。该页为 web-view 包装页：业务 frame 内 wx-view=0，实际内容由 web-view 远程 H5 渲染，不属于 WXML 结构，不能按 WXML 源码处理。",
+  "provenances": {
+    "tree": "业务 frame 内 DOM 遍历（层级/全属性/文本/内联样式）",
+    "computed": "业务 frame getComputedStyle + getBoundingClientRect（运行时生效值，含 ::before/::after）",
+    "css": "业务 frame CSSOM cssRules.cssText（保留选择器、顺序、@media、@font-face、CSS 变量）",
+    "domSnapshot": "CDP DOMSnapshot（交叉校验）",
+    "screenshot": "Windows GDI 屏幕截取（真实画面）；CDP captureScreenshot 仅作回退并标注可能为旧帧"
+  }
+}

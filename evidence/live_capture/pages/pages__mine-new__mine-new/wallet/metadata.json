@@ -1,0 +1,155 @@
+{
+  "id": "pages/mine-new/mine-new#wallet",
+  "page": "pages/mine-new/mine-new",
+  "state": "wallet",
+  "label": "我的钱包",
+  "route": "mine-package/pages/wallet/wallet",
+  "frameId": "C698E89B3D1BBD687E1AC996C237361C",
+  "frameUrl": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+  "frameTitle": "Page-Frame",
+  "appVersion": "416",
+  "capturedAt": "2026-12-18T10:42:26.082Z",
+  "durationMs": 827,
+  "viewport": {
+    "iw": 414,
+    "ih": 717,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "scrollW": 414,
+    "scrollH": 1082
+  },
+  "counts": {
+    "wxView": 92,
+    "wxImage": 4,
+    "elements": 149,
+    "visibleElements": 134,
+    "hiddenElements": 15,
+    "textNodesInTree": 73,
+    "cssSheets": 6,
+    "cssRules": 2271,
+    "fontFaces": 12,
+    "assets": 69,
+    "pseudos": 0
+  },
+  "otherFrames": [
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/mine-new/mine-new",
+      "wxView": 73
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "mine-package/pages/wallet/wallet",
+      "wxView": 89
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    }
+  ],
+  "screenshot": {
+    "file": "screenshot.png",
+    "bytes": 152157,
+    "sha256": "f2fd0b7f5ec12c7850a5ba89cb0a33e0d04f4a72a62a351707c32ab398d83d21",
+    "viewport": [
+      414,
+      717
+    ]
+  },
+  "shotFrameBodyIs": "mine-package/pages/wallet/wallet",
+  "shotSource": "windows-gdi（真实画面）",
+  "visibleFrames": [
+    "pages/mine-new/mine-new"
+  ],
+  "frameTargetBasis": "top-most（遮挡关系判定）",
+  "frameVerdictChain": [
+    {
+      "marked": true,
+      "level": 1,
+      "index": 2,
+      "frames": 6,
+      "bodyIs": "mine-package/pages/wallet/wallet",
+      "src": "page-frame.html",
+      "rect": [
+        0,
+        64,
+        414,
+        717
+      ],
+      "votes": [
+        [
+          2,
+          5
+        ]
+      ],
+      "hostBodyIs": null
+    },
+    {
+      "marked": false,
+      "reason": "no-iframe",
+      "hostBodyIs": "mine-package/pages/wallet/wallet"
+    }
+  ],
+  "topFrameUnknown": false,
+  "frameConsistent": true,
+  "actions": [
+    {
+      "a": "tap",
+      "text": "我的钱包",
+      "ok": true,
+      "at": {
+        "x": 74,
+        "y": 610
+      },
+      "el": {
+        "x": 74,
+        "y": 610,
+        "w": 62,
+        "h": 24,
+        "tag": "wx-view",
+        "cls": "h5-div",
+        "sid": "_Oo"
+      },
+      "dispatch": {
+        "ok": true,
+        "mode": "all",
+        "events": [
+          "pointer",
+          "mouse",
+          "touch"
+        ],
+        "target": "wx-view",
+        "cls": "h5-div"
+      }
+    },
+    {
+      "a": "wait",
+      "ms": 1201,
+      "ok": true
+    }
+  ],
+  "provenances": {
+    "tree": "业务 frame 内 DOM 遍历（层级/全属性/文本/内联样式）",
+    "computed": "业务 frame getComputedStyle + getBoundingClientRect（运行时生效值，含 ::before/::after）",
+    "css": "业务 frame CSSOM cssRules.cssText（保留选择器、顺序、@media、@font-face、CSS 变量）",
+    "domSnapshot": "CDP DOMSnapshot（交叉校验）",
+    "screenshot": "Windows GDI 屏幕截取（真实画面）；CDP captureScreenshot 仅作回退并标注可能为旧帧"
+  }
+}

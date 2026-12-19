@@ -1,0 +1,60 @@
+<!-- V17 自建功能页：一键解析视频（原创设计 + 本地离线 Mock，不访问生产服务） -->
+<view class="v17-page" id="wmPage">
+  <view class="v17-card">
+    <view class="v17-label-row">
+      <view class="v17-label">视频 / 图集链接</view>
+      <view class="v17-help mn" data-eid="wm-help" bindtap="onHelp">使用帮助</view>
+    </view>
+    <textarea
+      class="v17-textarea mn" data-eid="wm-input"
+      value="{{url}}" bindinput="onInput" maxlength="900"
+      placeholder="请输入视频链接或图集链接（示例：https://example.com/v/1）"
+      auto-height="{{false}}"></textarea>
+    <view class="v17-row">
+      <view class="v17-btn ghost mn" data-eid="wm-paste" bindtap="onPaste">粘贴</view>
+      <view class="v17-btn ghost mn" data-eid="wm-clear" bindtap="onClear">清空</view>
+      <view class="v17-btn primary mn" data-eid="wm-parse" bindtap="onParse">{{busy ? '解析中…' : '开始解析'}}</view>
+    </view>
+    <view wx:if="{{notice}}" class="v17-notice mn" data-eid="wm-notice">{{notice}}</view>
+    <view class="v17-tip">数据不做存储；本地离线重建仅演示解析流程，不提供真实下载。</view>
+  </view>
+
+  <view wx:if="{{busy}}" class="v17-state mn" data-eid="wm-loading">
+    <view class="v17-spinner"></view>
+    <text>正在解析链接内容…</text>
+  </view>
+
+  <view wx:if="{{error}}" class="v17-state err mn" data-eid="wm-error">
+    <text class="v17-errmsg">{{error}}</text>
+    <view class="v17-btn ghost small" bindtap="onParse">重试</view>
+  </view>
+
+  <view wx:if="{{result}}" class="v17-card v17-result mn" data-eid="wm-result">
+    <view class="v17-result-top">
+      <view class="v17-result-title mn" data-eid="wm-result-title">{{result.title}}</view>
+      <view class="v17-result-meta">{{result.platform}} · {{result.durationSec}} 秒 · {{result.author}}</view>
+    </view>
+    <view class="v17-formats">
+      <view wx:for="{{result.formats}}" wx:key="id" class="v17-format" data-id="{{item.id}}" bindtap="onPickFormat">
+        <view class="v17-format-name">{{item.label}}</view>
+        <view class="v17-format-size">{{item.sizeText}}</view>
+      </view>
+    </view>
+    <view class="v17-excerpt">{{result.text}}</view>
+    <view class="v17-row">
+      <view class="v17-btn ghost mn" data-eid="wm-again" bindtap="onClear">解析其他视频</view>
+      <view class="v17-btn primary mn" data-eid="wm-save" bindtap="onSave">保存到本地（演示）</view>
+    </view>
+  </view>
+
+  <view wx:if="{{helpVisible}}" class="v17-mask" bindtap="onCloseHelp">
+    <view class="v17-sheet" catchtap="noop">
+      <view class="v17-sheet-title">如何复制正确的链接</view>
+      <view class="v17-sheet-line">1、点击视频右下角分享</view>
+      <view class="v17-sheet-line">2、点击复制链接</view>
+      <view class="v17-sheet-line">3、返回本页粘贴并开始解析</view>
+      <view class="v17-sheet-line sub">抖音如下，其他平台类似（离线 Mock 演示）</view>
+      <view class="v17-btn primary" bindtap="onCloseHelp">知道了</view>
+    </view>
+  </view>
+</view>

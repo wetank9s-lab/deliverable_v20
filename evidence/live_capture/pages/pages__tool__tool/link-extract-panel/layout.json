@@ -1,0 +1,229 @@
+{
+  "capturedAt": "2026-12-18T10:40:14.984Z",
+  "viewport": {
+    "iw": 414,
+    "ih": 717,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "scrollW": 414,
+    "scrollH": 717
+  },
+  "bodyRect": {
+    "x": 0,
+    "y": 0,
+    "w": 414,
+    "h": 716
+  },
+  "nodes": [
+    {
+      "i": 0,
+      "tag": "html",
+      "cls": null,
+      "sid": null,
+      "hidden": false,
+      "x": 0,
+      "y": 0,
+      "w": 414,
+      "h": 717
+    },
+    {
+      "i": 1,
+      "tag": "head",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 2,
+      "tag": "style",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 3,
+      "tag": "style",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 4,
+      "tag": "meta",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 5,
+      "tag": "title",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 6,
+      "tag": "meta",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 7,
+      "tag": "meta",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 8,
+      "tag": "style",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 9,
+      "tag": "style",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 10,
+      "tag": "style",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 11,
+      "tag": "body",
+      "cls": null,
+      "sid": null,
+      "hidden": false,
+      "x": 0,
+      "y": 0,
+      "w": 414,
+      "h": 716
+    },
+    {
+      "i": 12,
+      "tag": "wx-view",
+      "cls": "container",
+      "sid": "_QS",
+      "hidden": false,
+      "x": 0,
+      "y": 0,
+      "w": 414,
+      "h": 0
+    },
+    {
+      "i": 13,
+      "tag": "wx-web-view",
+      "cls": null,
+      "sid": "_QT",
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 14,
+      "tag": "div",
+      "cls": null,
+      "sid": null,
+      "hidden": false,
+      "x": 0,
+      "y": 0,
+      "w": 414,
+      "h": 0
+    },
+    {
+      "i": 15,
+      "tag": "virtual",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 16,
+      "tag": "div",
+      "cls": "web_view_wrapper",
+      "sid": null,
+      "hidden": false,
+      "x": 0,
+      "y": 0,
+      "w": 414,
+      "h": 717
+    },
+    {
+      "i": 17,
+      "tag": "webview",
+      "cls": "web_view",
+      "sid": null,
+      "hidden": false,
+      "x": 0,
+      "y": 0,
+      "w": 414,
+      "h": 717
+    },
+    {
+      "i": 18,
+      "tag": "div",
+      "cls": "process_bar",
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    }
+  ]
+}

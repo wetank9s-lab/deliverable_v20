@@ -1,0 +1,120 @@
+{
+ "version": 1,
+ "done": [
+  "mine-package/pages/account/account#default",
+  "mine-package/pages/works/works#default",
+  "pages/audition-web/audition-web#default",
+  "pages/editor/editor#default",
+  "pages/editor/editor#keyboard-collapsed",
+  "pages/editor/editor#multi-pronunciation",
+  "pages/editor/editor#pause-panel",
+  "pages/editor/editor#text-input",
+  "pages/editor/editor#voice-settings",
+  "pages/mine-new/mine-new#cdk-exchange",
+  "pages/mine-new/mine-new#default",
+  "pages/mine-new/mine-new#records",
+  "pages/mine-new/mine-new#scrolled",
+  "pages/mine-new/mine-new#vip-center",
+  "pages/mine-new/mine-new#vip-service",
+  "pages/mine-new/mine-new#wallet",
+  "pages/tool/tool#default",
+  "pages/tool/tool#file-extract-panel",
+  "pages/tool/tool#history-extract",
+  "pages/tool/tool#link-extract-panel",
+  "pages/tool/tool#onekey-parse",
+  "pages/tool/tool#scrolled",
+  "pages/voice-shop/voice-shop#default",
+  "pages/voice-shop/voice-shop#search-empty",
+  "pages/voice-shop/voice-shop#search-focus",
+  "pages/voice-shop/voice-shop#tab-sound",
+  "pages/voice-shop/voice-shop#voice-detail",
+  "h5:article#default",
+  "h5:article#emotion-picker",
+  "h5:article#header-expanded",
+  "h5:article#pitch-picker",
+  "h5:article#speed-picker",
+  "h5:article#text",
+  "h5:article#voice-picker"
+ ],
+ "failed": [],
+ "updatedAt": "2026-12-18T10:54:16.876Z",
+ "captured": {
+  "mine-package/pages/account/account": {
+   "page": "mine-package/pages/account/account",
+   "states": [
+    "default"
+   ],
+   "appVersion": "416"
+  },
+  "mine-package/pages/works/works": {
+   "page": "mine-package/pages/works/works",
+   "states": [
+    "default"
+   ],
+   "appVersion": "416"
+  },
+  "pages/audition-web/audition-web": {
+   "page": "pages/audition-web/audition-web",
+   "states": [
+    "default"
+   ],
+   "appVersion": "416"
+  },
+  "pages/editor/editor": {
+   "page": "pages/editor/editor",
+   "states": [
+    "default",
+    "keyboard-collapsed",
+    "multi-pronunciation",
+    "pause-panel",
+    "text-input",
+    "voice-settings"
+   ],
+   "appVersion": "416"
+  },
+  "pages/mine-new/mine-new": {
+   "page": "pages/mine-new/mine-new",
+   "states": [
+    "cdk-exchange",
+    "default",
+    "records",
+    "scrolled",
+    "vip-center",
+    "vip-service",
+    "wallet"
+   ],
+   "appVersion": "416"
+  },
+  "pages/tool/tool": {
+   "page": "pages/tool/tool",
+   "states": [
+    "default",
+    "file-extract-panel",
+    "history-extract",
+    "link-extract-panel",
+    "onekey-parse",
+    "scrolled"
+   ],
+   "appVersion": "416"
+  },
+  "pages/voice-shop/voice-shop": {
+   "page": "pages/voice-shop/voice-shop",
+   "states": [
+    "default",
+    "search-empty",
+    "search-focus",
+    "tab-sound",
+    "voice-detail"
+   ],
+   "appVersion": "416"
+  }
+ },
+ "summary": {
+  "pages": 7,
+  "states": 27,
+  "withAllFiles": 27,
+  "h5Pages": 1,
+  "h5States": 7,
+  "problems": 0
+ }
+}

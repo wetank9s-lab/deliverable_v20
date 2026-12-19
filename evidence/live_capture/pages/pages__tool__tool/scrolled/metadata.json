@@ -1,0 +1,127 @@
+{
+  "id": "pages/tool/tool#scrolled",
+  "page": "pages/tool/tool",
+  "state": "scrolled",
+  "label": "工具页滚动到底",
+  "route": "pages/tool/tool",
+  "frameId": "6FFD194F0035C265E244800245D2842A",
+  "frameUrl": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+  "frameTitle": "Page-Frame",
+  "appVersion": "416",
+  "capturedAt": "2026-12-18T10:47:14.966Z",
+  "durationMs": 793,
+  "viewport": {
+    "iw": 414,
+    "ih": 781,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "scrollW": 414,
+    "scrollH": 781
+  },
+  "counts": {
+    "wxView": 57,
+    "wxImage": 18,
+    "elements": 136,
+    "visibleElements": 95,
+    "hiddenElements": 41,
+    "textNodesInTree": 31,
+    "cssSheets": 6,
+    "cssRules": 2240,
+    "fontFaces": 12,
+    "assets": 79,
+    "pseudos": 0
+  },
+  "otherFrames": [
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 281
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    }
+  ],
+  "screenshot": {
+    "file": "screenshot.png",
+    "bytes": 135241,
+    "sha256": "d7138e708131d68bf59e058a6f8b49ab6c5796d2a7a978089b7854e498b7c856",
+    "viewport": [
+      414,
+      781
+    ]
+  },
+  "shotFrameBodyIs": "pages/tool/tool",
+  "shotSource": "windows-gdi（真实画面）",
+  "visibleFrames": [
+    "pages/editor/editor",
+    "pages/tool/tool"
+  ],
+  "frameTargetBasis": "top-most（遮挡关系判定）",
+  "frameVerdictChain": [
+    {
+      "marked": true,
+      "level": 1,
+      "index": 1,
+      "frames": 5,
+      "bodyIs": "pages/tool/tool",
+      "src": "page-frame.html",
+      "rect": [
+        0,
+        0,
+        414,
+        781
+      ],
+      "votes": [
+        [
+          1,
+          6
+        ]
+      ],
+      "hostBodyIs": null
+    },
+    {
+      "marked": false,
+      "reason": "no-iframe",
+      "hostBodyIs": "pages/tool/tool"
+    }
+  ],
+  "topFrameUnknown": false,
+  "frameConsistent": true,
+  "actions": [
+    {
+      "a": "scroll",
+      "dy": 700,
+      "ok": true
+    },
+    {
+      "a": "wait",
+      "ms": 907,
+      "ok": true
+    }
+  ],
+  "provenances": {
+    "tree": "业务 frame 内 DOM 遍历（层级/全属性/文本/内联样式）",
+    "computed": "业务 frame getComputedStyle + getBoundingClientRect（运行时生效值，含 ::before/::after）",
+    "css": "业务 frame CSSOM cssRules.cssText（保留选择器、顺序、@media、@font-face、CSS 变量）",
+    "domSnapshot": "CDP DOMSnapshot（交叉校验）",
+    "screenshot": "Windows GDI 屏幕截取（真实画面）；CDP captureScreenshot 仅作回退并标注可能为旧帧"
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "key": "GET /moyin-page-module/v1/banner/bannerListByParam",
+ "fixture": {
+  "code": 200,
+  "message": "OK",
+  "data": [
+   {
+    "id": 104691,
+    "title": "双 11 收官，会员福利接着送！",
+    "image": "https://tc-nj-backend-pub-cdn.mobvoi.com/a566802987ac4530bf59ef7789da8da5.png",
+    "path": "/pages/poster-pic/poster-pic?posterParams=%7B%22buttonName%22%3A%22%22%2C%22from%22%3A%22active%22%2C%22poster%22%3A%22https%3A%2F%2Ftc-nj-backend-pub-cdn.mobvoi.com%2F71e2aae7163c49c5ad0cfb3261d0f21f.png%22%2C%22clickUrl%22%3A%22https%3A%2F%2Fmp.weixin.qq.com%2Fs%2F3zsWLrQ_3oMa7DYjbURsJg%22%7D",
+    "poster": null,
+    "color": null,
+    "sequence": 1,
+    "startTime": "2026-11-30T16:00:00.000+00:00",
+    "endTime": "2026-12-20T15:59:59.000+00:00",
+    "status": "1",
+    "type": 0,
+    "buttonName": null,
+    "clickUrl": null,
+    "longUrl": null,
+    "jumpType": "mini",
+    "version": 131,
+    "createTime": "2026-12-01T09:13:45.000+00:00",
+    "updateTime": "2026-12-01T09:13:50.000+00:00",
+    "seat": 0,
+    "btnUrl": null
+   }
+  ]
+ }
+}

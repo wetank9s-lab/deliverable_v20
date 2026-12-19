@@ -1,0 +1,75 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-18T10:54:03.531Z",
+  "routes": [
+    {
+      "route": "pages/voice-shop/voice-shop",
+      "page": "pages/voice-shop/voice-shop",
+      "version": "416",
+      "firstSeenAt": "2026-12-18T10:50:48.857Z",
+      "source": "capture",
+      "lastSeenAt": "2026-12-18T10:50:49.682Z"
+    },
+    {
+      "route": "pages/tool/tool",
+      "page": "pages/tool/tool",
+      "version": "416",
+      "firstSeenAt": "2026-12-18T10:47:48.607Z",
+      "source": "capture",
+      "lastSeenAt": "2026-12-18T10:47:49.357Z"
+    },
+    {
+      "route": "pages/mine-new/mine-new",
+      "page": "pages/mine-new/mine-new",
+      "version": "416",
+      "firstSeenAt": "2026-12-18T10:53:40.073Z",
+      "source": "capture",
+      "lastSeenAt": "2026-12-18T10:53:40.922Z"
+    },
+    {
+      "route": "pages/webview/webview",
+      "page": "pages/tool/tool",
+      "version": "416",
+      "firstSeenAt": "2026-12-18T10:46:54.778Z",
+      "source": "capture",
+      "lastSeenAt": "2026-12-18T10:46:55.519Z"
+    },
+    {
+      "route": "mine-package/pages/wallet/wallet",
+      "page": "pages/mine-new/mine-new",
+      "version": "416",
+      "firstSeenAt": "2026-12-18T10:42:33.430Z",
+      "source": "capture",
+      "lastSeenAt": "2026-12-18T10:42:34.214Z"
+    },
+    {
+      "route": "pages/recharge-vip/recharge-vip",
+      "page": "pages/mine-new/mine-new",
+      "version": "416",
+      "firstSeenAt": "2026-12-18T10:54:02.415Z",
+      "source": "capture",
+      "lastSeenAt": "2026-12-18T10:54:03.531Z"
+    },
+    {
+      "route": "tool-package/pages/watermark/watermark",
+      "page": "pages/tool/tool",
+      "version": "416",
+      "firstSeenAt": "2026-12-18T10:49:38.896Z",
+      "source": "capture"
+    },
+    {
+      "route": "tool-package/pages/order/index",
+      "page": "pages/mine-new/mine-new",
+      "version": "416",
+      "firstSeenAt": "2026-12-18T10:51:28.890Z",
+      "source": "capture"
+    },
+    {
+      "route": "mine-package/pages/account/account",
+      "page": "pages/mine-new/mine-new",
+      "version": "416",
+      "firstSeenAt": "2026-12-18T10:53:04.510Z",
+      "source": "capture"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+ "pages": [
+  "pages/editor/editor"
+ ],
+ "subpackages": [
+  {
+   "root": "pkg-tool",
+   "pages": [
+    "tool/tool",
+    "watermark/watermark",
+    "extract/extract"
+   ]
+  },
+  {
+   "root": "pkg-shop",
+   "pages": [
+    "voice-shop/voice-shop"
+   ]
+  },
+  {
+   "root": "pkg-shop-store",
+   "pages": [
+    "voice-shop-store/voice-shop-store"
+   ]
+  },
+  {
+   "root": "pkg-mine",
+   "pages": [
+    "mine-new/mine-new",
+    "wallet/wallet",
+    "recharge-vip/recharge-vip",
+    "order/order"
+   ]
+  },
+  {
+   "root": "pkg-works",
+   "pages": [
+    "works/works"
+   ]
+  },
+  {
+   "root": "pkg-account",
+   "pages": [
+    "account/account"
+   ]
+  },
+  {
+   "root": "pkg-audition",
+   "pages": [
+    "audition-web/audition-web",
+    "integrated/integrated"
+   ]
+  }
+ ],
+ "window": {
+  "navigationStyle": "custom",
+  "backgroundColor": "#f6f6fa",
+  "backgroundTextStyle": "dark"
+ },
+ "sitemapLocation": "sitemap.json"
+}

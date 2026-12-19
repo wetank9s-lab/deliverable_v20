@@ -1,0 +1,8 @@
+{
+ "key": "POST /moyin-account/api/ga4/report",
+ "fixture": {
+  "data": "ok",
+  "code": 200,
+  "message": "OK"
+ }
+}

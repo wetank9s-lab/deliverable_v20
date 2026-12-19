@@ -1,0 +1,6452 @@
+{
+ "startedAt": "2026-12-18T13:10:17.535Z",
+ "tool": "微信开发者工具（本机安装）+ 官方自动化协议",
+ "appid": "wx6b79d2581cd08d33",
+ "note": "自建测试 AppID 本地编译 + 模拟器渲染；未上传/未真机预览/未使用目标 AppID",
+ "simulator": {
+  "SDKVersion": "3.18.2",
+  "brand": "devtools",
+  "model": "iPhone 12/13 (Pro)",
+  "windowWidth": 390,
+  "windowHeight": 844,
+  "pixelRatio": 3,
+  "safeArea": {
+   "top": 47,
+   "left": 0,
+   "right": 390,
+   "bottom": 810,
+   "width": 390,
+   "height": 763
+  }
+ },
+ "hashPolicy": "截图 PNG 字节 SHA-256；同页不同状态若哈希相同且预期有视觉差异 → needsReview，不通过",
+ "pages": {
+  "editor": {
+   "route": "pages/editor/editor",
+   "realPath": "pages/editor/editor",
+   "id": "editor",
+   "states": {
+    "default": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(via ?state=)",
+     "screenshot": "verification/shots/native_editor__default.png",
+     "sha256": "cf48302071902eb14e9f46c61e0f12e42f1331344a39b18f047c78394de6c6f4",
+     "pngBytes": 45440,
+     "pixelHash": {
+      "rgbaSha256": "e603c70ebb52ee0c55a8db2849b3d739bc0f7947d89125b21845f3cb847efb5f",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pages/editor/editor",
+       "want": "pages/editor/editor"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "default",
+       "want": "default"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 13,
+       "nodeCount": 340
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 340,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "",
+       "count": 0
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 460
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {}
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {},
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 5,
+     "realInteraction": null,
+     "measuredNodes": 340,
+     "expectNodes": 340,
+     "matched": 340,
+     "exact": 274,
+     "near": 0,
+     "far": 66,
+     "missing": 0,
+     "coverageRate": 100,
+     "within3pxRateScaled": 80.6,
+     "worst": [
+      {
+       "eid": "n0",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        781
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 781
+      },
+      {
+       "eid": "n1",
+       "expectScaled": [
+        0,
+        0,
+        414.5,
+        64
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 414.49
+      },
+      {
+       "eid": "n2",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        64
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n3",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        64
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n4",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        20
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n5",
+       "expectScaled": [
+        12.2,
+        20,
+        390,
+        44
+       ],
+       "native": [
+        13,
+        20,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n6",
+       "expectScaled": [
+        12.2,
+        20,
+        174.3,
+        43
+       ],
+       "native": [
+        13,
+        20,
+        null,
+        null
+       ],
+       "dev": 174.28
+      },
+      {
+       "eid": "n7",
+       "expectScaled": [
+        15.1,
+        23,
+        82.9,
+        37
+       ],
+       "native": [
+        16,
+        23,
+        null,
+        null
+       ],
+       "dev": 82.9
+      },
+      {
+       "eid": "n8",
+       "expectScaled": [
+        100.8,
+        23,
+        82.9,
+        37
+       ],
+       "native": [
+        107,
+        23,
+        null,
+        null
+       ],
+       "dev": 82.9
+      },
+      {
+       "eid": "n9",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        448
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 448
+      },
+      {
+       "eid": "n12",
+       "expectScaled": [
+        12.2,
+        76,
+        365.5,
+        666
+       ],
+       "native": [
+        13,
+        76,
+        null,
+        null
+       ],
+       "dev": 666
+      },
+      {
+       "eid": "n13",
+       "expectScaled": [
+        12.2,
+        76,
+        364.6,
+        441
+       ],
+       "native": [
+        13,
+        76,
+        null,
+        null
+       ],
+       "dev": 441
+      },
+      {
+       "eid": "n14",
+       "expectScaled": [
+        28.3,
+        93,
+        331.6,
+        361
+       ],
+       "native": [
+        30,
+        93,
+        null,
+        null
+       ],
+       "dev": 361
+      },
+      {
+       "eid": "n21",
+       "expectScaled": [
+        28.3,
+        469,
+        331.6,
+        35
+       ],
+       "native": [
+        30,
+        469,
+        null,
+        null
+       ],
+       "dev": 331.59
+      }
+     ]
+    },
+    "keyboard-collapsed": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(via ?state=)",
+     "screenshot": "verification/shots/native_editor__keyboard-collapsed.png",
+     "sha256": "dbf56becfb76883f21986c7b8bca717661403a7ca5349f1a6d95999f447a6b19",
+     "pngBytes": 49369,
+     "pixelHash": {
+      "rgbaSha256": "60c1f4e15c2a92eccadf34cc52d633963cb5092f83a7a5cf0097f429ade48196",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pages/editor/editor",
+       "want": "pages/editor/editor"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "keyboard-collapsed",
+       "want": "keyboard-collapsed"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 13,
+       "nodeCount": 342
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 342,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "今天天气不错，我们一起去公园散步吧。",
+       "count": 18
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 447
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {}
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {},
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 3,
+     "realInteraction": null,
+     "measuredNodes": 342,
+     "expectNodes": 340,
+     "matched": 340,
+     "exact": 274,
+     "near": 0,
+     "far": 66,
+     "missing": 0,
+     "coverageRate": 100,
+     "within3pxRateScaled": 80.6,
+     "worst": [
+      {
+       "eid": "n0",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        781
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 781
+      },
+      {
+       "eid": "n1",
+       "expectScaled": [
+        0,
+        0,
+        414.5,
+        64
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 414.49
+      },
+      {
+       "eid": "n2",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        64
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n3",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        64
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n4",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        20
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n5",
+       "expectScaled": [
+        12.2,
+        20,
+        390,
+        44
+       ],
+       "native": [
+        13,
+        20,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n6",
+       "expectScaled": [
+        12.2,
+        20,
+        174.3,
+        43
+       ],
+       "native": [
+        13,
+        20,
+        null,
+        null
+       ],
+       "dev": 174.28
+      },
+      {
+       "eid": "n7",
+       "expectScaled": [
+        15.1,
+        23,
+        82.9,
+        37
+       ],
+       "native": [
+        16,
+        23,
+        null,
+        null
+       ],
+       "dev": 82.9
+      },
+      {
+       "eid": "n8",
+       "expectScaled": [
+        100.8,
+        23,
+        82.9,
+        37
+       ],
+       "native": [
+        107,
+        23,
+        null,
+        null
+       ],
+       "dev": 82.9
+      },
+      {
+       "eid": "n9",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        448
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 448
+      },
+      {
+       "eid": "n12",
+       "expectScaled": [
+        12.2,
+        76,
+        365.5,
+        666
+       ],
+       "native": [
+        13,
+        76,
+        null,
+        null
+       ],
+       "dev": 666
+      },
+      {
+       "eid": "n13",
+       "expectScaled": [
+        12.2,
+        76,
+        364.6,
+        441
+       ],
+       "native": [
+        13,
+        76,
+        null,
+        null
+       ],
+       "dev": 441
+      },
+      {
+       "eid": "n14",
+       "expectScaled": [
+        28.3,
+        93,
+        331.6,
+        361
+       ],
+       "native": [
+        30,
+        93,
+        null,
+        null
+       ],
+       "dev": 361
+      },
+      {
+       "eid": "n21",
+       "expectScaled": [
+        28.3,
+        469,
+        331.6,
+        35
+       ],
+       "native": [
+        30,
+        469,
+        null,
+        null
+       ],
+       "dev": 331.59
+      }
+     ]
+    },
+    "multi-pronunciation": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(via ?state=)",
+     "screenshot": "verification/shots/native_editor__multi-pronunciation.png",
+     "sha256": "788ab1060fe2bbeae99b9ad1567e80dcd705dfbdef9093d2a179dbb6d150599b",
+     "pngBytes": 36428,
+     "pixelHash": {
+      "rgbaSha256": "9a0ecc40c9b1ad9569705c90439bf05be49f0f42b6321445e2a5cfce63e2fd16",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pages/editor/editor",
+       "want": "pages/editor/editor"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "multi-pronunciation",
+       "want": "multi-pronunciation"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 13,
+       "nodeCount": 342
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 342,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "今天天气不错，我们一起去公园散步吧。",
+       "count": 18
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 456
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {}
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {},
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 4,
+     "realInteraction": null,
+     "measuredNodes": 342,
+     "expectNodes": 340,
+     "matched": 340,
+     "exact": 259,
+     "near": 0,
+     "far": 81,
+     "missing": 0,
+     "coverageRate": 100,
+     "within3pxRateScaled": 76.2,
+     "worst": [
+      {
+       "eid": "n0",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        781
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 781
+      },
+      {
+       "eid": "n1",
+       "expectScaled": [
+        0,
+        0,
+        414.5,
+        64
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 414.49
+      },
+      {
+       "eid": "n2",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        64
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n3",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        64
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n4",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        20
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n5",
+       "expectScaled": [
+        12.2,
+        20,
+        390,
+        44
+       ],
+       "native": [
+        13,
+        20,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n6",
+       "expectScaled": [
+        12.2,
+        20,
+        174.3,
+        43
+       ],
+       "native": [
+        13,
+        20,
+        null,
+        null
+       ],
+       "dev": 174.28
+      },
+      {
+       "eid": "n7",
+       "expectScaled": [
+        15.1,
+        23,
+        82.9,
+        37
+       ],
+       "native": [
+        16,
+        23,
+        null,
+        null
+       ],
+       "dev": 82.9
+      },
+      {
+       "eid": "n8",
+       "expectScaled": [
+        100.8,
+        23,
+        82.9,
+        37
+       ],
+       "native": [
+        107,
+        23,
+        null,
+        null
+       ],
+       "dev": 82.9
+      },
+      {
+       "eid": "n9",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        448
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 448
+      },
+      {
+       "eid": "n12",
+       "expectScaled": [
+        12.2,
+        76,
+        365.5,
+        666
+       ],
+       "native": [
+        13,
+        76,
+        null,
+        null
+       ],
+       "dev": 666
+      },
+      {
+       "eid": "n13",
+       "expectScaled": [
+        12.2,
+        76,
+        364.6,
+        441
+       ],
+       "native": [
+        13,
+        76,
+        null,
+        null
+       ],
+       "dev": 441
+      },
+      {
+       "eid": "n14",
+       "expectScaled": [
+        28.3,
+        93,
+        331.6,
+        361
+       ],
+       "native": [
+        30,
+        93,
+        null,
+        null
+       ],
+       "dev": 361
+      },
+      {
+       "eid": "n21",
+       "expectScaled": [
+        28.3,
+        469,
+        331.6,
+        35
+       ],
+       "native": [
+        30,
+        469,
+        null,
+        null
+       ],
+       "dev": 331.59
+      }
+     ]
+    },
+    "pause-panel": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(via ?state=)",
+     "screenshot": "verification/shots/native_editor__pause-panel.png",
+     "sha256": "76bc9fcf46085070f1aa4ec0196de0f625ed97c40a6a3239f8793a0b79600287",
+     "pngBytes": 37753,
+     "pixelHash": {
+      "rgbaSha256": "545e143bbb4005248c8082349630d6115b389cd2c900c8ff4e7e4d5e8acc0bc5",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pages/editor/editor",
+       "want": "pages/editor/editor"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "pause-panel",
+       "want": "pause-panel"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 13,
+       "nodeCount": 342
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 342,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "今天天气不错，我们一起去公园散步吧。",
+       "count": 18
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 445
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {}
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {},
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 4,
+     "realInteraction": null,
+     "measuredNodes": 342,
+     "expectNodes": 340,
+     "matched": 340,
+     "exact": 253,
+     "near": 0,
+     "far": 87,
+     "missing": 0,
+     "coverageRate": 100,
+     "within3pxRateScaled": 74.4,
+     "worst": [
+      {
+       "eid": "n0",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        781
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 781
+      },
+      {
+       "eid": "n1",
+       "expectScaled": [
+        0,
+        0,
+        414.5,
+        64
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 414.49
+      },
+      {
+       "eid": "n2",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        64
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n3",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        64
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n4",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        20
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n5",
+       "expectScaled": [
+        12.2,
+        20,
+        390,
+        44
+       ],
+       "native": [
+        13,
+        20,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n6",
+       "expectScaled": [
+        12.2,
+        20,
+        174.3,
+        43
+       ],
+       "native": [
+        13,
+        20,
+        null,
+        null
+       ],
+       "dev": 174.28
+      },
+      {
+       "eid": "n7",
+       "expectScaled": [
+        15.1,
+        23,
+        82.9,
+        37
+       ],
+       "native": [
+        16,
+        23,
+        null,
+        null
+       ],
+       "dev": 82.9
+      },
+      {
+       "eid": "n8",
+       "expectScaled": [
+        100.8,
+        23,
+        82.9,
+        37
+       ],
+       "native": [
+        107,
+        23,
+        null,
+        null
+       ],
+       "dev": 82.9
+      },
+      {
+       "eid": "n9",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        448
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 448
+      },
+      {
+       "eid": "n12",
+       "expectScaled": [
+        12.2,
+        76,
+        365.5,
+        666
+       ],
+       "native": [
+        13,
+        76,
+        null,
+        null
+       ],
+       "dev": 666
+      },
+      {
+       "eid": "n13",
+       "expectScaled": [
+        12.2,
+        76,
+        364.6,
+        441
+       ],
+       "native": [
+        13,
+        76,
+        null,
+        null
+       ],
+       "dev": 441
+      },
+      {
+       "eid": "n14",
+       "expectScaled": [
+        28.3,
+        93,
+        331.6,
+        361
+       ],
+       "native": [
+        30,
+        93,
+        null,
+        null
+       ],
+       "dev": 361
+      },
+      {
+       "eid": "n21",
+       "expectScaled": [
+        28.3,
+        469,
+        331.6,
+        35
+       ],
+       "native": [
+        30,
+        469,
+        null,
+        null
+       ],
+       "dev": 331.59
+      }
+     ]
+    },
+    "text-input": {
+     "compiled": true,
+     "trigger": "real_interaction:onInput",
+     "screenshot": "verification/shots/native_editor__text-input.png",
+     "sha256": "4b54cc3b3f6920c69be38204b568e9b304de586895af34407447825c62a1c704",
+     "pngBytes": 48131,
+     "pixelHash": {
+      "rgbaSha256": "a6142cac4be504f7b754f227af7315fd2cddf32c13abeca9e4fee362dc3ce553",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pages/editor/editor",
+       "want": "pages/editor/editor"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "text-input",
+       "want": "text-input"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 13,
+       "nodeCount": 342
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 342,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "今天天气不错，我们一起去公园散步吧。",
+       "count": 18
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 457
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {}
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {},
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 3,
+     "realInteraction": {
+      "value": "今天天气不错，我们一起去公园散步吧。",
+      "text": "今天天气不错，我们一起去公园散步吧。",
+      "count": 18
+     },
+     "measuredNodes": 342,
+     "expectNodes": 340,
+     "matched": 340,
+     "exact": 273,
+     "near": 0,
+     "far": 67,
+     "missing": 0,
+     "coverageRate": 100,
+     "within3pxRateScaled": 80.3,
+     "worst": [
+      {
+       "eid": "n0",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        781
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 781
+      },
+      {
+       "eid": "n1",
+       "expectScaled": [
+        0,
+        0,
+        414.5,
+        64
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 414.49
+      },
+      {
+       "eid": "n2",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        64
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n3",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        64
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n4",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        20
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n5",
+       "expectScaled": [
+        12.2,
+        20,
+        390,
+        44
+       ],
+       "native": [
+        13,
+        20,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n6",
+       "expectScaled": [
+        12.2,
+        20,
+        174.3,
+        43
+       ],
+       "native": [
+        13,
+        20,
+        null,
+        null
+       ],
+       "dev": 174.28
+      },
+      {
+       "eid": "n7",
+       "expectScaled": [
+        15.1,
+        23,
+        82.9,
+        37
+       ],
+       "native": [
+        16,
+        23,
+        null,
+        null
+       ],
+       "dev": 82.9
+      },
+      {
+       "eid": "n8",
+       "expectScaled": [
+        100.8,
+        23,
+        82.9,
+        37
+       ],
+       "native": [
+        107,
+        23,
+        null,
+        null
+       ],
+       "dev": 82.9
+      },
+      {
+       "eid": "n9",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        448
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 448
+      },
+      {
+       "eid": "n12",
+       "expectScaled": [
+        12.2,
+        76,
+        365.5,
+        666
+       ],
+       "native": [
+        13,
+        76,
+        null,
+        null
+       ],
+       "dev": 666
+      },
+      {
+       "eid": "n13",
+       "expectScaled": [
+        12.2,
+        76,
+        364.6,
+        441
+       ],
+       "native": [
+        13,
+        76,
+        null,
+        null
+       ],
+       "dev": 441
+      },
+      {
+       "eid": "n14",
+       "expectScaled": [
+        28.3,
+        93,
+        331.6,
+        361
+       ],
+       "native": [
+        30,
+        93,
+        null,
+        null
+       ],
+       "dev": 361
+      },
+      {
+       "eid": "n21",
+       "expectScaled": [
+        28.3,
+        469,
+        331.6,
+        35
+       ],
+       "native": [
+        30,
+        469,
+        null,
+        null
+       ],
+       "dev": 331.59
+      }
+     ]
+    },
+    "voice-settings": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(via ?state=)",
+     "screenshot": "verification/shots/native_editor__voice-settings.png",
+     "sha256": "712a4498bd2bf529868df95fbe743e60f06e9ed0a6a9f03a8a4cbb43ce6e8ad4",
+     "pngBytes": 46718,
+     "pixelHash": {
+      "rgbaSha256": "dcb575b269aabe7667af66ccc1fd590152144035b33d1b8dcdc13faae4644d62",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pages/editor/editor",
+       "want": "pages/editor/editor"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "voice-settings",
+       "want": "voice-settings"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 13,
+       "nodeCount": 342
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 342,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "今天天气不错，我们一起去公园散步吧。",
+       "count": 18
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 446
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {}
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {},
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 3,
+     "realInteraction": null,
+     "measuredNodes": 342,
+     "expectNodes": 340,
+     "matched": 340,
+     "exact": 207,
+     "near": 0,
+     "far": 133,
+     "missing": 0,
+     "coverageRate": 100,
+     "within3pxRateScaled": 60.9,
+     "worst": [
+      {
+       "eid": "n0",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        781
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 781
+      },
+      {
+       "eid": "n1",
+       "expectScaled": [
+        0,
+        0,
+        414.5,
+        64
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 414.49
+      },
+      {
+       "eid": "n2",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        64
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n3",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        64
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n4",
+       "expectScaled": [
+        12.2,
+        0,
+        390,
+        20
+       ],
+       "native": [
+        13,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n5",
+       "expectScaled": [
+        12.2,
+        20,
+        390,
+        44
+       ],
+       "native": [
+        13,
+        20,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n6",
+       "expectScaled": [
+        12.2,
+        20,
+        174.3,
+        43
+       ],
+       "native": [
+        13,
+        20,
+        null,
+        null
+       ],
+       "dev": 174.28
+      },
+      {
+       "eid": "n7",
+       "expectScaled": [
+        15.1,
+        23,
+        82.9,
+        37
+       ],
+       "native": [
+        16,
+        23,
+        null,
+        null
+       ],
+       "dev": 82.9
+      },
+      {
+       "eid": "n8",
+       "expectScaled": [
+        100.8,
+        23,
+        82.9,
+        37
+       ],
+       "native": [
+        107,
+        23,
+        null,
+        null
+       ],
+       "dev": 82.9
+      },
+      {
+       "eid": "n9",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        448
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 448
+      },
+      {
+       "eid": "n12",
+       "expectScaled": [
+        12.2,
+        76,
+        365.5,
+        666
+       ],
+       "native": [
+        13,
+        76,
+        null,
+        null
+       ],
+       "dev": 666
+      },
+      {
+       "eid": "n13",
+       "expectScaled": [
+        12.2,
+        76,
+        364.6,
+        441
+       ],
+       "native": [
+        13,
+        76,
+        null,
+        null
+       ],
+       "dev": 441
+      },
+      {
+       "eid": "n14",
+       "expectScaled": [
+        28.3,
+        93,
+        331.6,
+        361
+       ],
+       "native": [
+        30,
+        93,
+        null,
+        null
+       ],
+       "dev": 361
+      },
+      {
+       "eid": "n21",
+       "expectScaled": [
+        28.3,
+        469,
+        331.6,
+        35
+       ],
+       "native": [
+        30,
+        469,
+        null,
+        null
+       ],
+       "dev": 331.59
+      }
+     ]
+    }
+   }
+  },
+  "tool": {
+   "route": "pages/tool/tool",
+   "realPath": "pkg-tool/tool/tool",
+   "id": "tool",
+   "states": {
+    "default": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(via ?state=)",
+     "screenshot": "verification/shots/native_tool__default.png",
+     "sha256": "1e941684f57a053250634dee9be4940c611be58da41cda973e2119842837d42d",
+     "pngBytes": 89180,
+     "pixelHash": {
+      "rgbaSha256": "f6a440a6313bd3476ebc0b077ea0cdcc4ae43e65c35efe7e9fbed3b7ace0a915",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-tool/tool/tool",
+       "want": "pkg-tool/tool/tool"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "default",
+       "want": "default"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 13,
+       "nodeCount": 102
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 102,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "",
+       "count": 0
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 441
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {
+        "scrollRest": {
+         "ok": true,
+         "scrollTop": 0
+        }
+       }
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {
+       "scrollRest": {
+        "ok": true,
+        "scrollTop": 0
+       }
+      },
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": {
+      "scrollTop": 0,
+      "scrollHeight": 870,
+      "rectHeight": 844,
+      "overflow": "auto/auto",
+      "transform": "none",
+      "scrollLeft": 0,
+      "dataScrollTopVal": 0,
+      "dataCurScrollTop": 0
+     },
+     "readyMs": 3,
+     "realInteraction": null,
+     "measuredNodes": 102,
+     "expectNodes": 102,
+     "matched": 102,
+     "exact": 7,
+     "near": 0,
+     "far": 95,
+     "missing": 0,
+     "coverageRate": 100,
+     "within3pxRateScaled": 6.9,
+     "worst": [
+      {
+       "eid": "n0",
+       "expectScaled": [
+        0,
+        20,
+        390,
+        850
+       ],
+       "native": [
+        0,
+        20,
+        null,
+        null
+       ],
+       "dev": 850
+      },
+      {
+       "eid": "n1",
+       "expectScaled": [
+        0,
+        20,
+        390,
+        150
+       ],
+       "native": [
+        0,
+        20,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n2",
+       "expectScaled": [
+        0,
+        20,
+        390,
+        150
+       ],
+       "native": [
+        0,
+        20,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n6",
+       "expectScaled": [
+        0,
+        20,
+        390,
+        150
+       ],
+       "native": [
+        0,
+        20,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n7",
+       "expectScaled": [
+        0,
+        20,
+        390,
+        147
+       ],
+       "native": [
+        0,
+        20,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n8",
+       "expectScaled": [
+        20.7,
+        20,
+        348.6,
+        147
+       ],
+       "native": [
+        22,
+        20,
+        null,
+        null
+       ],
+       "dev": 348.55
+      },
+      {
+       "eid": "n11",
+       "expectScaled": [
+        317.5,
+        133,
+        38.6,
+        22
+       ],
+       "native": [
+        313,
+        133,
+        null,
+        null
+       ],
+       "dev": 38.62
+      },
+      {
+       "eid": "n14",
+       "expectScaled": [
+        0,
+        183,
+        390,
+        687
+       ],
+       "native": [
+        0,
+        183,
+        null,
+        null
+       ],
+       "dev": 687
+      },
+      {
+       "eid": "n15",
+       "expectScaled": [
+        20.7,
+        200,
+        348.6,
+        61
+       ],
+       "native": [
+        22,
+        200,
+        null,
+        null
+       ],
+       "dev": 348.55
+      },
+      {
+       "eid": "n16",
+       "expectScaled": [
+        41.4,
+        211,
+        307.1,
+        36
+       ],
+       "native": [
+        44,
+        211,
+        null,
+        null
+       ],
+       "dev": 307.1
+      },
+      {
+       "eid": "n17",
+       "expectScaled": [
+        41.4,
+        211,
+        25.4,
+        27
+       ],
+       "native": [
+        44,
+        211,
+        null,
+        null
+       ],
+       "dev": 27
+      },
+      {
+       "eid": "n20",
+       "expectScaled": [
+        71.6,
+        211,
+        135.7,
+        42
+       ],
+       "native": [
+        76,
+        211,
+        null,
+        null
+       ],
+       "dev": 135.65
+      },
+      {
+       "eid": "n21",
+       "expectScaled": [
+        71.6,
+        236,
+        135.7,
+        17
+       ],
+       "native": [
+        76,
+        236,
+        null,
+        null
+       ],
+       "dev": 135.65
+      },
+      {
+       "eid": "n22",
+       "expectScaled": [
+        332.5,
+        211,
+        16,
+        43
+       ],
+       "native": [
+        329,
+        211,
+        null,
+        null
+       ],
+       "dev": 43
+      }
+     ]
+    },
+    "scrolled": {
+     "compiled": true,
+     "trigger": "real_interaction:scroll-view(scrollTop)",
+     "screenshot": "verification/shots/native_tool__scrolled.png",
+     "sha256": "a0c3ad28fb89743ab36a2ba1fccbf57f0b49f43e40d339e82d165ff474dc4103",
+     "pngBytes": 88520,
+     "pixelHash": {
+      "rgbaSha256": "dcc84ffa718bdecd86d95b09999306cb46422a88904b5c0669001cfc8de1951f",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-tool/tool/tool",
+       "want": "pkg-tool/tool/tool"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "scrolled",
+       "want": "scrolled"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 13,
+       "nodeCount": 102
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 102,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "",
+       "count": 0
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 26
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 433
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {
+        "scroll": {
+         "ok": true,
+         "scrollTop": 26,
+         "scrollHeight": 870,
+         "clientHeight": 844
+        }
+       }
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {
+       "scroll": {
+        "ok": true,
+        "scrollTop": 26,
+        "scrollHeight": 870,
+        "clientHeight": 844
+       }
+      },
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": {
+      "scrollTop": 26,
+      "scrollHeight": 870,
+      "rectHeight": 844,
+      "overflow": "auto/auto",
+      "transform": "none",
+      "scrollLeft": 0,
+      "dataScrollTopVal": 600,
+      "dataCurScrollTop": 26
+     },
+     "readyMs": 3,
+     "realInteraction": null,
+     "geometry": "skipped",
+     "geometrySkipReason": "真实滚动态：位置随 scrollTop 变化"
+    }
+   }
+  },
+  "voice-shop": {
+   "route": "pages/voice-shop/voice-shop",
+   "realPath": "pkg-shop/voice-shop/voice-shop",
+   "id": "voice-shop",
+   "states": {
+    "default": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(via ?state=)",
+     "screenshot": "verification/shots/native_voice-shop__default.png",
+     "sha256": "9e1a1ff37f95c9fb4e5ed75c9a2b151ddbc75a4ec6768688248332eadacc3875",
+     "pngBytes": 79359,
+     "pixelHash": {
+      "rgbaSha256": "41d2c471e7663a468b9f5a69bb21c0baeb3b40f4086edddca97f9bcc822e1407",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-shop/voice-shop/voice-shop",
+       "want": "pkg-shop/voice-shop/voice-shop"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "default",
+       "want": "default"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 13,
+       "nodeCount": 372
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 372,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "a",
+       "count": 1
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 459
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {}
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {},
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 4,
+     "realInteraction": null,
+     "measuredNodes": 372,
+     "expectNodes": 372,
+     "matched": 372,
+     "exact": 45,
+     "near": 0,
+     "far": 327,
+     "missing": 0,
+     "coverageRate": 100,
+     "within3pxRateScaled": 12.1,
+     "worst": [
+      {
+       "eid": "n0",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        781
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 781
+      },
+      {
+       "eid": "n1",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        216
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n2",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        216
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n3",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        216
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n4",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        100
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n5",
+       "expectScaled": [
+        12.2,
+        48,
+        365.5,
+        52
+       ],
+       "native": [
+        13,
+        48,
+        null,
+        null
+       ],
+       "dev": 365.51
+      },
+      {
+       "eid": "n6",
+       "expectScaled": [
+        12.2,
+        56,
+        27.3,
+        29
+       ],
+       "native": [
+        13,
+        56,
+        null,
+        null
+       ],
+       "dev": 29
+      },
+      {
+       "eid": "n9",
+       "expectScaled": [
+        0,
+        113,
+        390,
+        46
+       ],
+       "native": [
+        0,
+        113,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n10",
+       "expectScaled": [
+        12.2,
+        113,
+        308,
+        46
+       ],
+       "native": [
+        13,
+        113,
+        null,
+        null
+       ],
+       "dev": 308.04
+      },
+      {
+       "eid": "n11",
+       "expectScaled": [
+        28.3,
+        129.5,
+        11.3,
+        12
+       ],
+       "native": [
+        30,
+        129.5,
+        null,
+        null
+       ],
+       "dev": 12
+      },
+      {
+       "eid": "n13",
+       "expectScaled": [
+        44.3,
+        113,
+        235.5,
+        46
+       ],
+       "native": [
+        47,
+        113,
+        null,
+        null
+       ],
+       "dev": 235.51
+      },
+      {
+       "eid": "n22",
+       "expectScaled": [
+        334.4,
+        113,
+        43.3,
+        46
+       ],
+       "native": [
+        332,
+        113,
+        null,
+        null
+       ],
+       "dev": 46
+      },
+      {
+       "eid": "n23",
+       "expectScaled": [
+        339.6,
+        118.5,
+        33,
+        35
+       ],
+       "native": [
+        337,
+        118.5,
+        null,
+        null
+       ],
+       "dev": 35
+      },
+      {
+       "eid": "n26",
+       "expectScaled": [
+        0,
+        159,
+        390,
+        57
+       ],
+       "native": [
+        0,
+        159,
+        null,
+        null
+       ],
+       "dev": 390
+      }
+     ]
+    }
+   }
+  },
+  "voice-shop-store": {
+   "route": "pages/voice-shop/voice-shop",
+   "realPath": "pkg-shop-store/voice-shop-store/voice-shop-store",
+   "id": "voice-shop-store",
+   "states": {
+    "tab-sound": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(via ?state=)",
+     "screenshot": "verification/shots/native_voice-shop-store__tab-sound.png",
+     "sha256": "8c771f41823f970f0aa7f917e02685180a736fd69cce255b554ae79223cb62b0",
+     "pngBytes": 99413,
+     "pixelHash": {
+      "rgbaSha256": "5efe2778ecc9ec7e52db245c8cda3f12fd6e66e4978672143ee163d3ee6ab9e0",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-shop-store/voice-shop-store/voice-shop-store",
+       "want": "pkg-shop-store/voice-shop-store/voice-shop-store"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "tab-sound",
+       "want": "tab-sound"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 13,
+       "nodeCount": 383
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 383,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "a",
+       "count": 1
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 445
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {
+        "focusEvent": {
+         "ok": true,
+         "inputFocused": false,
+         "focusCount": 0
+        }
+       }
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {
+       "focusEvent": {
+        "ok": true,
+        "inputFocused": false,
+        "focusCount": 0
+       }
+      },
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 3,
+     "realInteraction": null,
+     "measuredNodes": 383,
+     "expectNodes": 383,
+     "matched": 383,
+     "exact": 102,
+     "near": 0,
+     "far": 281,
+     "missing": 0,
+     "coverageRate": 100,
+     "within3pxRateScaled": 26.6,
+     "worst": [
+      {
+       "eid": "n0",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        781
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 781
+      },
+      {
+       "eid": "n1",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        216
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n2",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        216
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n3",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        216
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n4",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        100
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n5",
+       "expectScaled": [
+        12.2,
+        64.5,
+        82.9,
+        19
+       ],
+       "native": [
+        13,
+        64.5,
+        null,
+        null
+       ],
+       "dev": 82.9
+      },
+      {
+       "eid": "n8",
+       "expectScaled": [
+        0,
+        113,
+        390,
+        46
+       ],
+       "native": [
+        0,
+        113,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n9",
+       "expectScaled": [
+        12.2,
+        113,
+        308,
+        46
+       ],
+       "native": [
+        13,
+        113,
+        null,
+        null
+       ],
+       "dev": 308.04
+      },
+      {
+       "eid": "n10",
+       "expectScaled": [
+        28.3,
+        129.5,
+        11.3,
+        12
+       ],
+       "native": [
+        30,
+        129.5,
+        null,
+        null
+       ],
+       "dev": 12
+      },
+      {
+       "eid": "n12",
+       "expectScaled": [
+        44.3,
+        113,
+        235.5,
+        46
+       ],
+       "native": [
+        47,
+        113,
+        null,
+        null
+       ],
+       "dev": 235.51
+      },
+      {
+       "eid": "n21",
+       "expectScaled": [
+        334.4,
+        113,
+        43.3,
+        46
+       ],
+       "native": [
+        332,
+        113,
+        null,
+        null
+       ],
+       "dev": 46
+      },
+      {
+       "eid": "n22",
+       "expectScaled": [
+        339.6,
+        118.5,
+        33,
+        35
+       ],
+       "native": [
+        337,
+        118.5,
+        null,
+        null
+       ],
+       "dev": 35
+      },
+      {
+       "eid": "n25",
+       "expectScaled": [
+        0,
+        159,
+        390,
+        57
+       ],
+       "native": [
+        0,
+        159,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n26",
+       "expectScaled": [
+        0,
+        159,
+        390,
+        57
+       ],
+       "native": [
+        0,
+        159,
+        null,
+        null
+       ],
+       "dev": 390
+      }
+     ],
+     "hashCollision": false,
+     "hashCollisionTransient": true
+    },
+    "search-focus": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(via ?state=)",
+     "screenshot": "verification/shots/native_voice-shop-store__search-focus.png",
+     "sha256": "8c771f41823f970f0aa7f917e02685180a736fd69cce255b554ae79223cb62b0",
+     "pngBytes": 99413,
+     "pixelHash": {
+      "rgbaSha256": "5efe2778ecc9ec7e52db245c8cda3f12fd6e66e4978672143ee163d3ee6ab9e0",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-shop-store/voice-shop-store/voice-shop-store",
+       "want": "pkg-shop-store/voice-shop-store/voice-shop-store"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "search-focus",
+       "want": "search-focus"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 15,
+       "nodeCount": 383
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 383,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "a",
+       "count": 1
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 452
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {
+        "focusEvent": {
+         "ok": true,
+         "inputFocused": true,
+         "focusCount": 1
+        }
+       }
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {
+       "focusEvent": {
+        "ok": true,
+        "inputFocused": true,
+        "focusCount": 1
+       }
+      },
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 4,
+     "realInteraction": null,
+     "measuredNodes": 383,
+     "expectNodes": 383,
+     "matched": 383,
+     "exact": 102,
+     "near": 0,
+     "far": 281,
+     "missing": 0,
+     "coverageRate": 100,
+     "within3pxRateScaled": 26.6,
+     "worst": [
+      {
+       "eid": "n0",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        781
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 781
+      },
+      {
+       "eid": "n1",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        216
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n2",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        216
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n3",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        216
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n4",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        100
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n5",
+       "expectScaled": [
+        12.2,
+        64.5,
+        82.9,
+        19
+       ],
+       "native": [
+        13,
+        64.5,
+        null,
+        null
+       ],
+       "dev": 82.9
+      },
+      {
+       "eid": "n8",
+       "expectScaled": [
+        0,
+        113,
+        390,
+        46
+       ],
+       "native": [
+        0,
+        113,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n9",
+       "expectScaled": [
+        12.2,
+        113,
+        308,
+        46
+       ],
+       "native": [
+        13,
+        113,
+        null,
+        null
+       ],
+       "dev": 308.04
+      },
+      {
+       "eid": "n10",
+       "expectScaled": [
+        28.3,
+        129.5,
+        11.3,
+        12
+       ],
+       "native": [
+        30,
+        129.5,
+        null,
+        null
+       ],
+       "dev": 12
+      },
+      {
+       "eid": "n12",
+       "expectScaled": [
+        44.3,
+        113,
+        235.5,
+        46
+       ],
+       "native": [
+        47,
+        113,
+        null,
+        null
+       ],
+       "dev": 235.51
+      },
+      {
+       "eid": "n21",
+       "expectScaled": [
+        334.4,
+        113,
+        43.3,
+        46
+       ],
+       "native": [
+        332,
+        113,
+        null,
+        null
+       ],
+       "dev": 46
+      },
+      {
+       "eid": "n22",
+       "expectScaled": [
+        339.6,
+        118.5,
+        33,
+        35
+       ],
+       "native": [
+        337,
+        118.5,
+        null,
+        null
+       ],
+       "dev": 35
+      },
+      {
+       "eid": "n25",
+       "expectScaled": [
+        0,
+        159,
+        390,
+        57
+       ],
+       "native": [
+        0,
+        159,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n26",
+       "expectScaled": [
+        0,
+        159,
+        390,
+        57
+       ],
+       "native": [
+        0,
+        159,
+        null,
+        null
+       ],
+       "dev": 390
+      }
+     ],
+     "hashCollision": false,
+     "hashCollisionTransient": true
+    },
+    "search-empty": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(via ?state=)",
+     "screenshot": "verification/shots/native_voice-shop-store__search-empty.png",
+     "sha256": "2e6133c334b23bff0a4882166782000ee10a9fc6bc2b9ca883d577317b5f7a60",
+     "pngBytes": 57089,
+     "pixelHash": {
+      "rgbaSha256": "f40aa83b4081785c30b42e2fc7195b750814e1371e8a941d054cb47f272a1d57",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-shop-store/voice-shop-store/voice-shop-store",
+       "want": "pkg-shop-store/voice-shop-store/voice-shop-store"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "search-empty",
+       "want": "search-empty"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 13,
+       "nodeCount": 385
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 385,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "a",
+       "count": 1
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 454
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {
+        "focusEvent": {
+         "ok": true,
+         "inputFocused": false,
+         "focusCount": 0
+        },
+        "searchEmpty": {
+         "ok": true,
+         "fragmentNodes": 2
+        }
+       }
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {
+       "focusEvent": {
+        "ok": true,
+        "inputFocused": false,
+        "focusCount": 0
+       },
+       "searchEmpty": {
+        "ok": true,
+        "fragmentNodes": 2
+       }
+      },
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 4,
+     "realInteraction": null,
+     "measuredNodes": 385,
+     "expectNodes": 101,
+     "matched": 101,
+     "exact": 44,
+     "near": 0,
+     "far": 57,
+     "missing": 0,
+     "coverageRate": 100,
+     "within3pxRateScaled": 43.6,
+     "worst": [
+      {
+       "eid": "n0",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        781
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 781
+      },
+      {
+       "eid": "n1",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        216
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n2",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        216
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n3",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        216
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n4",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        100
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n5",
+       "expectScaled": [
+        12.2,
+        64.5,
+        82.9,
+        19
+       ],
+       "native": [
+        13,
+        64.5,
+        null,
+        null
+       ],
+       "dev": 82.9
+      },
+      {
+       "eid": "n8",
+       "expectScaled": [
+        0,
+        113,
+        390,
+        46
+       ],
+       "native": [
+        0,
+        113,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n9",
+       "expectScaled": [
+        12.2,
+        113,
+        308,
+        46
+       ],
+       "native": [
+        13,
+        113,
+        null,
+        null
+       ],
+       "dev": 308.04
+      },
+      {
+       "eid": "n10",
+       "expectScaled": [
+        28.3,
+        129.5,
+        11.3,
+        12
+       ],
+       "native": [
+        30,
+        129.5,
+        null,
+        null
+       ],
+       "dev": 12
+      },
+      {
+       "eid": "n12",
+       "expectScaled": [
+        44.3,
+        113,
+        235.5,
+        46
+       ],
+       "native": [
+        47,
+        113,
+        null,
+        null
+       ],
+       "dev": 235.51
+      },
+      {
+       "eid": "n17",
+       "expectScaled": [
+        279.8,
+        113,
+        40.5,
+        46
+       ],
+       "native": [
+        289,
+        113,
+        null,
+        null
+       ],
+       "dev": 46
+      },
+      {
+       "eid": "n18",
+       "expectScaled": [
+        292,
+        127.5,
+        16,
+        17
+       ],
+       "native": [
+        302,
+        127.5,
+        null,
+        null
+       ],
+       "dev": 17
+      },
+      {
+       "eid": "n21",
+       "expectScaled": [
+        334.4,
+        113,
+        43.3,
+        46
+       ],
+       "native": [
+        332,
+        113,
+        null,
+        null
+       ],
+       "dev": 46
+      },
+      {
+       "eid": "n22",
+       "expectScaled": [
+        339.6,
+        118.5,
+        33,
+        35
+       ],
+       "native": [
+        337,
+        118.5,
+        null,
+        null
+       ],
+       "dev": 35
+      }
+     ]
+    },
+    "voice-detail": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(via ?state=)",
+     "screenshot": "verification/shots/native_voice-shop-store__voice-detail.png",
+     "sha256": "d473c4beffa404fb707da39865c68729669bec4a744cc271a832c22bedb6428a",
+     "pngBytes": 79780,
+     "pixelHash": {
+      "rgbaSha256": "06a6c2433d27dc63c5a0be5d001a604197eeb2ee41099030e73ed415439eeb78",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-shop-store/voice-shop-store/voice-shop-store",
+       "want": "pkg-shop-store/voice-shop-store/voice-shop-store"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "voice-detail",
+       "want": "voice-detail"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 13,
+       "nodeCount": 554
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 554,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "a",
+       "count": 1
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 456
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {
+        "focusEvent": {
+         "ok": true,
+         "inputFocused": false,
+         "focusCount": 0
+        },
+        "detailOverlay": {
+         "ok": true,
+         "fragmentNodes": 171
+        }
+       }
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {
+       "focusEvent": {
+        "ok": true,
+        "inputFocused": false,
+        "focusCount": 0
+       },
+       "detailOverlay": {
+        "ok": true,
+        "fragmentNodes": 171
+       }
+      },
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 4,
+     "realInteraction": null,
+     "measuredNodes": 554,
+     "expectNodes": 383,
+     "matched": 383,
+     "exact": 100,
+     "near": 0,
+     "far": 283,
+     "missing": 0,
+     "coverageRate": 100,
+     "within3pxRateScaled": 26.1,
+     "worst": [
+      {
+       "eid": "n0",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        781
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 781
+      },
+      {
+       "eid": "n1",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        216
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n2",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        216
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n3",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        216
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n4",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        100
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n5",
+       "expectScaled": [
+        12.2,
+        64.5,
+        82.9,
+        19
+       ],
+       "native": [
+        13,
+        64.5,
+        null,
+        null
+       ],
+       "dev": 82.9
+      },
+      {
+       "eid": "n8",
+       "expectScaled": [
+        0,
+        113,
+        390,
+        46
+       ],
+       "native": [
+        0,
+        113,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n9",
+       "expectScaled": [
+        12.2,
+        113,
+        308,
+        46
+       ],
+       "native": [
+        13,
+        113,
+        null,
+        null
+       ],
+       "dev": 308.04
+      },
+      {
+       "eid": "n10",
+       "expectScaled": [
+        28.3,
+        129.5,
+        11.3,
+        12
+       ],
+       "native": [
+        30,
+        129.5,
+        null,
+        null
+       ],
+       "dev": 12
+      },
+      {
+       "eid": "n12",
+       "expectScaled": [
+        44.3,
+        113,
+        235.5,
+        46
+       ],
+       "native": [
+        47,
+        113,
+        null,
+        null
+       ],
+       "dev": 235.51
+      },
+      {
+       "eid": "n21",
+       "expectScaled": [
+        334.4,
+        113,
+        43.3,
+        46
+       ],
+       "native": [
+        332,
+        113,
+        null,
+        null
+       ],
+       "dev": 46
+      },
+      {
+       "eid": "n22",
+       "expectScaled": [
+        339.6,
+        118.5,
+        33,
+        35
+       ],
+       "native": [
+        337,
+        118.5,
+        null,
+        null
+       ],
+       "dev": 35
+      },
+      {
+       "eid": "n25",
+       "expectScaled": [
+        0,
+        159,
+        390,
+        57
+       ],
+       "native": [
+        0,
+        159,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n26",
+       "expectScaled": [
+        0,
+        159,
+        390,
+        57
+       ],
+       "native": [
+        0,
+        159,
+        null,
+        null
+       ],
+       "dev": 390
+      }
+     ]
+    }
+   }
+  },
+  "mine-new": {
+   "route": "pages/mine-new/mine-new",
+   "realPath": "pkg-mine/mine-new/mine-new",
+   "id": "mine-new",
+   "states": {
+    "default": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(via ?state=)",
+     "screenshot": "verification/shots/native_mine-new__default.png",
+     "sha256": "61bfefe13bbcb4c4ab7a1403eb695b3a7673443f0389d3a750cc9ae24e247d68",
+     "pngBytes": 82082,
+     "pixelHash": {
+      "rgbaSha256": "9cd033fefd5c6f56c97db766f0be8373c6c6977e08e40d9d1ec917f1109036a3",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-mine/mine-new/mine-new",
+       "want": "pkg-mine/mine-new/mine-new"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "default",
+       "want": "default"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 13,
+       "nodeCount": 105
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 105,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "",
+       "count": 0
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 444
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {
+        "scrollRest": {
+         "ok": true,
+         "scrollTop": 0
+        }
+       }
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {
+       "scrollRest": {
+        "ok": true,
+        "scrollTop": 0
+       }
+      },
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": {
+      "scrollTop": 0,
+      "scrollHeight": 980,
+      "rectHeight": 844,
+      "overflow": "auto/auto",
+      "transform": "none",
+      "scrollLeft": 0,
+      "dataScrollTopVal": 0,
+      "dataCurScrollTop": 0
+     },
+     "readyMs": 3,
+     "realInteraction": null,
+     "measuredNodes": 105,
+     "expectNodes": 105,
+     "matched": 105,
+     "exact": 7,
+     "near": 0,
+     "far": 98,
+     "missing": 0,
+     "coverageRate": 100,
+     "within3pxRateScaled": 6.7,
+     "worst": [
+      {
+       "eid": "n0",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        918
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 918
+      },
+      {
+       "eid": "n1",
+       "expectScaled": [
+        12.2,
+        13,
+        365.5,
+        64
+       ],
+       "native": [
+        13,
+        13,
+        null,
+        null
+       ],
+       "dev": 365.51
+      },
+      {
+       "eid": "n2",
+       "expectScaled": [
+        12.2,
+        13,
+        365.5,
+        64
+       ],
+       "native": [
+        13,
+        13,
+        null,
+        null
+       ],
+       "dev": 365.51
+      },
+      {
+       "eid": "n3",
+       "expectScaled": [
+        12.2,
+        13,
+        365.5,
+        20
+       ],
+       "native": [
+        13,
+        13,
+        null,
+        null
+       ],
+       "dev": 365.51
+      },
+      {
+       "eid": "n4",
+       "expectScaled": [
+        12.2,
+        33,
+        365.5,
+        44
+       ],
+       "native": [
+        13,
+        33,
+        null,
+        null
+       ],
+       "dev": 365.51
+      },
+      {
+       "eid": "n5",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        448
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 448
+      },
+      {
+       "eid": "n8",
+       "expectScaled": [
+        12.2,
+        77,
+        365.5,
+        61
+       ],
+       "native": [
+        13,
+        77,
+        null,
+        null
+       ],
+       "dev": 365.51
+      },
+      {
+       "eid": "n9",
+       "expectScaled": [
+        12.2,
+        77,
+        365.5,
+        61
+       ],
+       "native": [
+        13,
+        77,
+        null,
+        null
+       ],
+       "dev": 365.51
+      },
+      {
+       "eid": "n10",
+       "expectScaled": [
+        12.2,
+        77,
+        200.7,
+        61
+       ],
+       "native": [
+        13,
+        77,
+        null,
+        null
+       ],
+       "dev": 200.65
+      },
+      {
+       "eid": "n11",
+       "expectScaled": [
+        12.2,
+        77,
+        57.5,
+        61
+       ],
+       "native": [
+        13,
+        77,
+        null,
+        null
+       ],
+       "dev": 61
+      },
+      {
+       "eid": "n14",
+       "expectScaled": [
+        82,
+        80,
+        130.9,
+        55
+       ],
+       "native": [
+        87,
+        80,
+        null,
+        null
+       ],
+       "dev": 130.94
+      },
+      {
+       "eid": "n15",
+       "expectScaled": [
+        82,
+        80,
+        130.9,
+        28
+       ],
+       "native": [
+        87,
+        80,
+        null,
+        null
+       ],
+       "dev": 130.94
+      },
+      {
+       "eid": "n16",
+       "expectScaled": [
+        82,
+        80,
+        107.4,
+        28
+       ],
+       "native": [
+        96.31,
+        80,
+        null,
+        null
+       ],
+       "dev": 107.39
+      },
+      {
+       "eid": "n17",
+       "expectScaled": [
+        192.2,
+        83,
+        20.7,
+        22
+       ],
+       "native": [
+        179.5,
+        83,
+        null,
+        null
+       ],
+       "dev": 22
+      }
+     ]
+    },
+    "scrolled": {
+     "compiled": true,
+     "trigger": "real_interaction:scroll-view(scrollTop)",
+     "screenshot": "verification/shots/native_mine-new__scrolled.png",
+     "sha256": "8771cf8e2758f960290f5af8d3176a64c1d2903beb1b0f4dc4ec326120747d69",
+     "pngBytes": 60039,
+     "pixelHash": {
+      "rgbaSha256": "76ba5f0f4d76b0e7698da6f556ee46a1a92b81098bcedbfdfe11ea01bd6b7644",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-mine/mine-new/mine-new",
+       "want": "pkg-mine/mine-new/mine-new"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "scrolled",
+       "want": "scrolled"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 13,
+       "nodeCount": 105
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 105,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "",
+       "count": 0
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 136
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 440
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {
+        "scroll": {
+         "ok": true,
+         "scrollTop": 136,
+         "scrollHeight": 980,
+         "clientHeight": 844
+        }
+       }
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {
+       "scroll": {
+        "ok": true,
+        "scrollTop": 136,
+        "scrollHeight": 980,
+        "clientHeight": 844
+       }
+      },
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": {
+      "scrollTop": 136,
+      "scrollHeight": 980,
+      "rectHeight": 844,
+      "overflow": "auto/auto",
+      "transform": "none",
+      "scrollLeft": 0,
+      "dataScrollTopVal": 600,
+      "dataCurScrollTop": 136
+     },
+     "readyMs": 4,
+     "realInteraction": null,
+     "geometry": "skipped",
+     "geometrySkipReason": "真实滚动态：位置随 scrollTop 变化"
+    },
+    "cdk-exchange": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(via ?state=)",
+     "screenshot": "verification/shots/native_mine-new__cdk-exchange.png",
+     "sha256": "9945209c248dc73c16171bd2f6fb2cbcea005141b9214e8579cec77d0d547317",
+     "pngBytes": 59990,
+     "pixelHash": {
+      "rgbaSha256": "87b32c302766673af1bc4eee7bb503825520ecc69f9ca919f094018a246b0099",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-mine/mine-new/mine-new",
+       "want": "pkg-mine/mine-new/mine-new"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "cdk-exchange",
+       "want": "cdk-exchange"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 15,
+       "nodeCount": 125
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 125,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "",
+       "count": 0
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 445
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {
+        "cdkPopup": {
+         "ok": true,
+         "fragmentNodes": 20
+        }
+       }
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {
+       "cdkPopup": {
+        "ok": true,
+        "fragmentNodes": 20
+       }
+      },
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": {
+      "scrollTop": 0,
+      "scrollHeight": 980,
+      "rectHeight": 844,
+      "overflow": "auto/auto",
+      "transform": "none",
+      "scrollLeft": 0,
+      "dataScrollTopVal": 0,
+      "dataCurScrollTop": 0
+     },
+     "readyMs": 3,
+     "realInteraction": null,
+     "measuredNodes": 125,
+     "expectNodes": 105,
+     "matched": 105,
+     "exact": 7,
+     "near": 0,
+     "far": 98,
+     "missing": 0,
+     "coverageRate": 100,
+     "within3pxRateScaled": 6.7,
+     "worst": [
+      {
+       "eid": "n0",
+       "expectScaled": [
+        0,
+        -137,
+        390,
+        918
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 918
+      },
+      {
+       "eid": "n1",
+       "expectScaled": [
+        12.2,
+        -124,
+        365.5,
+        64
+       ],
+       "native": [
+        13,
+        13,
+        null,
+        null
+       ],
+       "dev": 365.51
+      },
+      {
+       "eid": "n2",
+       "expectScaled": [
+        12.2,
+        -124,
+        365.5,
+        64
+       ],
+       "native": [
+        13,
+        13,
+        null,
+        null
+       ],
+       "dev": 365.51
+      },
+      {
+       "eid": "n3",
+       "expectScaled": [
+        12.2,
+        -124,
+        365.5,
+        20
+       ],
+       "native": [
+        13,
+        13,
+        null,
+        null
+       ],
+       "dev": 365.51
+      },
+      {
+       "eid": "n4",
+       "expectScaled": [
+        12.2,
+        -104,
+        365.5,
+        44
+       ],
+       "native": [
+        13,
+        33,
+        null,
+        null
+       ],
+       "dev": 365.51
+      },
+      {
+       "eid": "n5",
+       "expectScaled": [
+        0,
+        -137,
+        390,
+        448
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 448
+      },
+      {
+       "eid": "n8",
+       "expectScaled": [
+        12.2,
+        -60,
+        365.5,
+        61
+       ],
+       "native": [
+        13,
+        77,
+        null,
+        null
+       ],
+       "dev": 365.51
+      },
+      {
+       "eid": "n9",
+       "expectScaled": [
+        12.2,
+        -60,
+        365.5,
+        61
+       ],
+       "native": [
+        13,
+        77,
+        null,
+        null
+       ],
+       "dev": 365.51
+      },
+      {
+       "eid": "n10",
+       "expectScaled": [
+        12.2,
+        -60,
+        200.7,
+        61
+       ],
+       "native": [
+        13,
+        77,
+        null,
+        null
+       ],
+       "dev": 200.65
+      },
+      {
+       "eid": "n11",
+       "expectScaled": [
+        12.2,
+        -60,
+        57.5,
+        61
+       ],
+       "native": [
+        13,
+        77,
+        null,
+        null
+       ],
+       "dev": 137
+      },
+      {
+       "eid": "n14",
+       "expectScaled": [
+        82,
+        -57,
+        130.9,
+        55
+       ],
+       "native": [
+        87,
+        80,
+        null,
+        null
+       ],
+       "dev": 137
+      },
+      {
+       "eid": "n15",
+       "expectScaled": [
+        82,
+        -57,
+        130.9,
+        28
+       ],
+       "native": [
+        87,
+        80,
+        null,
+        null
+       ],
+       "dev": 137
+      },
+      {
+       "eid": "n16",
+       "expectScaled": [
+        82,
+        -57,
+        107.4,
+        28
+       ],
+       "native": [
+        96.31,
+        80,
+        null,
+        null
+       ],
+       "dev": 137
+      },
+      {
+       "eid": "n17",
+       "expectScaled": [
+        192.2,
+        -54,
+        20.7,
+        22
+       ],
+       "native": [
+        179.5,
+        83,
+        null,
+        null
+       ],
+       "dev": 137
+      }
+     ]
+    }
+   }
+  },
+  "works": {
+   "route": "mine-package/pages/works/works",
+   "realPath": "pkg-works/works/works",
+   "id": "works",
+   "states": {
+    "default": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(via ?state=)",
+     "screenshot": "verification/shots/native_works__default.png",
+     "sha256": "395fefd7a62b3b966209f003357c3f3f7c68bea9f173a8134bfe59188a60d298",
+     "pngBytes": 40626,
+     "pixelHash": {
+      "rgbaSha256": "54689e0dfca5c4d45d2d0f7ee10b3373458a08678596491bf627948fc79ec26a",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-works/works/works",
+       "want": "pkg-works/works/works"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "default",
+       "want": "default"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 13,
+       "nodeCount": 106
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 106,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "",
+       "count": 0
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 434
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {}
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {},
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 4,
+     "realInteraction": null,
+     "measuredNodes": 106,
+     "expectNodes": 106,
+     "matched": 106,
+     "exact": 14,
+     "near": 0,
+     "far": 92,
+     "missing": 0,
+     "coverageRate": 100,
+     "within3pxRateScaled": 13.2,
+     "worst": [
+      {
+       "eid": "n0",
+       "expectScaled": [
+        0,
+        0,
+        390,
+        1472
+       ],
+       "native": [
+        0,
+        0,
+        null,
+        null
+       ],
+       "dev": 1472
+      },
+      {
+       "eid": "n1",
+       "expectScaled": [
+        0,
+        22,
+        390,
+        1313
+       ],
+       "native": [
+        0,
+        22,
+        null,
+        null
+       ],
+       "dev": 1313
+      },
+      {
+       "eid": "n2",
+       "expectScaled": [
+        0,
+        22,
+        390,
+        1313
+       ],
+       "native": [
+        0,
+        22,
+        null,
+        null
+       ],
+       "dev": 1313
+      },
+      {
+       "eid": "n3",
+       "expectScaled": [
+        20.7,
+        22,
+        348.6,
+        1313
+       ],
+       "native": [
+        22,
+        22,
+        null,
+        null
+       ],
+       "dev": 1313
+      },
+      {
+       "eid": "n4",
+       "expectScaled": [
+        20.7,
+        22,
+        348.6,
+        245
+       ],
+       "native": [
+        22,
+        22,
+        null,
+        null
+       ],
+       "dev": 348.55
+      },
+      {
+       "eid": "n5",
+       "expectScaled": [
+        35.8,
+        44,
+        318.4,
+        24
+       ],
+       "native": [
+        38,
+        44,
+        null,
+        null
+       ],
+       "dev": 318.41
+      },
+      {
+       "eid": "n6",
+       "expectScaled": [
+        35.8,
+        44,
+        75.4,
+        24
+       ],
+       "native": [
+        38,
+        44,
+        null,
+        null
+       ],
+       "dev": 75.36
+      },
+      {
+       "eid": "n8",
+       "expectScaled": [
+        332.5,
+        44.5,
+        21.7,
+        23
+       ],
+       "native": [
+        329,
+        56.5,
+        null,
+        null
+       ],
+       "dev": 23
+      },
+      {
+       "eid": "n11",
+       "expectScaled": [
+        35.8,
+        76,
+        318.4,
+        17
+       ],
+       "native": [
+        38,
+        100,
+        null,
+        null
+       ],
+       "dev": 318.41
+      },
+      {
+       "eid": "n12",
+       "expectScaled": [
+        35.8,
+        112,
+        318.4,
+        82
+       ],
+       "native": [
+        38,
+        136,
+        null,
+        null
+       ],
+       "dev": 318.41
+      },
+      {
+       "eid": "n13",
+       "expectScaled": [
+        35.8,
+        112,
+        46.2,
+        70
+       ],
+       "native": [
+        38,
+        136,
+        null,
+        null
+       ],
+       "dev": 70
+      },
+      {
+       "eid": "n14",
+       "expectScaled": [
+        35.8,
+        112,
+        46.2,
+        49
+       ],
+       "native": [
+        38,
+        136,
+        null,
+        null
+       ],
+       "dev": 49
+      },
+      {
+       "eid": "n17",
+       "expectScaled": [
+        40.5,
+        166,
+        36.7,
+        16
+       ],
+       "native": [
+        43,
+        190,
+        null,
+        null
+       ],
+       "dev": 36.74
+      },
+      {
+       "eid": "n19",
+       "expectScaled": [
+        102.7,
+        112,
+        251.5,
+        70
+       ],
+       "native": [
+        109,
+        136,
+        null,
+        null
+       ],
+       "dev": 251.52
+      }
+     ]
+    }
+   }
+  },
+  "account": {
+   "route": "mine-package/pages/account/account",
+   "realPath": "pkg-account/account/account",
+   "id": "account",
+   "states": {
+    "default": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(via ?state=)",
+     "screenshot": "verification/shots/native_account__default.png",
+     "sha256": "a328800a015cafd2ae17562aa9a73a4e5c3f2e2cd6b80f950649759dbaf8291f",
+     "pngBytes": 19379,
+     "pixelHash": {
+      "rgbaSha256": "a6847375ac77bd3c1a671e4eaa351c77ff806f5e202f004fbe3546fb4bc58716",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-account/account/account",
+       "want": "pkg-account/account/account"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "default",
+       "want": "default"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 13,
+       "nodeCount": 14
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 14,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "",
+       "count": 0
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 428
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {}
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {},
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 3,
+     "realInteraction": null,
+     "measuredNodes": 14,
+     "expectNodes": 14,
+     "matched": 14,
+     "exact": 0,
+     "near": 0,
+     "far": 14,
+     "missing": 0,
+     "coverageRate": 100,
+     "within3pxRateScaled": 0,
+     "worst": [
+      {
+       "eid": "n0",
+       "expectScaled": [
+        0,
+        22,
+        390,
+        169
+       ],
+       "native": [
+        0,
+        22,
+        null,
+        null
+       ],
+       "dev": 390
+      },
+      {
+       "eid": "n1",
+       "expectScaled": [
+        21.2,
+        22,
+        347.6,
+        49
+       ],
+       "native": [
+        10.5,
+        22,
+        null,
+        null
+       ],
+       "dev": 347.61
+      },
+      {
+       "eid": "n2",
+       "expectScaled": [
+        41.9,
+        22,
+        306.2,
+        49
+       ],
+       "native": [
+        32.5,
+        22,
+        null,
+        null
+       ],
+       "dev": 306.16
+      },
+      {
+       "eid": "n3",
+       "expectScaled": [
+        41.9,
+        46,
+        84.8,
+        0
+       ],
+       "native": [
+        32.5,
+        46,
+        null,
+        null
+       ],
+       "dev": 84.78
+      },
+      {
+       "eid": "n4",
+       "expectScaled": [
+        41.9,
+        46,
+        84.8,
+        0
+       ],
+       "native": [
+        32.5,
+        46,
+        null,
+        null
+       ],
+       "dev": 84.78
+      },
+      {
+       "eid": "n5",
+       "expectScaled": [
+        332.1,
+        38,
+        16,
+        20
+       ],
+       "native": [
+        340.5,
+        38,
+        null,
+        null
+       ],
+       "dev": 20
+      },
+      {
+       "eid": "n6",
+       "expectScaled": [
+        332.1,
+        41,
+        16,
+        17
+       ],
+       "native": [
+        340.5,
+        41,
+        null,
+        null
+       ],
+       "dev": 17
+      },
+      {
+       "eid": "n9",
+       "expectScaled": [
+        21.2,
+        93,
+        347.6,
+        98
+       ],
+       "native": [
+        10.5,
+        93,
+        null,
+        null
+       ],
+       "dev": 347.61
+      },
+      {
+       "eid": "n10",
+       "expectScaled": [
+        41.9,
+        93,
+        306.2,
+        49
+       ],
+       "native": [
+        32.5,
+        93,
+        null,
+        null
+       ],
+       "dev": 306.16
+      },
+      {
+       "eid": "n11",
+       "expectScaled": [
+        41.9,
+        142,
+        306.2,
+        49
+       ],
+       "native": [
+        32.5,
+        142,
+        null,
+        null
+       ],
+       "dev": 306.16
+      },
+      {
+       "eid": "n12",
+       "expectScaled": [
+        41.9,
+        166,
+        56.5,
+        0
+       ],
+       "native": [
+        32.5,
+        166,
+        null,
+        null
+       ],
+       "dev": 56.52
+      },
+      {
+       "eid": "n13",
+       "expectScaled": [
+        41.9,
+        166,
+        56.5,
+        0
+       ],
+       "native": [
+        32.5,
+        166,
+        null,
+        null
+       ],
+       "dev": 56.52
+      },
+      {
+       "eid": "n14",
+       "expectScaled": [
+        332.1,
+        158,
+        16,
+        20
+       ],
+       "native": [
+        340.5,
+        158,
+        null,
+        null
+       ],
+       "dev": 20
+      },
+      {
+       "eid": "n15",
+       "expectScaled": [
+        332.1,
+        161,
+        16,
+        17
+       ],
+       "native": [
+        340.5,
+        161,
+        null,
+        null
+       ],
+       "dev": 17
+      }
+     ]
+    }
+   }
+  },
+  "audition-web": {
+   "route": "pages/audition-web/audition-web",
+   "realPath": "pkg-audition/audition-web/audition-web",
+   "id": "audition-web",
+   "states": {
+    "default": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(via ?state=)",
+     "screenshot": "verification/shots/native_audition-web__default.png",
+     "sha256": "5fd39a071eabf5e37fe92dfeead0902d288cd98cfc658389b1755acaa6f6feb9",
+     "pngBytes": 7342,
+     "pixelHash": {
+      "rgbaSha256": "ce06d90793bd794bb0c4596d467ab91f1efabc117405d76df0172cfd96423317",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-audition/audition-web/audition-web",
+       "want": "pkg-audition/audition-web/audition-web"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "default",
+       "want": "default"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 13,
+       "nodeCount": 0
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 0,
+       "visible": 0,
+       "note": "web-view 容器页无小程序侧业务节点（业务 UI 在 H5 模块内）"
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "text": "",
+       "count": 0,
+       "note": "自建功能页/WebView 容器页不使用 text 字段，数据完整性由 stateCheck 断言"
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 431
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {}
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {},
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 4,
+     "realInteraction": null,
+     "measuredNodes": 0,
+     "expectNodes": 0,
+     "matched": 0,
+     "exact": 0,
+     "near": 0,
+     "far": 0,
+     "missing": 0,
+     "coverageRate": 0,
+     "within3pxRateScaled": 0,
+     "worst": []
+    }
+   }
+  },
+  "watermark": {
+   "route": "tool-package/pages/watermark/watermark",
+   "realPath": "pkg-tool/watermark/watermark",
+   "id": "watermark",
+   "states": {
+    "onekey-parse": {
+     "compiled": true,
+     "trigger": "snapshot:onLoad(?state=)",
+     "screenshot": "verification/shots/native_watermark__onekey-parse.png",
+     "sha256": "9e182c11be6fc8152c646cf27a68c5b3ad92f9c4ca1cf4f1044951fcc86fffb2",
+     "pngBytes": 21162,
+     "pixelHash": {
+      "rgbaSha256": "ffc640a3b9fbd5d041ac6c5e95b2ed12253f2775774dda7c397c4d6a26e883ff",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-tool/watermark/watermark",
+       "want": "pkg-tool/watermark/watermark"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "onekey-parse",
+       "want": "onekey-parse"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 8,
+       "nodeCount": 5
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 5,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "note": "自建功能页/WebView 容器页不使用 text 字段，数据完整性由 stateCheck 断言"
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 434
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {
+        "parseForm": {
+         "ok": true,
+         "state": "onekey-parse"
+        }
+       }
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {
+       "parseForm": {
+        "ok": true,
+        "state": "onekey-parse"
+       }
+      },
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 18,
+     "realInteraction": null,
+     "geometry": "skipped",
+     "geometrySkipReason": "自建功能页（原创设计，无采集 DOM 证据矩形）"
+    }
+   }
+  },
+  "extract": {
+   "route": "pages/webview/webview",
+   "realPath": "pkg-tool/extract/extract",
+   "id": "extract",
+   "states": {
+    "link-extract-panel": {
+     "compiled": true,
+     "trigger": "webview-container:extract.html?mode=link",
+     "screenshot": "verification/shots/native_extract__link-extract-panel.png",
+     "sha256": "35cad2f8e9df494208fd3838fb0af24c93bca1518bc3e483358e1e0987259048",
+     "pngBytes": 22962,
+     "pixelHash": {
+      "rgbaSha256": "cbcc0602ad440e1569d6b788310c7dd5efaf0c91d2d217f9f6f92ee3913fa54d",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-tool/extract/extract",
+       "want": "pkg-tool/extract/extract"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "link-extract-panel",
+       "want": "link-extract-panel"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 7,
+       "nodeCount": 0
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 0,
+       "visible": 0,
+       "note": "web-view 容器页无小程序侧业务节点（业务 UI 在 H5 模块内）"
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "note": "自建功能页/WebView 容器页不使用 text 字段，数据完整性由 stateCheck 断言"
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 412
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {
+        "h5Url": {
+         "ok": true,
+         "h5Url": "http://127.0.0.1:5180/extract.html?mode=link",
+         "wantMode": "link"
+        }
+       }
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {
+       "h5Url": {
+        "ok": true,
+        "h5Url": "http://127.0.0.1:5180/extract.html?mode=link",
+        "wantMode": "link"
+       }
+      },
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 3,
+     "realInteraction": null,
+     "geometry": "skipped",
+     "geometrySkipReason": "自建功能页（原创设计，无采集 DOM 证据矩形）"
+    },
+    "file-extract-panel": {
+     "compiled": true,
+     "trigger": "webview-container:extract.html?mode=file",
+     "screenshot": "verification/shots/native_extract__file-extract-panel.png",
+     "sha256": "3fa10267885287cf45c0724ecb20e38079ddc18ab7fa4acb8dc191253ecd340d",
+     "pngBytes": 16436,
+     "pixelHash": {
+      "rgbaSha256": "0c9591064912f2cbd43ecb8fdd900277787ef5ab000a0f197828097b854a580f",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-tool/extract/extract",
+       "want": "pkg-tool/extract/extract"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "file-extract-panel",
+       "want": "file-extract-panel"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 7,
+       "nodeCount": 0
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 0,
+       "visible": 0,
+       "note": "web-view 容器页无小程序侧业务节点（业务 UI 在 H5 模块内）"
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "note": "自建功能页/WebView 容器页不使用 text 字段，数据完整性由 stateCheck 断言"
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 409
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {
+        "h5Url": {
+         "ok": true,
+         "h5Url": "http://127.0.0.1:5180/extract.html?mode=file",
+         "wantMode": "file"
+        }
+       }
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {
+       "h5Url": {
+        "ok": true,
+        "h5Url": "http://127.0.0.1:5180/extract.html?mode=file",
+        "wantMode": "file"
+       }
+      },
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 4,
+     "realInteraction": null,
+     "geometry": "skipped",
+     "geometrySkipReason": "自建功能页（原创设计，无采集 DOM 证据矩形）"
+    },
+    "history-extract": {
+     "compiled": true,
+     "trigger": "webview-container:extract.html?mode=history",
+     "screenshot": "verification/shots/native_extract__history-extract.png",
+     "sha256": "c854885fb1417fc6cff73c740e9b08c6e98ed7016edecd07b87571bb7f68f415",
+     "pngBytes": 27025,
+     "pixelHash": {
+      "rgbaSha256": "7e6b0d0d3a65a88d24d5f9e9cfda8ffb2596aaa371ff196b7f27973b55e744d4",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-tool/extract/extract",
+       "want": "pkg-tool/extract/extract"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "history-extract",
+       "want": "history-extract"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 7,
+       "nodeCount": 0
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 0,
+       "visible": 0,
+       "note": "web-view 容器页无小程序侧业务节点（业务 UI 在 H5 模块内）"
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "note": "自建功能页/WebView 容器页不使用 text 字段，数据完整性由 stateCheck 断言"
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 409
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {
+        "h5Url": {
+         "ok": true,
+         "h5Url": "http://127.0.0.1:5180/extract.html?mode=history",
+         "wantMode": "history"
+        }
+       }
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {
+       "h5Url": {
+        "ok": true,
+        "h5Url": "http://127.0.0.1:5180/extract.html?mode=history",
+        "wantMode": "history"
+       }
+      },
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 3,
+     "realInteraction": null,
+     "geometry": "skipped",
+     "geometrySkipReason": "自建功能页（原创设计，无采集 DOM 证据矩形）"
+    }
+   }
+  },
+  "wallet": {
+   "route": "mine-package/pages/wallet/wallet",
+   "realPath": "pkg-mine/wallet/wallet",
+   "id": "wallet",
+   "states": {
+    "wallet": {
+     "compiled": true,
+     "trigger": "snapshot:onLoad(?state=)+mock:/api/wallet",
+     "screenshot": "verification/shots/native_wallet__wallet.png",
+     "sha256": "56500aa7205dd2717d0da9afac6af61d46efe14a5e554e2725101b25ef272533",
+     "pngBytes": 45834,
+     "pixelHash": {
+      "rgbaSha256": "4e9c40e5bb4983697947adec91bc069052431cc75d0079970105409e80a20321",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-mine/wallet/wallet",
+       "want": "pkg-mine/wallet/wallet"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "wallet",
+       "want": "wallet"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 6,
+       "nodeCount": 10
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 10,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "note": "自建功能页/WebView 容器页不使用 text 字段，数据完整性由 stateCheck 断言"
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 435
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {
+        "walletLoaded": {
+         "ok": true,
+         "balance": "¥12.80",
+         "coupons": 2
+        }
+       }
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {
+       "walletLoaded": {
+        "ok": true,
+        "balance": "¥12.80",
+        "coupons": 2
+       }
+      },
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 3,
+     "realInteraction": null,
+     "geometry": "skipped",
+     "geometrySkipReason": "自建功能页（原创设计，无采集 DOM 证据矩形）"
+    }
+   }
+  },
+  "recharge-vip": {
+   "route": "pages/recharge-vip/recharge-vip",
+   "realPath": "pkg-mine/recharge-vip/recharge-vip",
+   "id": "recharge-vip",
+   "states": {
+    "vip-service": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(vip-service 新人福利弹窗)+mock:/api/vip/plans",
+     "screenshot": "verification/shots/native_recharge-vip__vip-service.png",
+     "sha256": "46c367e6851e24b5c6e44a1122b42bf6853f6b1875ddccc346a699f608d867a8",
+     "pngBytes": 35679,
+     "pixelHash": {
+      "rgbaSha256": "5cb4a155ce4b67ee1d610df124e94596e670197cd98e3048f5c1158576a81f4e",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-mine/recharge-vip/recharge-vip",
+       "want": "pkg-mine/recharge-vip/recharge-vip"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "vip-service",
+       "want": "vip-service"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 10,
+       "nodeCount": 11
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 11,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "note": "自建功能页/WebView 容器页不使用 text 字段，数据完整性由 stateCheck 断言"
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 429
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {
+        "welfarePopup": {
+         "ok": true,
+         "showWelfare": true
+        },
+        "plansLoaded": {
+         "ok": true,
+         "plans": 1
+        }
+       }
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {
+       "welfarePopup": {
+        "ok": true,
+        "showWelfare": true
+       },
+       "plansLoaded": {
+        "ok": true,
+        "plans": 1
+       }
+      },
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 3,
+     "realInteraction": null,
+     "geometry": "skipped",
+     "geometrySkipReason": "自建功能页（原创设计，无采集 DOM 证据矩形）"
+    },
+    "vip-center": {
+     "compiled": true,
+     "trigger": "snapshot:applyState(vip-center 关闭福利弹窗)+mock:/api/vip/plans",
+     "screenshot": "verification/shots/native_recharge-vip__vip-center.png",
+     "sha256": "b285f8440e15ded384b00cbc242d0f465a0576312903b60e54b771977a489d9a",
+     "pngBytes": 36758,
+     "pixelHash": {
+      "rgbaSha256": "c7c53a3f6fe858e7c07560472a030e8ef8be3e1224976f22c72e1bfc4be0ea0e",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-mine/recharge-vip/recharge-vip",
+       "want": "pkg-mine/recharge-vip/recharge-vip"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "vip-center",
+       "want": "vip-center"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 10,
+       "nodeCount": 8
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 8,
+       "visible": 0
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "note": "自建功能页/WebView 容器页不使用 text 字段，数据完整性由 stateCheck 断言"
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 429
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {
+        "welfarePopup": {
+         "ok": true,
+         "showWelfare": false
+        },
+        "plansLoaded": {
+         "ok": true,
+         "plans": 1
+        }
+       }
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {
+       "welfarePopup": {
+        "ok": true,
+        "showWelfare": false
+       },
+       "plansLoaded": {
+        "ok": true,
+        "plans": 1
+       }
+      },
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 3,
+     "realInteraction": null,
+     "geometry": "skipped",
+     "geometrySkipReason": "自建功能页（原创设计，无采集 DOM 证据矩形）"
+    }
+   }
+  },
+  "order": {
+   "route": "tool-package/pages/order/index",
+   "realPath": "pkg-mine/order/order",
+   "id": "order",
+   "states": {
+    "records": {
+     "compiled": true,
+     "trigger": "webview-container:order.html",
+     "screenshot": "verification/shots/native_order__records.png",
+     "sha256": "d11e6c0bf02cea985756827e3fb63732ad781fd234afbcaba9c7b941ae85b551",
+     "pngBytes": 23174,
+     "pixelHash": {
+      "rgbaSha256": "b98161cc3e0db86172581921a2b78d8ed84abe39d9a908e1e3a4f8fb2c514573",
+      "width": 289,
+      "height": 625,
+      "rgbaBytes": 722500
+     },
+     "preShotAssert": {
+      "route": {
+       "ok": true,
+       "got": "pkg-mine/order/order",
+       "want": "pkg-mine/order/order"
+      },
+      "pageState": {
+       "ok": true,
+       "got": "records",
+       "want": "records"
+      },
+      "pageData": {
+       "ok": true,
+       "keys": 7,
+       "nodeCount": 0
+      },
+      "keyNodes": {
+       "ok": true,
+       "count": 0,
+       "visible": 0,
+       "note": "web-view 容器页无小程序侧业务节点（业务 UI 在 H5 模块内）"
+      },
+      "popupVisibility": {
+       "ok": true,
+       "detail": {}
+      },
+      "textValue": {
+       "ok": true,
+       "note": "自建功能页/WebView 容器页不使用 text 字段，数据完整性由 stateCheck 断言"
+      },
+      "scrollPosition": {
+       "ok": true,
+       "scrollTop": 0
+      },
+      "renderStable": {
+       "ok": true,
+       "stable": true,
+       "waitedMs": 417
+      },
+      "stateCheck": {
+       "ok": true,
+       "failed": [],
+       "checks": {
+        "h5Url": {
+         "ok": true,
+         "h5Url": "http://127.0.0.1:5180/order.html"
+        }
+       }
+      }
+     },
+     "preShotHardFail": [],
+     "stateCheck": {
+      "checks": {
+       "h5Url": {
+        "ok": true,
+        "h5Url": "http://127.0.0.1:5180/order.html"
+       }
+      },
+      "ok": true,
+      "failed": []
+     },
+     "scrollDiag": null,
+     "readyMs": 3,
+     "realInteraction": null,
+     "geometry": "skipped",
+     "geometrySkipReason": "自建功能页（原创设计，无采集 DOM 证据矩形）"
+    }
+   }
+  }
+ },
+ "hashGroups": {
+  "editor": [
+   {
+    "state": "default",
+    "sha256": "cf48302071902eb14e9f46c61e0f12e42f1331344a39b18f047c78394de6c6f4",
+    "expectDistinct": true
+   },
+   {
+    "state": "keyboard-collapsed",
+    "sha256": "dbf56becfb76883f21986c7b8bca717661403a7ca5349f1a6d95999f447a6b19",
+    "expectDistinct": true
+   },
+   {
+    "state": "multi-pronunciation",
+    "sha256": "788ab1060fe2bbeae99b9ad1567e80dcd705dfbdef9093d2a179dbb6d150599b",
+    "expectDistinct": true
+   },
+   {
+    "state": "pause-panel",
+    "sha256": "76bc9fcf46085070f1aa4ec0196de0f625ed97c40a6a3239f8793a0b79600287",
+    "expectDistinct": true
+   },
+   {
+    "state": "text-input",
+    "sha256": "4b54cc3b3f6920c69be38204b568e9b304de586895af34407447825c62a1c704",
+    "expectDistinct": true
+   },
+   {
+    "state": "voice-settings",
+    "sha256": "712a4498bd2bf529868df95fbe743e60f06e9ed0a6a9f03a8a4cbb43ce6e8ad4",
+    "expectDistinct": true
+   }
+  ],
+  "tool": [
+   {
+    "state": "default",
+    "sha256": "1e941684f57a053250634dee9be4940c611be58da41cda973e2119842837d42d",
+    "expectDistinct": true
+   },
+   {
+    "state": "scrolled",
+    "sha256": "a0c3ad28fb89743ab36a2ba1fccbf57f0b49f43e40d339e82d165ff474dc4103",
+    "expectDistinct": true
+   }
+  ],
+  "voice-shop": [
+   {
+    "state": "default",
+    "sha256": "9e1a1ff37f95c9fb4e5ed75c9a2b151ddbc75a4ec6768688248332eadacc3875",
+    "expectDistinct": false
+   }
+  ],
+  "voice-shop-store": [
+   {
+    "state": "tab-sound",
+    "sha256": "8c771f41823f970f0aa7f917e02685180a736fd69cce255b554ae79223cb62b0",
+    "expectDistinct": true
+   },
+   {
+    "state": "search-focus",
+    "sha256": "8c771f41823f970f0aa7f917e02685180a736fd69cce255b554ae79223cb62b0",
+    "expectDistinct": true
+   },
+   {
+    "state": "search-empty",
+    "sha256": "2e6133c334b23bff0a4882166782000ee10a9fc6bc2b9ca883d577317b5f7a60",
+    "expectDistinct": true
+   },
+   {
+    "state": "voice-detail",
+    "sha256": "d473c4beffa404fb707da39865c68729669bec4a744cc271a832c22bedb6428a",
+    "expectDistinct": true
+   }
+  ],
+  "mine-new": [
+   {
+    "state": "default",
+    "sha256": "61bfefe13bbcb4c4ab7a1403eb695b3a7673443f0389d3a750cc9ae24e247d68",
+    "expectDistinct": true
+   },
+   {
+    "state": "scrolled",
+    "sha256": "8771cf8e2758f960290f5af8d3176a64c1d2903beb1b0f4dc4ec326120747d69",
+    "expectDistinct": true
+   },
+   {
+    "state": "cdk-exchange",
+    "sha256": "9945209c248dc73c16171bd2f6fb2cbcea005141b9214e8579cec77d0d547317",
+    "expectDistinct": true
+   }
+  ],
+  "works": [
+   {
+    "state": "default",
+    "sha256": "395fefd7a62b3b966209f003357c3f3f7c68bea9f173a8134bfe59188a60d298",
+    "expectDistinct": false
+   }
+  ],
+  "account": [
+   {
+    "state": "default",
+    "sha256": "a328800a015cafd2ae17562aa9a73a4e5c3f2e2cd6b80f950649759dbaf8291f",
+    "expectDistinct": false
+   }
+  ],
+  "audition-web": [
+   {
+    "state": "default",
+    "sha256": "5fd39a071eabf5e37fe92dfeead0902d288cd98cfc658389b1755acaa6f6feb9",
+    "expectDistinct": false
+   }
+  ],
+  "watermark": [
+   {
+    "state": "onekey-parse",
+    "sha256": "9e182c11be6fc8152c646cf27a68c5b3ad92f9c4ca1cf4f1044951fcc86fffb2",
+    "expectDistinct": false
+   }
+  ],
+  "extract": [
+   {
+    "state": "link-extract-panel",
+    "sha256": "35cad2f8e9df494208fd3838fb0af24c93bca1518bc3e483358e1e0987259048",
+    "expectDistinct": true
+   },
+   {
+    "state": "file-extract-panel",
+    "sha256": "3fa10267885287cf45c0724ecb20e38079ddc18ab7fa4acb8dc191253ecd340d",
+    "expectDistinct": true
+   },
+   {
+    "state": "history-extract",
+    "sha256": "c854885fb1417fc6cff73c740e9b08c6e98ed7016edecd07b87571bb7f68f415",
+    "expectDistinct": true
+   }
+  ],
+  "wallet": [
+   {
+    "state": "wallet",
+    "sha256": "56500aa7205dd2717d0da9afac6af61d46efe14a5e554e2725101b25ef272533",
+    "expectDistinct": false
+   }
+  ],
+  "recharge-vip": [
+   {
+    "state": "vip-service",
+    "sha256": "46c367e6851e24b5c6e44a1122b42bf6853f6b1875ddccc346a699f608d867a8",
+    "expectDistinct": true
+   },
+   {
+    "state": "vip-center",
+    "sha256": "b285f8440e15ded384b00cbc242d0f465a0576312903b60e54b771977a489d9a",
+    "expectDistinct": true
+   }
+  ],
+  "order": [
+   {
+    "state": "records",
+    "sha256": "d11e6c0bf02cea985756827e3fb63732ad781fd234afbcaba9c7b941ae85b551",
+    "expectDistinct": false
+   }
+  ]
+ },
+ "needsReview": [],
+ "acceptedTransientPairs": [
+  {
+   "page": "voice-shop-store",
+   "states": [
+    "tab-sound",
+    "search-focus"
+   ],
+   "sha256": "8c771f41823f970f0aa7f917e02685180a736fd69cce255b554ae79223cb62b0",
+   "rgbaSha256": "5efe2778ecc9ec7e52db245c8cda3f12fd6e66e4978672143ee163d3ee6ab9e0",
+   "reason": "采集两状态仅差输入框聚焦后的闪烁光标（1px，live_capture/pages/pages__voice-shop__voice-shop/{tab-sound,search-focus}/screenshot.png）；原生模拟器截图为缩放图无法稳定捕获光标，改以真实 bindfocus 事件断言 inputFocused=true 验证聚焦",
+   "focusCheck": {
+    "ok": true,
+    "inputFocused": true,
+    "focusCount": 1
+   }
+  }
+ ],
+ "networkIsolation": {
+  "mockCallsBefore": 589,
+  "mockCallsAfter": 609,
+  "mockCallsDelta": 20,
+  "mockMissBefore": 2,
+  "mockMissAfter": 2,
+  "mockMissDelta": 0,
+  "missTail": [
+   "{\"at\":\"2026-12-18T11:53:40.068Z\",\"key\":\"GET /\",\"ip\":\"127.0.0.1\"}",
+   "{\"at\":\"2026-12-18T11:53:40.215Z\",\"key\":\"GET /favicon.ico\",\"ip\":\"127.0.0.1\"}"
+  ],
+  "externalUrlHits": [],
+  "forwardedExternalRequests": 0,
+  "policy": "交付代码仅请求 127.0.0.1:5195（本地 Mock）与 127.0.0.1:5180（本地 H5）；Mock 对未知 /api/* 返回 404 不转发；不访问生产服务"
+ },
+ "interactions": {
+  "editorInput": {
+   "text": "测试文本ABC",
+   "count": 7,
+   "ok": true
+  },
+  "editorState": {
+   "state": "voice-settings",
+   "ok": true,
+   "sha256": "b95831434ea7616fdf8c451ec585d2b6b41ab2e4d88db80200be10c55a76d427"
+  },
+  "tabNavigate": {
+   "to": "pkg-tool/tool/tool",
+   "ok": true
+  },
+  "searchFilter": {
+   "keyword": "魔云熙",
+   "hits": 1,
+   "visibleNodes": 0,
+   "ok": true,
+   "sha256": "067be1fa1a80a3824afa016f1dafc56e22ddb8ecdfc3301a8309dc9fc28f7ea8"
+  },
+  "watermarkParse": {
+   "mode": "event_handler_call(onInput/onParse/onHelp/onCloseHelp)",
+   "inputUrl": "https://example.com/video/1001",
+   "startedBusy": true,
+   "parseDone": true,
+   "ok": true,
+   "result": {
+    "busy": false,
+    "error": "",
+    "hasResult": true,
+    "formats": 3,
+    "title": "示例视频（匿名测试）"
+   },
+   "errorCase": {
+    "error": "该内容受权限或付费限制，离线重建不尝试绕过",
+    "hasResult": false
+   },
+   "invalidCase": {
+    "notice": "链接格式不正确（需 http/https 开头）",
+    "busy": false
+   },
+   "helpPopup": {
+    "open": true,
+    "closed": true
+   },
+   "screenshot": "verification/shots/native_interaction_watermark_result.png",
+   "sha256": "6ab0462461dad668bbbc0a81d578adcc09292481c74886721078d77d642cfdeb"
+  },
+  "walletTabs": {
+   "mode": "event_handler_call(onTab/onEntry)",
+   "init": {
+    "loading": false,
+    "error": "",
+    "balance": "¥12.80",
+    "tab": "coupons",
+    "coupons": 2,
+    "tx": 3
+   },
+   "toBills": "bills",
+   "toCoupons": "coupons",
+   "toBills2": "bills",
+   "rechargeEntry": {
+    "tab": "bills",
+    "state": "wallet"
+   },
+   "ok": true,
+   "screenshot": "verification/shots/native_interaction_wallet_bills.png",
+   "sha256": "0c8f112625cbb78d114ba84e01e1010780430ea25dfe5e24034ea1d51bafacdb"
+  },
+  "vipWelfareAndPlans": {
+   "mode": "event_handler_call(onGiveUpWelfare/onGroup/onSelectPlan/onBuy)",
+   "welfareOpen": {
+    "state": "vip-service",
+    "showWelfare": true,
+    "plans": 1,
+    "group": "premium",
+    "sel": "vip_premium",
+    "error": ""
+   },
+   "afterGiveUp": {
+    "state": "vip-center",
+    "showWelfare": false
+   },
+   "wordpack": {
+    "group": "wordpack",
+    "n": 2,
+    "groups": [
+     "wordpack"
+    ],
+    "sel0": "wordpack_5"
+   },
+   "standardSelect": {
+    "group": "standard",
+    "n": 1,
+    "sel": "vip_standard",
+    "want": "vip_standard"
+   },
+   "buyClick": {
+    "state": "vip-center",
+    "showWelfare": false
+   },
+   "ok": true,
+   "screenshot": "verification/shots/native_interaction_vip_welfare.png",
+   "sha256": "90e091a9106686dffb8980d453d07b1d0083d0622299c7d96865a3f7153dfed7"
+  },
+  "cdkRedeem": {
+   "mode": "event_handler_call(onSearchBusiness/onCdkRedeem/onCdkClose)",
+   "emptyCode": {
+    "err": "请输入CDK兑换码",
+    "msg": ""
+   },
+   "invalidCode": {
+    "err": "兑换码无效（离线 Mock 可用测试码 TEST-CDKO-0001）",
+    "msg": "",
+    "q": "INVALID-CODE-9"
+   },
+   "validCode": {
+    "err": "",
+    "msg": "兑换成功（模拟）：5 万字包（示例）",
+    "q": "TEST-CDKO-0001",
+    "state": "cdk-exchange"
+   },
+   "closed": {
+    "state": "default",
+    "q": "",
+    "err": ""
+   },
+   "ok": true,
+   "screenshot": "verification/shots/native_interaction_mine_cdk_redeem.png",
+   "sha256": "2dd8d492206b1a5273858815301066fbbdb676cab800240b41c741440bc977c2"
+  },
+  "voiceSearchAndDetail": {
+   "mode": "event_handler_call(onSearchBusiness/onSpeaker/closeSpeakerDetail)",
+   "searchHit": {
+    "hits": 1,
+    "err": "",
+    "state": "tab-sound"
+   },
+   "searchEmpty": {
+    "state": "search-empty",
+    "hits": 0,
+    "err": ""
+   },
+   "reset": {
+    "state": "tab-sound",
+    "q": ""
+   },
+   "detail": {
+    "visible": true,
+    "name": "魔云熙",
+    "hasSpeaker": true,
+    "err": ""
+   },
+   "closed": false,
+   "ok": true,
+   "screenshot": "verification/shots/native_interaction_voice_shop_store_detail.png",
+   "sha256": "02bbda652a211445ff152373cced28470c89e7924e682176717151f704f7ef22"
+  },
+  "webviewContainers": {
+   "mode": "container_navigation(applyState + onLoad query)",
+   "extractLink": {
+    "h5Url": "http://127.0.0.1:5180/extract.html?mode=link",
+    "mode": "link",
+    "state": "link-extract-panel",
+    "container": "mini-program-web-view"
+   },
+   "extractFile": {
+    "h5Url": "http://127.0.0.1:5180/extract.html?mode=file",
+    "mode": "file",
+    "state": "file-extract-panel"
+   },
+   "extractHistory": {
+    "h5Url": "http://127.0.0.1:5180/extract.html?mode=history",
+    "mode": "history",
+    "state": "history-extract"
+   },
+   "order": {
+    "h5Url": "http://127.0.0.1:5180/order.html",
+    "state": "records",
+    "container": "mini-program-web-view"
+   },
+   "ok": true
+  },
+  "scrollInteraction": {
+   "tool": {
+    "mode": "scroll-view scroll-top setData",
+    "initial": {
+     "scrollTop": 0,
+     "scrollHeight": 870,
+     "height": 844
+    },
+    "down": {
+     "scrollTop": 26,
+     "scrollHeight": 870,
+     "height": 844,
+     "overflow": "auto/auto",
+     "transform": "none"
+    },
+    "okDown": true,
+    "restored": {
+     "scrollTop": 0
+    },
+    "okUp": true,
+    "ok": true
+   },
+   "mine-new": {
+    "mode": "scroll-view scroll-top setData",
+    "initial": {
+     "scrollTop": 0,
+     "scrollHeight": 980,
+     "height": 844
+    },
+    "down": {
+     "scrollTop": 136,
+     "scrollHeight": 980,
+     "height": 844,
+     "overflow": "auto/auto",
+     "transform": "none"
+    },
+    "okDown": true,
+    "restored": {
+     "scrollTop": 0
+    },
+    "okUp": true,
+    "ok": true
+   }
+  }
+ },
+ "consoleErrors": [],
+ "exceptions": [],
+ "finishedAt": "2026-12-18T13:12:48.664Z",
+ "summary": {
+  "statesTotal": 27,
+  "statesCompiled": 27,
+  "pagesTotal": 13,
+  "customPages": 5,
+  "webviewStates": 4,
+  "needsReviewCount": 0,
+  "hardFailStates": 0,
+  "stateCheckFails": [],
+  "pngPixelHashStates": 27,
+  "rgbaCollisionCount": 0,
+  "rgbaCollisions": [],
+  "acceptedTransientPairs": [
+   {
+    "page": "voice-shop-store",
+    "states": [
+     "tab-sound",
+     "search-focus"
+    ],
+    "focusChecked": true
+   }
+  ],
+  "interactionsTotal": 11,
+  "interactionFailures": [],
+  "externalUrlHits": 0,
+  "mockCallsDelta": 20,
+  "mockMissDelta": 0,
+  "consoleErrorOrWarnCount": 0,
+  "exceptionsCount": 0,
+  "verdict": "PASS"
+ }
+}

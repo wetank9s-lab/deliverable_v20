@@ -1,0 +1,4 @@
+/* V17：我的页 CDK 兑换本地提示（原创设计） */
+.v17-cdk-msg{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);max-width:300px;padding:8px 14px;border-radius:8px;font-size:12px;line-height:1.4;z-index:4000;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.12)}
+.v17-cdk-msg.is-ok{background:#eafaf1;color:#12805c;border:1px solid #b7ecd2}
+.v17-cdk-msg.is-err{background:#fff2f2;color:#d64545;border:1px solid #ffd1d1}

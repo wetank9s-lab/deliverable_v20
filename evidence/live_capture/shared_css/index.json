@@ -1,0 +1,78 @@
+{
+ "generatedAt": "2026-12-13T13:35:55.911Z",
+ "note": "各状态 styles.css 的 SHA-256 归并结果：相同哈希即完全相同文件，可共用一份。",
+ "uniqueFiles": 7,
+ "totalStates": 13,
+ "byState": {
+  "mine-package__pages__account__account/default": "56dd962c88d8d7a07f88d30ec86f90342922be09115f413f6f2318402e19a9da",
+  "pages__audition-web__audition-web/default": "4db28bcf349c00be86c35f822641b1c0fc3b4829a2ff4281166e91b1a95f05a0",
+  "pages__editor__editor/default": "9ebd1bd1313475734d8526afcca6f366d7cfda7058d9d7b5eed25874a8aae2d2",
+  "pages__editor__editor/keyboard-collapsed": "9ebd1bd1313475734d8526afcca6f366d7cfda7058d9d7b5eed25874a8aae2d2",
+  "pages__editor__editor/multi-pronunciation": "9ebd1bd1313475734d8526afcca6f366d7cfda7058d9d7b5eed25874a8aae2d2",
+  "pages__editor__editor/pause-panel": "9ebd1bd1313475734d8526afcca6f366d7cfda7058d9d7b5eed25874a8aae2d2",
+  "pages__editor__editor/text-input": "9ebd1bd1313475734d8526afcca6f366d7cfda7058d9d7b5eed25874a8aae2d2",
+  "pages__editor__editor/voice-settings": "9ebd1bd1313475734d8526afcca6f366d7cfda7058d9d7b5eed25874a8aae2d2",
+  "pages__mine-new__mine-new/default": "085792345cf332151653718b9fd426f6c92c47a0452b34e1517b6e59ff32bb00",
+  "pages__mine-new__mine-new/scrolled": "085792345cf332151653718b9fd426f6c92c47a0452b34e1517b6e59ff32bb00",
+  "pages__tool__tool/default": "cbdc5e1e058676f4ade8833d40e6450131628f9b03c88dac67ce68449f2742d4",
+  "pages__voice-shop__voice-shop/default": "3d59f18829c67dab2791a8c14e64cb6ec7f5eafe2c02528639042f10379d607c",
+  "pages__voice-shop__voice-shop/tab-sound": "fda0e0576dddc7cd1f14f4b10e517386d073d78c8e639c2253c4acd8c1e5ae57"
+ },
+ "files": [
+  {
+   "sha256": "9ebd1bd1313475734d8526afcca6f366d7cfda7058d9d7b5eed25874a8aae2d2",
+   "bytes": 565773,
+   "states": [
+    "pages__editor__editor/default",
+    "pages__editor__editor/keyboard-collapsed",
+    "pages__editor__editor/multi-pronunciation",
+    "pages__editor__editor/pause-panel",
+    "pages__editor__editor/text-input",
+    "pages__editor__editor/voice-settings"
+   ]
+  },
+  {
+   "sha256": "085792345cf332151653718b9fd426f6c92c47a0452b34e1517b6e59ff32bb00",
+   "bytes": 538239,
+   "states": [
+    "pages__mine-new__mine-new/default",
+    "pages__mine-new__mine-new/scrolled"
+   ]
+  },
+  {
+   "sha256": "56dd962c88d8d7a07f88d30ec86f90342922be09115f413f6f2318402e19a9da",
+   "bytes": 521537,
+   "states": [
+    "mine-package__pages__account__account/default"
+   ]
+  },
+  {
+   "sha256": "4db28bcf349c00be86c35f822641b1c0fc3b4829a2ff4281166e91b1a95f05a0",
+   "bytes": 520869,
+   "states": [
+    "pages__audition-web__audition-web/default"
+   ]
+  },
+  {
+   "sha256": "cbdc5e1e058676f4ade8833d40e6450131628f9b03c88dac67ce68449f2742d4",
+   "bytes": 526729,
+   "states": [
+    "pages__tool__tool/default"
+   ]
+  },
+  {
+   "sha256": "3d59f18829c67dab2791a8c14e64cb6ec7f5eafe2c02528639042f10379d607c",
+   "bytes": 591862,
+   "states": [
+    "pages__voice-shop__voice-shop/default"
+   ]
+  },
+  {
+   "sha256": "fda0e0576dddc7cd1f14f4b10e517386d073d78c8e639c2253c4acd8c1e5ae57",
+   "bytes": 591861,
+   "states": [
+    "pages__voice-shop__voice-shop/tab-sound"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1538 @@
+{
+ "at": "2026-12-18T13:08:18.611Z",
+ "version": "V18",
+ "tool": "Chromium(playwright-core) 414x653 DPR2(828x1306) + vite dev 5180 + offline mock 5195",
+ "mockHealth": {
+  "ok": true,
+  "mode": "offline-mock",
+  "version": "v19",
+  "production": false,
+  "capabilities": {
+   "mediaParsing": false,
+   "durationValidation": "request-field-only",
+   "extraction": "mock-local",
+   "invoicing": "mock-only"
+  }
+ },
+ "checks": [
+  {
+   "group": "structure",
+   "name": "link: 无自绘导航栏/重复标题",
+   "ok": true,
+   "detail": {
+    "title": "文案提取",
+    "hasTitleWord": false
+   }
+  },
+  {
+   "group": "structure",
+   "name": "link: 占位文案为参考产品全文（20 分钟限制）",
+   "ok": true
+  },
+  {
+   "group": "structure",
+   "name": "link: 页面标题",
+   "ok": true
+  },
+  {
+   "group": "extract-link",
+   "name": "空提交 → 行内提示",
+   "ok": true,
+   "detail": "请输入需要提取的链接"
+  },
+  {
+   "group": "extract-link",
+   "name": "非 http(s) 链接 → 行内提示",
+   "ok": true,
+   "detail": "链接需以 http:// 或 https:// 开头"
+  },
+  {
+   "group": "extract-link",
+   "name": "粘贴按钮读取剪贴板",
+   "ok": true,
+   "detail": {
+    "value": "https://v.example.com/work/1001",
+    "notice": ""
+   }
+  },
+  {
+   "group": "extract-link",
+   "name": "空剪贴板 → 行内提示",
+   "ok": true,
+   "detail": "剪贴板为空，请先复制视频链接"
+  },
+  {
+   "group": "extract-link",
+   "name": "清空按钮重置输入",
+   "ok": true
+  },
+  {
+   "group": "extract-link",
+   "name": "不支持链接 → 错误态（422）",
+   "ok": true,
+   "detail": "暂不支持该平台的链接\n\n重新提取"
+  },
+  {
+   "group": "extract-link",
+   "name": "错误态提供重试按钮",
+   "ok": true
+  },
+  {
+   "group": "extract-link",
+   "name": "加载态：按钮禁用且文案变为提取中",
+   "ok": true,
+   "detail": {
+    "disabled": true,
+    "label": "提取中…"
+   }
+  },
+  {
+   "group": "extract-link",
+   "name": "加载 → 成功态结果",
+   "ok": true,
+   "detail": {
+    "title": "示例链接内容（匿名测试）",
+    "len": 76
+   }
+  },
+  {
+   "group": "extract-link",
+   "name": "复制结果到剪贴板",
+   "ok": true,
+   "detail": {
+    "notice": "已复制到剪贴板",
+    "clipLen": 76
+   }
+  },
+  {
+   "group": "extract-link",
+   "name": "修改链接后重新提取",
+   "ok": true
+  },
+  {
+   "group": "extract-link",
+   "name": "清空同时清除结果态",
+   "ok": true
+  },
+  {
+   "group": "extract-link",
+   "name": "500 错误态 → 重试恢复",
+   "ok": true,
+   "detail": "模拟服务异常，请重试\n\n重新提取"
+  },
+  {
+   "group": "extract-link",
+   "name": "非法 mode 回落链接提取",
+   "ok": true
+  },
+  {
+   "group": "structure",
+   "name": "file: 无自绘导航栏/重复标题",
+   "ok": true
+  },
+  {
+   "group": "extract-file",
+   "name": "文件选择器仅接受 MP4",
+   "ok": true,
+   "detail": ".mp4,video/mp4"
+  },
+  {
+   "group": "extract-file",
+   "name": "默认态提示文案（参考产品）",
+   "ok": true
+  },
+  {
+   "group": "extract-file",
+   "name": "未选文件 → 行内提示，不发请求",
+   "ok": true,
+   "detail": {
+    "notice": "请先选择需要提取的文件",
+    "posts": 0
+   }
+  },
+  {
+   "group": "extract-file",
+   "name": "非 MP4 文件被拒绝并清空选择",
+   "ok": true,
+   "detail": {
+    "notice": "仅支持 MP4 格式文件（时长限 20 分钟以内）"
+   }
+  },
+  {
+   "group": "extract-file",
+   "name": "真实 MP4（3s）：显示文件名/大小/时长",
+   "ok": true,
+   "detail": {
+    "meta": "2 KB · 00:03"
+   }
+  },
+  {
+   "group": "extract-file",
+   "name": "加载态：按钮禁用且文案变为提取中",
+   "ok": true,
+   "detail": {
+    "disabled": true,
+    "label": "提取中…"
+   }
+  },
+  {
+   "group": "extract-file",
+   "name": "上传 → 成功态（含时长 00:03）",
+   "ok": true,
+   "detail": {
+    "title": "示例音频转写（匿名测试）",
+    "hasDur": true
+   }
+  },
+  {
+   "group": "extract-file",
+   "name": "移除文件回到初始上传态",
+   "ok": true
+  },
+  {
+   "group": "extract-file",
+   "name": "超过 20 分钟（真实 21min MP4）→ 拦截且不发请求",
+   "ok": true,
+   "detail": {
+    "meta": "18 KB · 21:00",
+    "notice": "文件时长超过 20 分钟（上限 20:00），请裁剪后重试",
+    "postsDelta": 0
+   }
+  },
+  {
+   "group": "extract-file",
+   "name": "无法解析时长的 .mp4 交给服务端；服务端 422 超时长 → 错误态",
+   "ok": true,
+   "detail": {
+    "meta": "2 KB",
+    "err": "文件时长超过 20 分钟（上限 20:00），请裁剪后重试\n\n重试"
+   }
+  },
+  {
+   "group": "extract-file",
+   "name": "服务端拒绝后重试（时长由服务端默认 96s 返回）→ 成功",
+   "ok": true,
+   "detail": {
+    "meta": "示例音频转写（匿名测试）"
+   }
+  },
+  {
+   "group": "extract-file",
+   "name": "网络中断 → 错误态（本地 Mock 提示）→ 重试恢复",
+   "ok": true,
+   "detail": "无法连接本地 Mock 服务（请确认 127.0.0.1:5195 已启动）\n\n重试"
+  },
+  {
+   "group": "structure",
+   "name": "history: 无自绘导航栏/重复标题",
+   "ok": true
+  },
+  {
+   "group": "extract-history",
+   "name": "列表加载 Mock 历史（2 条）",
+   "ok": true,
+   "detail": {
+    "items": 2
+   }
+  },
+  {
+   "group": "extract-history",
+   "name": "类型下拉：全部类型/链接/文件",
+   "ok": true
+  },
+  {
+   "group": "extract-history",
+   "name": "筛选「链接」→ 1 条，标签与筛选文案同步",
+   "ok": true
+  },
+  {
+   "group": "extract-history",
+   "name": "筛选「文件」→ 1 条",
+   "ok": true
+  },
+  {
+   "group": "extract-history",
+   "name": "恢复「全部类型」→ 2 条",
+   "ok": true
+  },
+  {
+   "group": "extract-history",
+   "name": "日期下拉：全部日期/近7天/近30天/近90天",
+   "ok": true
+  },
+  {
+   "group": "extract-history",
+   "name": "筛选无结果 → 空态 + 重置筛选",
+   "ok": true
+  },
+  {
+   "group": "extract-history",
+   "name": "重置筛选 → 恢复全部 2 条",
+   "ok": true
+  },
+  {
+   "group": "extract-history",
+   "name": "筛选「近 30 天」按创建时间过滤",
+   "ok": true,
+   "detail": {
+    "items": 2
+   }
+  },
+  {
+   "group": "extract-history",
+   "name": "点击记录 → 详情页（路由 ?id=）",
+   "ok": true,
+   "detail": {
+    "url": "/extract.html?mode=history&id=h-0001",
+    "title": "示例链接内容（匿名测试）"
+   }
+  },
+  {
+   "group": "navigation",
+   "name": "详情页浏览器后退 → 返回列表",
+   "ok": true,
+   "detail": {
+    "url": "/extract.html?mode=history"
+   }
+  },
+  {
+   "group": "navigation",
+   "name": "详情页页内返回按钮 → 返回列表",
+   "ok": true,
+   "detail": {
+    "url": "/extract.html?mode=history"
+   }
+  },
+  {
+   "group": "navigation",
+   "name": "详情深链直开 + 返回列表",
+   "ok": true,
+   "detail": {
+    "title": "示例音频转写（匿名测试）"
+   }
+  },
+  {
+   "group": "extract-history",
+   "name": "不存在的记录 id → 缺失提示",
+   "ok": true
+  },
+  {
+   "group": "navigation",
+   "name": "缺失页返回列表",
+   "ok": true
+  },
+  {
+   "group": "extract-history",
+   "name": "右下角 + 打开提取方式弹层",
+   "ok": true
+  },
+  {
+   "group": "extract-history",
+   "name": "取消关闭弹层",
+   "ok": true
+  },
+  {
+   "group": "navigation",
+   "name": "+ → 文件提取文案：路由切换 mode=file",
+   "ok": true,
+   "detail": {
+    "url": "/extract.html?mode=file"
+   }
+  },
+  {
+   "group": "navigation",
+   "name": "浏览器后退回到提取历史",
+   "ok": true,
+   "detail": {
+    "url": "/extract.html?mode=history"
+   }
+  },
+  {
+   "group": "navigation",
+   "name": "+ → 链接提取文案：路由切换 mode=link",
+   "ok": true,
+   "detail": {
+    "url": "/extract.html?mode=link"
+   }
+  },
+  {
+   "group": "navigation",
+   "name": "浏览器后退回到提取历史（link → history）",
+   "ok": true
+  },
+  {
+   "group": "extract-history",
+   "name": "加载态（延迟响应）→ 列表",
+   "ok": true
+  },
+  {
+   "group": "extract-history",
+   "name": "网络错误 → 错误态 → 重试恢复",
+   "ok": true,
+   "detail": "无法连接本地 Mock 服务（请确认 127.0.0.1:5195 已启动）\n\n重试"
+  },
+  {
+   "group": "extract-history",
+   "name": "空态文案与参考产品一致",
+   "ok": true,
+   "detail": "暂无内容,点击右下角 + 号开始提取吧~"
+  },
+  {
+   "group": "order",
+   "name": "默认路由规范化：tab=invoiceable & 当前月份",
+   "ok": true,
+   "detail": {
+    "url": "/order.html?tab=invoiceable&month=2026-12",
+    "curMonth": "2026-12"
+   }
+  },
+  {
+   "group": "structure",
+   "name": "records: 无自绘导航栏/重复标题",
+   "ok": true
+  },
+  {
+   "group": "order",
+   "name": "当前月无订单 → 空态文案/重新选择时间/统计栏",
+   "ok": true,
+   "detail": {
+    "title": "没有找到 2026-12 的相关记录",
+    "sum": "0 个订单，共 0.00元"
+   }
+  },
+  {
+   "group": "order",
+   "name": "三段标签：可开票/已开票/其他 + 激活态",
+   "ok": true,
+   "detail": {
+    "month": "2026 (12月)"
+   }
+  },
+  {
+   "group": "order",
+   "name": "2026-12 空态（参考截图状态）",
+   "ok": true,
+   "detail": {
+    "label": "2026 (12月)"
+   }
+  },
+  {
+   "group": "order",
+   "name": "重新选择时间 → 月份弹层（近 12 个月）",
+   "ok": true,
+   "detail": {
+    "opts": 12
+   }
+  },
+  {
+   "group": "order",
+   "name": "选择 2026-11 → 可开票订单 1 条，统计栏 1 个订单共 19.90元",
+   "ok": true,
+   "detail": {
+    "sum": "1 个订单，共 19.90元",
+    "label": "2026 (11月)"
+   }
+  },
+  {
+   "group": "order",
+   "name": "切换月份写入地址栏（replace，不堆历史）",
+   "ok": true,
+   "detail": {
+    "url": "/order.html?tab=invoiceable&month=2026-11"
+   }
+  },
+  {
+   "group": "order",
+   "name": "展开订单详情：订单号/时间/金额/未开票/免责声明",
+   "ok": true,
+   "detail": {
+    "detail": "订单号：MOCK202611020001\n\n下单时间：2026-11-02 10:20\n\n金额：¥19.90（已完成）\n\n该订单尚未开票\n\n本页仅展示本地模拟记录，不提供退款 / "
+   }
+  },
+  {
+   "group": "order",
+   "name": "申请开票：仅提示离线 Mock 不接入真实开票",
+   "ok": true,
+   "detail": "离线 Mock 不接入真实开票（仅演示，不会产生真实开票）"
+  },
+  {
+   "group": "order",
+   "name": "再次点击收起详情",
+   "ok": true
+  },
+  {
+   "group": "order",
+   "name": "已开票订单 → 1 条（2026-11 字数包）",
+   "ok": true,
+   "detail": {
+    "item": "5 万字包（示例） ¥9.90 字数包 2026-11-18 21:05 已完成"
+   }
+  },
+  {
+   "group": "order",
+   "name": "已开票订单详情含发票号码/开票时间，且不显示申请开票",
+   "ok": true
+  },
+  {
+   "group": "order",
+   "name": "其他订单 → 1 条退款记录（-¥9.90）",
+   "ok": true,
+   "detail": {
+    "sum": "1 个订单，共 -9.90元",
+    "item": "测试退款（示例） -¥9.90 其他 2026-11-19 09:12 已退款"
+   }
+  },
+  {
+   "group": "order",
+   "name": "切回可开票订单 → 1 条",
+   "ok": true
+  },
+  {
+   "group": "order",
+   "name": "开票历史页：1 条已开票记录（发票号/开票时间/订单号/金额）",
+   "ok": true,
+   "detail": {
+    "item": "5 万字包（示例） ¥9.90 发票号码：MOCK-INV-202611200001 开票时间：2026-11-20 14:30 订单号：MOCK2026111"
+   }
+  },
+  {
+   "group": "navigation",
+   "name": "开票历史页内返回 → 回到消费记录原标签/月份",
+   "ok": true,
+   "detail": {
+    "url": "/order.html?tab=invoiceable&month=2026-11"
+   }
+  },
+  {
+   "group": "navigation",
+   "name": "开票历史浏览器后退 → 回到消费记录",
+   "ok": true,
+   "detail": {
+    "url": "/order.html?tab=invoiceable&month=2026-11"
+   }
+  },
+  {
+   "group": "navigation",
+   "name": "开票历史深链直开 → 页内返回落到消费记录（replace）",
+   "ok": true,
+   "detail": {
+    "url": "/order.html?tab=invoiceable&month=2026-11"
+   }
+  },
+  {
+   "group": "order",
+   "name": "开票历史空态",
+   "ok": true
+  },
+  {
+   "group": "order",
+   "name": "开票历史网络错误 → 错误态 → 重试恢复",
+   "ok": true
+  },
+  {
+   "group": "order",
+   "name": "深链 ?tab=other&month=2026-11 直达",
+   "ok": true
+  },
+  {
+   "group": "order",
+   "name": "非法 tab/month 参数规范化为默认值",
+   "ok": true,
+   "detail": {
+    "url": "/order.html?tab=invoiceable&month=2026-12"
+   }
+  },
+  {
+   "group": "order",
+   "name": "加载态（延迟响应）→ 列表",
+   "ok": true
+  },
+  {
+   "group": "order",
+   "name": "网络错误 → 错误态 → 重试恢复",
+   "ok": true,
+   "detail": "无法连接本地 Mock 服务（请确认 127.0.0.1:5195 已启动）\n\n重试"
+  },
+  {
+   "group": "isolation",
+   "name": "非本地 api 参数被忽略并回退本机 Mock，结果仍成功",
+   "ok": true,
+   "detail": {
+    "nonLocal": []
+   }
+  },
+  {
+   "group": "refcompare",
+   "name": "link 卡片/主按钮几何位置与参考一致（±3px）",
+   "ok": true,
+   "detail": {
+    "card": {
+     "ref": [
+      13,
+      13,
+      400,
+      194
+     ],
+     "cur": [
+      13,
+      13,
+      400,
+      193
+     ]
+    },
+    "cta": {
+     "ref": [
+      35,
+      212,
+      378,
+      257
+     ],
+     "cur": [
+      35,
+      212,
+      378,
+      257
+     ]
+    }
+   }
+  },
+  {
+   "group": "refcompare",
+   "name": "link 像素差 MAE ≤ 3.5 且差异像素 ≤ 7%",
+   "ok": true,
+   "detail": {
+    "mae": 1.83,
+    "badPct": 3.78,
+    "badPixels": 10231
+   }
+  },
+  {
+   "group": "refcompare",
+   "name": "file 卡片几何与上传云图标（70×50）位置与参考一致（±5px）",
+   "ok": true,
+   "detail": {
+    "card": {
+     "ref": [
+      13,
+      13,
+      400,
+      194
+     ],
+     "cur": [
+      13,
+      13,
+      400,
+      193
+     ]
+    },
+    "cloud": {
+     "ref": [
+      172,
+      42,
+      241,
+      91
+     ],
+     "cur": [
+      173,
+      43,
+      240,
+      88
+     ]
+    }
+   }
+  },
+  {
+   "group": "refcompare",
+   "name": "file 像素差 MAE ≤ 2.5 且差异像素 ≤ 5%",
+   "ok": true,
+   "detail": {
+    "mae": 0.79,
+    "badPct": 1.36,
+    "badPixels": 3674
+   }
+  },
+  {
+   "group": "refcompare",
+   "name": "history 空态文案位置与参考一致（±3px）",
+   "ok": true,
+   "detail": {
+    "ref": [
+     83,
+     352,
+     327,
+     365
+    ],
+    "cur": [
+     84,
+     351,
+     327,
+     364
+    ]
+   }
+  },
+  {
+   "group": "refcompare",
+   "name": "history 悬浮 + 按钮水平位置/尺寸与参考一致（±3px）；V19 修正为完整可见不裁切",
+   "ok": true,
+   "detail": {
+    "ref": [
+     354,
+     631,
+     399,
+     652
+    ],
+    "cur": [
+     354,
+     585,
+     399,
+     630
+    ]
+   }
+  },
+  {
+   "group": "refcompare",
+   "name": "history 筛选条中间分隔线位置一致（±2px）",
+   "ok": true,
+   "detail": {
+    "ref": [
+     207,
+     6,
+     207,
+     53
+    ],
+    "cur": [
+     207,
+     6,
+     207,
+     53
+    ]
+   }
+  },
+  {
+   "group": "refcompare",
+   "name": "history 像素差 MAE ≤ 3 且差异像素 ≤ 5%",
+   "ok": true,
+   "detail": {
+    "mae": 1.94,
+    "badPct": 1.93,
+    "badPixels": 5227
+   }
+  },
+  {
+   "group": "refcompare",
+   "name": "records 空态三段（插画/文案/重新选择时间）位置与参考一致",
+   "ok": true,
+   "detail": {
+    "ref": [
+     [
+      285,
+      389,
+      135,
+      275
+     ],
+     [
+      404,
+      420,
+      89,
+      324
+     ],
+     [
+      462,
+      477,
+      161,
+      251
+     ]
+    ],
+    "cur": [
+     [
+      286,
+      384,
+      141,
+      276
+     ],
+     [
+      403,
+      420,
+      92,
+      321
+     ],
+     [
+      463,
+      477,
+      162,
+      251
+     ]
+    ]
+   }
+  },
+  {
+   "group": "refcompare",
+   "name": "records 分段标签激活块位置一致（±3px）",
+   "ok": true,
+   "detail": {
+    "ref": [
+     22,
+     17,
+     144,
+     60
+    ],
+    "cur": [
+     22,
+     17,
+     144,
+     60
+    ]
+   }
+  },
+  {
+   "group": "refcompare",
+   "name": "records 月份文案位置一致（±3px）",
+   "ok": true,
+   "detail": {
+    "ref": [
+     14,
+     83,
+     135,
+     98
+    ],
+    "cur": [
+     15,
+     83,
+     132,
+     98
+    ]
+   }
+  },
+  {
+   "group": "refcompare",
+   "name": "records 底部统计栏位置/高度与参考一致（±2px）",
+   "ok": true,
+   "detail": {
+    "ref": [
+     590,
+     630
+    ],
+    "cur": [
+     589,
+     630
+    ]
+   }
+  },
+  {
+   "group": "refcompare",
+   "name": "records 统计文案位置一致（±5px）",
+   "ok": true,
+   "detail": {
+    "ref": [
+     22,
+     604,
+     171,
+     620
+    ],
+    "cur": [
+     22,
+     603,
+     168,
+     619
+    ]
+   }
+  },
+  {
+   "group": "refcompare",
+   "name": "records 像素差 MAE ≤ 4.5 且差异像素 ≤ 8%（原创重绘插画）",
+   "ok": true,
+   "detail": {
+    "mae": 2.86,
+    "badPct": 4.08,
+    "badPixels": 11028
+   }
+  },
+  {
+   "group": "isolation",
+   "name": "全部请求仅访问本地 127.0.0.1:5180 / 5195",
+   "ok": true,
+   "detail": {
+    "total": 394,
+    "hosts": [
+     "127.0.0.1:5180",
+     "127.0.0.1:5195"
+    ],
+    "external": []
+   }
+  },
+  {
+   "group": "console",
+   "name": "无未捕获页面异常",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "group": "console",
+   "name": "无非预期 console.error",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "group": "console",
+   "name": "网络错误日志仅来自错误态用例（404/415/422/500/ERR_FAILED）",
+   "ok": true,
+   "detail": {
+    "count": 7,
+    "sample": [
+     "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)",
+     "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+     "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)",
+     "Failed to load resource: net::ERR_FAILED"
+    ]
+   }
+  }
+ ],
+ "total": 99,
+ "failed": 0,
+ "groups": {
+  "structure": {
+   "total": 6,
+   "failed": 0
+  },
+  "extract-link": {
+   "total": 14,
+   "failed": 0
+  },
+  "extract-file": {
+   "total": 12,
+   "failed": 0
+  },
+  "extract-history": {
+   "total": 16,
+   "failed": 0
+  },
+  "navigation": {
+   "total": 11,
+   "failed": 0
+  },
+  "order": {
+   "total": 21,
+   "failed": 0
+  },
+  "isolation": {
+   "total": 2,
+   "failed": 0
+  },
+  "refcompare": {
+   "total": 14,
+   "failed": 0
+  },
+  "console": {
+   "total": 3,
+   "failed": 0
+  }
+ },
+ "refCompare": {
+  "cmp_link": {
+   "mae": 1.83,
+   "badPct": 3.78,
+   "badPixels": 10231,
+   "ref": "pages__tool__tool/link-extract-panel/screenshot.png",
+   "shot": "verification/shots/wv_v18_cmp_link.png",
+   "shotDpr": [
+    828,
+    1306
+   ],
+   "comparedSize": [
+    414,
+    653
+   ]
+  },
+  "cmp_file": {
+   "mae": 0.79,
+   "badPct": 1.36,
+   "badPixels": 3674,
+   "ref": "pages__tool__tool/file-extract-panel/screenshot.png",
+   "shot": "verification/shots/wv_v18_cmp_file.png",
+   "shotDpr": [
+    828,
+    1306
+   ],
+   "comparedSize": [
+    414,
+    653
+   ]
+  },
+  "cmp_history": {
+   "mae": 1.94,
+   "badPct": 1.93,
+   "badPixels": 5227,
+   "ref": "pages__tool__tool/history-extract/screenshot.png",
+   "shot": "verification/shots/wv_v18_cmp_history.png",
+   "shotDpr": [
+    828,
+    1306
+   ],
+   "comparedSize": [
+    414,
+    653
+   ]
+  },
+  "cmp_records": {
+   "mae": 2.86,
+   "badPct": 4.08,
+   "badPixels": 11028,
+   "ref": "pages__mine-new__mine-new/records/screenshot.png",
+   "shot": "verification/shots/wv_v18_cmp_records.png",
+   "shotDpr": [
+    828,
+    1306
+   ],
+   "comparedSize": [
+    414,
+    653
+   ]
+  }
+ },
+ "geometry": {
+  "link": {
+   "card": {
+    "ref": [
+     13,
+     13,
+     400,
+     194
+    ],
+    "cur": [
+     13,
+     13,
+     400,
+     193
+    ]
+   },
+   "cta": {
+    "ref": [
+     35,
+     212,
+     378,
+     257
+    ],
+    "cur": [
+     35,
+     212,
+     378,
+     257
+    ]
+   }
+  },
+  "file": {
+   "card": {
+    "ref": [
+     13,
+     13,
+     400,
+     194
+    ],
+    "cur": [
+     13,
+     13,
+     400,
+     193
+    ]
+   },
+   "cloud": {
+    "ref": [
+     172,
+     42,
+     241,
+     91
+    ],
+    "cur": [
+     173,
+     43,
+     240,
+     88
+    ]
+   }
+  },
+  "history": {
+   "emptyText": {
+    "ref": [
+     83,
+     352,
+     327,
+     365
+    ],
+    "cur": [
+     84,
+     351,
+     327,
+     364
+    ]
+   },
+   "fab": {
+    "ref": [
+     354,
+     631,
+     399,
+     652
+    ],
+    "cur": [
+     354,
+     585,
+     399,
+     630
+    ]
+   },
+   "divider": {
+    "ref": [
+     207,
+     6,
+     207,
+     53
+    ],
+    "cur": [
+     207,
+     6,
+     207,
+     53
+    ]
+   }
+  },
+  "records": {
+   "segments": {
+    "ref": [
+     [
+      285,
+      389,
+      135,
+      275
+     ],
+     [
+      404,
+      420,
+      89,
+      324
+     ],
+     [
+      462,
+      477,
+      161,
+      251
+     ]
+    ],
+    "cur": [
+     [
+      286,
+      384,
+      141,
+      276
+     ],
+     [
+      403,
+      420,
+      92,
+      321
+     ],
+     [
+      463,
+      477,
+      162,
+      251
+     ]
+    ]
+   },
+   "footerBar": {
+    "ref": [
+     590,
+     630
+    ],
+    "cur": [
+     589,
+     630
+    ]
+   },
+   "activeTab": {
+    "ref": [
+     22,
+     17,
+     144,
+     60
+    ],
+    "cur": [
+     22,
+     17,
+     144,
+     60
+    ]
+   },
+   "monthLabel": {
+    "ref": [
+     14,
+     83,
+     135,
+     98
+    ],
+    "cur": [
+     15,
+     83,
+     132,
+     98
+    ]
+   },
+   "sumText": {
+    "ref": [
+     22,
+     604,
+     171,
+     620
+    ],
+    "cur": [
+     22,
+     603,
+     168,
+     619
+    ]
+   }
+  }
+ },
+ "screenshots": {
+  "link_default": {
+   "file": "verification/shots/wv_v18_link_default.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 71584,
+   "sha256": "2256202e55e18a16",
+   "at": "2026-12-18T13:08:00.333Z"
+  },
+  "link_inline_error": {
+   "file": "verification/shots/wv_v18_link_inline_error.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 80217,
+   "sha256": "47de521000604eb8",
+   "at": "2026-12-18T13:08:00.473Z"
+  },
+  "link_error": {
+   "file": "verification/shots/wv_v18_link_error.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 49264,
+   "sha256": "37071f1b948ee09a",
+   "at": "2026-12-18T13:08:01.453Z"
+  },
+  "link_loading": {
+   "file": "verification/shots/wv_v18_link_loading.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 43335,
+   "sha256": "5e584b6683ed4364",
+   "at": "2026-12-18T13:08:01.603Z"
+  },
+  "link_success": {
+   "file": "verification/shots/wv_v18_link_success.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 97930,
+   "sha256": "b4d3e08ec2821be2",
+   "at": "2026-12-18T13:08:03.039Z"
+  },
+  "file_default": {
+   "file": "verification/shots/wv_v18_file_default.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 41006,
+   "sha256": "10bff8ad7f807ce2",
+   "at": "2026-12-18T13:08:03.668Z"
+  },
+  "file_selected": {
+   "file": "verification/shots/wv_v18_file_selected.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 37502,
+   "sha256": "022424149354adcd",
+   "at": "2026-12-18T13:08:03.823Z"
+  },
+  "file_loading": {
+   "file": "verification/shots/wv_v18_file_loading.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 44367,
+   "sha256": "374d62d4c44e17d7",
+   "at": "2026-12-18T13:08:03.951Z"
+  },
+  "file_success": {
+   "file": "verification/shots/wv_v18_file_success.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 97302,
+   "sha256": "5627fe28fc10e4a7",
+   "at": "2026-12-18T13:08:04.872Z"
+  },
+  "file_too_long": {
+   "file": "verification/shots/wv_v18_file_too_long.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 49032,
+   "sha256": "1b2ff9ac3b3b1090",
+   "at": "2026-12-18T13:08:05.636Z"
+  },
+  "file_error": {
+   "file": "verification/shots/wv_v18_file_error.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 56986,
+   "sha256": "aa0c4fb447f62938",
+   "at": "2026-12-18T13:08:06.334Z"
+  },
+  "history_list": {
+   "file": "verification/shots/wv_v18_history_list.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 87176,
+   "sha256": "b7e3c034e595e425",
+   "at": "2026-12-18T13:08:06.774Z"
+  },
+  "history_filter_dropdown": {
+   "file": "verification/shots/wv_v18_history_filter_dropdown.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 58726,
+   "sha256": "c3d6c1a2068e71b3",
+   "at": "2026-12-18T13:08:07.036Z"
+  },
+  "history_filter_empty": {
+   "file": "verification/shots/wv_v18_history_filter_empty.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 30872,
+   "sha256": "b89934b02ca5a8aa",
+   "at": "2026-12-18T13:08:07.990Z"
+  },
+  "history_detail": {
+   "file": "verification/shots/wv_v18_history_detail.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 58925,
+   "sha256": "cd62359355448d3e",
+   "at": "2026-12-18T13:08:08.698Z"
+  },
+  "history_detail_missing": {
+   "file": "verification/shots/wv_v18_history_detail_missing.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 31918,
+   "sha256": "353caa88144b008d",
+   "at": "2026-12-18T13:08:09.069Z"
+  },
+  "history_sheet": {
+   "file": "verification/shots/wv_v18_history_sheet.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 93751,
+   "sha256": "fa947a034234370c",
+   "at": "2026-12-18T13:08:09.296Z"
+  },
+  "history_loading": {
+   "file": "verification/shots/wv_v18_history_loading.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 28181,
+   "sha256": "87d40832f118bf31",
+   "at": "2026-12-18T13:08:10.362Z"
+  },
+  "history_error": {
+   "file": "verification/shots/wv_v18_history_error.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 37739,
+   "sha256": "9a2281d0b85a2286",
+   "at": "2026-12-18T13:08:11.354Z"
+  },
+  "history_empty": {
+   "file": "verification/shots/wv_v18_history_empty.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 29322,
+   "sha256": "0735276a6c610c34",
+   "at": "2026-12-18T13:08:11.602Z"
+  },
+  "order_empty": {
+   "file": "verification/shots/wv_v18_order_empty.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 62219,
+   "sha256": "445d130b162cc5fc",
+   "at": "2026-12-18T13:08:11.877Z"
+  },
+  "order_month_sheet": {
+   "file": "verification/shots/wv_v18_order_month_sheet.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 82074,
+   "sha256": "ca0c4fee6647f050",
+   "at": "2026-12-18T13:08:12.031Z"
+  },
+  "order_list": {
+   "file": "verification/shots/wv_v18_order_list.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 55890,
+   "sha256": "9712c0e8739b288a",
+   "at": "2026-12-18T13:08:12.266Z"
+  },
+  "order_detail": {
+   "file": "verification/shots/wv_v18_order_detail.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 93722,
+   "sha256": "192883a6e4b27338",
+   "at": "2026-12-18T13:08:12.414Z"
+  },
+  "order_tip": {
+   "file": "verification/shots/wv_v18_order_tip.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 111478,
+   "sha256": "4e10ef7359a290ae",
+   "at": "2026-12-18T13:08:12.540Z"
+  },
+  "order_invoiced_detail": {
+   "file": "verification/shots/wv_v18_order_invoiced_detail.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 96663,
+   "sha256": "c8a62249163fb902",
+   "at": "2026-12-18T13:08:13.127Z"
+  },
+  "order_other": {
+   "file": "verification/shots/wv_v18_order_other.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 55444,
+   "sha256": "1a136f1ab11e7013",
+   "at": "2026-12-18T13:08:13.477Z"
+  },
+  "invoice_history": {
+   "file": "verification/shots/wv_v18_invoice_history.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 47547,
+   "sha256": "cdb48e6b14bd645f",
+   "at": "2026-12-18T13:08:13.908Z"
+  },
+  "invoice_history_empty": {
+   "file": "verification/shots/wv_v18_invoice_history_empty.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 15322,
+   "sha256": "fe7787cbdae988dc",
+   "at": "2026-12-18T13:08:14.330Z"
+  },
+  "invoice_history_error": {
+   "file": "verification/shots/wv_v18_invoice_history_error.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 28587,
+   "sha256": "a7b3082618c6a308",
+   "at": "2026-12-18T13:08:14.517Z"
+  },
+  "order_loading": {
+   "file": "verification/shots/wv_v18_order_loading.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 40936,
+   "sha256": "02d0917a54568b12",
+   "at": "2026-12-18T13:08:14.942Z"
+  },
+  "order_error": {
+   "file": "verification/shots/wv_v18_order_error.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 50240,
+   "sha256": "115d815886545050",
+   "at": "2026-12-18T13:08:15.918Z"
+  },
+  "cmp_link": {
+   "file": "verification/shots/wv_v18_cmp_link.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 71584,
+   "sha256": "2256202e55e18a16",
+   "at": "2026-12-18T13:08:16.643Z"
+  },
+  "cmp_file": {
+   "file": "verification/shots/wv_v18_cmp_file.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 41006,
+   "sha256": "10bff8ad7f807ce2",
+   "at": "2026-12-18T13:08:17.244Z"
+  },
+  "cmp_history": {
+   "file": "verification/shots/wv_v18_cmp_history.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 29322,
+   "sha256": "0735276a6c610c34",
+   "at": "2026-12-18T13:08:17.816Z"
+  },
+  "cmp_records": {
+   "file": "verification/shots/wv_v18_cmp_records.png",
+   "width": 828,
+   "height": 1306,
+   "bytes": 62219,
+   "sha256": "445d130b162cc5fc",
+   "at": "2026-12-18T13:08:18.396Z"
+  }
+ },
+ "requests": {
+  "total": 394,
+  "hosts": [
+   "127.0.0.1:5180",
+   "127.0.0.1:5195"
+  ],
+  "unique": [
+   "127.0.0.1:5180/extract.html",
+   "127.0.0.1:5180/@vite/client",
+   "127.0.0.1:5180/src/modules/extract/main.js",
+   "127.0.0.1:5180/node_modules/.vite/deps/vue.js",
+   "127.0.0.1:5180/src/modules/extract/ExtractApp.vue",
+   "127.0.0.1:5180/src/modules/modules.css",
+   "127.0.0.1:5180/node_modules/vite/dist/client/env.mjs",
+   "127.0.0.1:5180/src/modules/route.js",
+   "127.0.0.1:5180/src/modules/extract/LinkExtractView.vue",
+   "127.0.0.1:5180/src/modules/extract/FileExtractView.vue",
+   "127.0.0.1:5180/src/modules/extract/HistoryView.vue",
+   "127.0.0.1:5180/@id/__x00__plugin-vue:export-helper",
+   "127.0.0.1:5180/src/modules/api.js",
+   "127.0.0.1:5180/src/modules/components/CloudUploadIcon.vue",
+   "127.0.0.1:5180/src/modules/components/WvSheet.vue",
+   "127.0.0.1:5195/api/extract/link",
+   "http://127.0.0.1:5180/0c254fce-abb3-4003-9b53-4f0158f23e11",
+   "127.0.0.1:5195/api/extract/file",
+   "http://127.0.0.1:5180/ba6bc6d7-eed1-4a95-bbcf-581198a37728",
+   "http://127.0.0.1:5180/a4e00de0-1827-48b6-9d47-d86d35aaf059",
+   "127.0.0.1:5195/api/extract/history",
+   "127.0.0.1:5180/order.html",
+   "127.0.0.1:5180/src/modules/order/main.js",
+   "127.0.0.1:5180/src/modules/order/OrderApp.vue",
+   "127.0.0.1:5180/src/modules/order/OrderRecordsView.vue",
+   "127.0.0.1:5180/src/modules/order/InvoiceHistoryView.vue",
+   "127.0.0.1:5180/src/modules/components/EmptyRecordsArt.vue",
+   "127.0.0.1:5195/api/order/list"
+  ]
+ },
+ "badResponses": [
+  "422 http://127.0.0.1:5195/api/extract/link",
+  "500 http://127.0.0.1:5195/api/extract/link",
+  "422 http://127.0.0.1:5195/api/extract/file"
+ ],
+ "consoleErrors": [],
+ "pageErrors": [],
+ "netConsoleLogs": [
+  "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)",
+  "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+  "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)",
+  "Failed to load resource: net::ERR_FAILED",
+  "Failed to load resource: net::ERR_FAILED",
+  "Failed to load resource: net::ERR_FAILED",
+  "Failed to load resource: net::ERR_FAILED"
+ ],
+ "verdict": "PASS"
+}

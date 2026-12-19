@@ -1,0 +1,4 @@
+/* V17 消费记录 H5 容器页 */
+page { background: #f5f6fa; }
+/* V20：环境未配置（受阻模式）提示 */
+.env-blocked { padding: 96rpx 48rpx; color: #8a5a00; background: #fff8e6; font-size: 28rpx; line-height: 1.8; text-align: center; border-radius: 16rpx; margin: 32rpx; }

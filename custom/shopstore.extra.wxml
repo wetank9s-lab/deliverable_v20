@@ -1,0 +1,27 @@
+<!-- V17：声音商店搜索状态条 + 发音人动态详情（原创设计，本地 Mock 驱动） -->
+<view wx:if="{{searching}}" class="v17-shop-status" data-testid="search-loading">正在搜索本地 Mock…</view>
+<view wx:if="{{searchError}}" class="v17-shop-status is-err" bindtap="onSearchRetry" data-testid="search-error">{{searchError}}（点此重试）</view>
+<view wx:if="{{!searching && !searchError && searchHits !== null && searchHits !== undefined && q}}" class="v17-shop-status" data-testid="search-count">找到 {{searchHits}} 位发音人</view>
+<view wx:if="{{detailVisible}}" class="v17-detail-mask" data-testid="speaker-detail" catchtap="closeSpeakerDetail">
+  <view class="v17-detail-card" catchtap="noop">
+    <view class="v17-detail-head">
+      <text class="v17-detail-title">{{detailSpeaker ? detailSpeaker.name : detailName}}</text>
+      <text class="v17-detail-close" catchtap="closeSpeakerDetail">关闭</text>
+    </view>
+    <view wx:if="{{detailLoading}}" class="v17-detail-state">正在加载发音人详情…</view>
+    <view wx:elif="{{detailError}}" class="v17-detail-state is-err">{{detailError}}</view>
+    <view wx:else class="v17-detail-body">
+      <view class="v17-detail-tags">
+        <text wx:for="{{detailSpeaker.tags}}" wx:key="*this" class="v17-tag">{{item}}</text>
+      </view>
+      <text class="v17-detail-meta">{{detailSpeaker.gender}} · {{detailSpeaker.lang}} · 示例发音人（本地 Mock）</text>
+      <text class="v17-detail-intro">{{detailSpeaker.intro}}</text>
+      <view class="v17-detail-row"><text class="v17-detail-label">情感</text><text>{{detailSpeaker.emotions}}</text></view>
+      <view class="v17-detail-row"><text class="v17-detail-label">风格</text><text>{{detailSpeaker.styles}}</text></view>
+      <view class="v17-detail-row"><text class="v17-detail-label">试听文本</text><text>{{detailSpeaker.sampleText}}</text></view>
+      <view class="v17-detail-actions">
+        <view class="v17-detail-btn" catchtap="closeSpeakerDetail">仅本地演示（不发起合成）</view>
+      </view>
+    </view>
+  </view>
+</view>

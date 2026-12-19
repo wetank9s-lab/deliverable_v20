@@ -1,0 +1,211 @@
+{
+  "id": "pages/voice-shop/voice-shop#default",
+  "page": "pages/voice-shop/voice-shop",
+  "state": "default",
+  "label": "找好声音（音色商店）默认态",
+  "route": "pages/voice-shop/voice-shop",
+  "frameId": "1D5D7BFA57B4426634751C00CCDF66A5",
+  "frameUrl": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+  "frameTitle": "Page-Frame",
+  "appVersion": "416",
+  "capturedAt": "2026-12-13T13:42:44.450Z",
+  "durationMs": 997,
+  "viewport": {
+    "iw": 414,
+    "ih": 781,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "scrollW": 414,
+    "scrollH": 781
+  },
+  "counts": {
+    "wxView": 299,
+    "wxImage": 64,
+    "elements": 531,
+    "visibleElements": 396,
+    "hiddenElements": 135,
+    "textNodesInTree": 126,
+    "cssSheets": 6,
+    "cssRules": 2732,
+    "fontFaces": 12,
+    "assets": 106,
+    "pseudos": 53
+  },
+  "otherFrames": [
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 282
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 282
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 281
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 281
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 281
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 281
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 281
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    }
+  ],
+  "screenshot": {
+    "file": "screenshot.png",
+    "bytes": 74783,
+    "sha256": "c2cdd66100114170e2df15f6406cb28c79bf548c54727fec2a74acb107d40293",
+    "viewport": [
+      414,
+      781
+    ]
+  },
+  "shotFrameBodyIs": "pages/voice-shop/voice-shop",
+  "shotSource": "windows-gdi（真实画面）",
+  "visibleFrames": [
+    "pages/editor/editor",
+    "pages/editor/editor",
+    "pages/editor/editor",
+    "pages/editor/editor",
+    "pages/editor/editor",
+    "pages/editor/editor",
+    "pages/editor/editor",
+    "pages/voice-shop/voice-shop"
+  ],
+  "frameTargetBasis": "top-most（遮挡关系判定）",
+  "frameVerdictChain": [
+    {
+      "marked": true,
+      "level": 1,
+      "index": 7,
+      "frames": 11,
+      "bodyIs": "pages/voice-shop/voice-shop",
+      "src": "page-frame.html",
+      "rect": [
+        0,
+        0,
+        414,
+        781
+      ],
+      "votes": [
+        [
+          7,
+          6
+        ]
+      ],
+      "hostBodyIs": null
+    },
+    {
+      "marked": false,
+      "reason": "no-iframe",
+      "hostBodyIs": "pages/voice-shop/voice-shop"
+    }
+  ],
+  "topFrameUnknown": false,
+  "frameConsistent": true,
+  "actions": [
+    {
+      "a": "tap",
+      "css": ".back-to",
+      "seq": "touch",
+      "wait": 1800,
+      "ok": true,
+      "at": {
+        "x": 27.5,
+        "y": 70.5
+      },
+      "el": {
+        "x": 27.5,
+        "y": 70.5,
+        "w": 29,
+        "h": 29,
+        "tag": "wx-image",
+        "cls": "back-to",
+        "sid": "_Enp"
+      },
+      "dispatch": {
+        "ok": true,
+        "mode": "touch",
+        "events": [
+          "touch"
+        ],
+        "target": "div",
+        "cls": ""
+      }
+    },
+    {
+      "a": "tap",
+      "text": "更换",
+      "seq": "touch",
+      "wait": 3200,
+      "ok": true,
+      "at": {
+        "x": 343,
+        "y": 578.5
+      },
+      "el": {
+        "x": 343,
+        "y": 578.5,
+        "w": 80,
+        "h": 35,
+        "tag": "wx-view",
+        "cls": "h5-div right",
+        "sid": "_FAF"
+      },
+      "dispatch": {
+        "ok": true,
+        "mode": "touch",
+        "events": [
+          "touch"
+        ],
+        "target": "wx-view",
+        "cls": "h5-div right"
+      }
+    }
+  ],
+  "provenances": {
+    "tree": "业务 frame 内 DOM 遍历（层级/全属性/文本/内联样式）",
+    "computed": "业务 frame getComputedStyle + getBoundingClientRect（运行时生效值，含 ::before/::after）",
+    "css": "业务 frame CSSOM cssRules.cssText（保留选择器、顺序、@media、@font-face、CSS 变量）",
+    "domSnapshot": "CDP DOMSnapshot（交叉校验）",
+    "screenshot": "Windows GDI 屏幕截取（真实画面）；CDP captureScreenshot 仅作回退并标注可能为旧帧"
+  }
+}

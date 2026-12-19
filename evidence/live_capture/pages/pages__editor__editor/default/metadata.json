@@ -1,0 +1,79 @@
+{
+  "id": "pages/editor/editor#default",
+  "page": "pages/editor/editor",
+  "state": "default",
+  "label": "默认态",
+  "route": "pages/editor/editor",
+  "frameId": "31476CCC1400C85E3D87358BC72459CC",
+  "frameUrl": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+  "frameTitle": "Page-Frame",
+  "appVersion": "416",
+  "capturedAt": "2026-12-13T13:18:16.774Z",
+  "durationMs": 855,
+  "viewport": {
+    "iw": 414,
+    "ih": 781,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "scrollW": 414,
+    "scrollH": 781
+  },
+  "counts": {
+    "wxView": 281,
+    "wxImage": 44,
+    "elements": 475,
+    "visibleElements": 83,
+    "hiddenElements": 392,
+    "textNodesInTree": 121,
+    "cssSheets": 6,
+    "cssRules": 2481,
+    "fontFaces": 12,
+    "assets": 112,
+    "pseudos": 7
+  },
+  "otherFrames": [
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    }
+  ],
+  "screenshot": {
+    "file": "screenshot.png",
+    "bytes": 64345,
+    "sha256": "66a1913357a4c6e6ca4509e7c3b7ecbe6f41845fdbb96955619f121b45cfb740",
+    "viewport": [
+      414,
+      781
+    ]
+  },
+  "shotFrameBodyIs": "pages/editor/editor",
+  "shotSource": "windows-gdi（真实画面）",
+  "visibleFrames": [
+    "pages/editor/editor"
+  ],
+  "frameConsistent": true,
+  "provenances": {
+    "tree": "业务 frame 内 DOM 遍历（层级/全属性/文本/内联样式）",
+    "computed": "业务 frame getComputedStyle + getBoundingClientRect（运行时生效值，含 ::before/::after）",
+    "css": "业务 frame CSSOM cssRules.cssText（保留选择器、顺序、@media、@font-face、CSS 变量）",
+    "domSnapshot": "CDP DOMSnapshot（交叉校验）",
+    "screenshot": "CDP Page.captureScreenshot"
+  }
+}

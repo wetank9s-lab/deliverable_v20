@@ -1,0 +1,280 @@
+{
+  "state": "pages/voice-shop/voice-shop#voice-detail",
+  "capturedAt": "2026-12-18T10:45:14.788Z",
+  "entries": [
+    {
+      "method": "POST",
+      "url": "https://moyin-gateway.moyin.com/moyin-account/api/ga4/report",
+      "status": 200,
+      "type": "XHR",
+      "mimeType": "application/json",
+      "bodyAvailable": true,
+      "bodyBytes": 39
+    },
+    {
+      "method": "GET",
+      "url": "https://moyin-gateway.moyin.com/tts-web-api/v4/speaker/search/info",
+      "status": 200,
+      "type": "XHR",
+      "mimeType": "application/json",
+      "bodyAvailable": true,
+      "bodyBytes": 6950
+    },
+    {
+      "method": "POST",
+      "url": "https://moyin-gateway.moyin.com/moyin-account/api/ga4/report",
+      "status": 200,
+      "type": "XHR",
+      "mimeType": "application/json",
+      "bodyAvailable": true,
+      "bodyBytes": 39
+    },
+    {
+      "method": "GET",
+      "url": "https://moyin-gateway.moyin.com/tts-web-api/v4/speaker/search/info",
+      "status": 200,
+      "type": "XHR",
+      "mimeType": "application/json",
+      "bodyAvailable": true,
+      "bodyBytes": 6950
+    },
+    {
+      "method": "GET",
+      "url": "https://moyin-gateway.moyin.com/tts-web-api/v1/storeSpeakerV2/getSpeakerExpireTimeAndWordCount",
+      "status": 200,
+      "type": "XHR",
+      "mimeType": "application/json",
+      "bodyAvailable": true,
+      "bodyBytes": 39
+    },
+    {
+      "method": "GET",
+      "url": "https://tc-nj-backend-ms-pub-cdn.mobvoi.com/rd2-cdn/moyin-mini/voice-shop-img/detail-bg.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAAXNSR0IArs4c6QAAAEJQTFRFAAAASUlJOzs7MTExMDAwMjIyMDAwMTExMDAwMTExMTExLy8vMDAwMDAwLy8vMDAwMDAwLy8vLy8vMDAwLy8vLy8vUgjYFAAAABV0Uk5TAAcNOTpCRUlLU1Rmrra4xcry+Pv+aKcs0wAAAQ1JREFUWMPt18sOgjAQheGCooxyU+n7v6pALLTQ25nZGVg2fP9Gkh6VOh/z3JsCev/Sla5/6xYpXF+6L12vkcLktV1YPFBYvF1otEYKP68/N3NStEhh9Y/tDCn4PFLw+/xCyOcWwj6vEPM5hbhPF1I+VUj7eCHHxwp5PlzI9aFCvvcXEO8rYP5YQP2+gHu3wPF2oWJ5q6B5fl/AvVvgeLvA80pVJjAULG9+P+zW83pWwfGMwvr9DbzC6gm7N48evXmPnlNwPV7Ye/Z+IOF+IOF+IOF+IOF+IOF+IOF+IOF+IOF+IOF+oHM/sAodbz+MtTkpe85+GJ/byVxA94Pt5wK6H1w/FW7gzVv/z3/mL7JURNfY5GBYAAAAAElFTkSuQmCC",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Regular.woff2",
+      "status": null,
+      "type": "Font",
+      "mimeType": null,
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "https://tc-nj-backend-ms-pub-cdn.mobvoi.com/rd2-cdn/moyin-mini/voice-shop-img/default-play.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-speech-public.mobvoi.com/headerImage/c2df5e7a265e4e78ba5867275ed51f00.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-backend-public.ticwear.com/image/moyingongfang/2021-06-08-calm.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-backend-public.ticwear.com/image/moyingongfang/2021-06-08-angry.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-backend-public.ticwear.com/image/moyingongfang/2021-06-08-fearful.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-backend-public.ticwear.com/image/moyingongfang/2021-06-08-serious.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-backend-public.ticwear.com/image/moyingongfang/2021-06-08-cheerful.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-backend-public.ticwear.com/image/moyingongfang/2021-06-08-assistant.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-backend-public.ticwear.com/image/moyingongfang/2021-06-08-depressed.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-backend-public.ticwear.com/image/moyingongfang/2021-06-08-disgruntled.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-backend-public.ticwear.com/image/moyingongfang/2021-06-08-embarrassed.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "https://moyin-gateway.moyin.com/tts-web-api/v1/audios/getVideoTagsBySpeaker",
+      "status": 200,
+      "type": "XHR",
+      "mimeType": "application/json",
+      "bodyAvailable": true,
+      "bodyBytes": 76
+    },
+    {
+      "method": "GET",
+      "url": "https://moyin-gateway.moyin.com/tts-web-api/v1/storeSpeakerV2/getSpeakerExpireTimeAndWordCount",
+      "status": 200,
+      "type": "XHR",
+      "mimeType": "application/json",
+      "bodyAvailable": true,
+      "bodyBytes": 39
+    },
+    {
+      "method": "GET",
+      "url": "https://moyin-gateway.moyin.com/tts-web-api/v1/audios/getVideoTagsBySpeaker",
+      "status": 200,
+      "type": "XHR",
+      "mimeType": "application/json",
+      "bodyAvailable": true,
+      "bodyBytes": 76
+    },
+    {
+      "method": "GET",
+      "url": "https://moyin-gateway.moyin.com/tts-web-api/v1/audios/searchHotVideo",
+      "status": 200,
+      "type": "XHR",
+      "mimeType": "application/json",
+      "bodyAvailable": true,
+      "bodyBytes": 3920
+    },
+    {
+      "method": "GET",
+      "url": "https://moyin-gateway.moyin.com/tts-web-api/v1/audios/searchHotVideo",
+      "status": 200,
+      "type": "XHR",
+      "mimeType": "application/json",
+      "bodyAvailable": true,
+      "bodyBytes": 3920
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-search-public.mobvoi.com/videoDemo/moyingongfang/12cb1bbe5a9346679c06cb63c1511a67.jpeg",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/jpeg",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-search-public.mobvoi.com/videoDemo/moyingongfang/722ee0ca4565a03fc52b76e6c051795d.jpeg",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/jpeg",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-search-public.mobvoi.com/videoDemo/moyingongfang/74c31cead26cf84503675ea218cd343f.jpeg",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/jpeg",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-search-public.mobvoi.com/video/cover/7b0225b7-573a-4375-b427-5449abcde98d.",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "application/octet-stream",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-search-public.mobvoi.com/videoDemo/moyingongfang/0977f23c9b3d4e53752fc58ce03c909f.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/jpeg",
+      "bodyAvailable": null,
+      "bodyBytes": null
+    }
+  ],
+  "summary": {
+    "entries": 29,
+    "sanitized": true,
+    "bodyRecorded": 10,
+    "bodiesOmittedBinary": 0,
+    "mimeTypes": {
+      "application/json": 10,
+      "image/png": 13,
+      "unknown": 1,
+      "image/jpeg": 4,
+      "application/octet-stream": 1
+    }
+  }
+}

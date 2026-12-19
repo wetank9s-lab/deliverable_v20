@@ -1,0 +1,1378 @@
+{
+ "version": 2,
+ "updatedAt": "2026-12-18T10:54:16.872Z",
+ "appVersion": "416",
+ "totals": {
+  "pages": 7,
+  "states": 27,
+  "statesWithAllFiles": 27,
+  "screenshots": 27,
+  "h5Pages": 1,
+  "h5States": 7
+ },
+ "pages": {
+  "mine-package/pages/account/account": {
+   "page": "mine-package/pages/account/account",
+   "states": [
+    "default"
+   ],
+   "appVersion": "416"
+  },
+  "mine-package/pages/works/works": {
+   "page": "mine-package/pages/works/works",
+   "states": [
+    "default"
+   ],
+   "appVersion": "416"
+  },
+  "pages/audition-web/audition-web": {
+   "page": "pages/audition-web/audition-web",
+   "states": [
+    "default"
+   ],
+   "appVersion": "416"
+  },
+  "pages/editor/editor": {
+   "page": "pages/editor/editor",
+   "states": [
+    "default",
+    "keyboard-collapsed",
+    "multi-pronunciation",
+    "pause-panel",
+    "text-input",
+    "voice-settings"
+   ],
+   "appVersion": "416"
+  },
+  "pages/mine-new/mine-new": {
+   "page": "pages/mine-new/mine-new",
+   "states": [
+    "cdk-exchange",
+    "default",
+    "records",
+    "scrolled",
+    "vip-center",
+    "vip-service",
+    "wallet"
+   ],
+   "appVersion": "416"
+  },
+  "pages/tool/tool": {
+   "page": "pages/tool/tool",
+   "states": [
+    "default",
+    "file-extract-panel",
+    "history-extract",
+    "link-extract-panel",
+    "onekey-parse",
+    "scrolled"
+   ],
+   "appVersion": "416"
+  },
+  "pages/voice-shop/voice-shop": {
+   "page": "pages/voice-shop/voice-shop",
+   "states": [
+    "default",
+    "search-empty",
+    "search-focus",
+    "tab-sound",
+    "voice-detail"
+   ],
+   "appVersion": "416"
+  }
+ },
+ "states": [
+  {
+   "id": "mine-package/pages/account/account#default",
+   "page": "mine-package/pages/account/account",
+   "state": "default",
+   "label": "设置（账户）页",
+   "route": "mine-package/pages/account/account",
+   "appVersion": "416",
+   "dir": "mine-package__pages__account__account/default",
+   "counts": {
+    "wxView": 12,
+    "wxImage": 2,
+    "elements": 31,
+    "visibleElements": 18,
+    "hiddenElements": 13,
+    "textNodesInTree": 17,
+    "cssSheets": 6,
+    "cssRules": 2186,
+    "fontFaces": 12,
+    "assets": 66,
+    "pseudos": 0
+   },
+   "capturedAt": "2026-12-13T13:35:25.206Z",
+   "actions": [
+    {
+     "a": "scroll",
+     "ok": true
+    },
+    {
+     "a": "tap",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 17512,
+    "sha256": "fea3f9c4b926b768fcf9c48ab363e11feba14fb6a1d29903beea1c9aed525eb2",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "mine-package/pages/works/works#default",
+   "page": "mine-package/pages/works/works",
+   "state": "default",
+   "label": "我的作品页",
+   "route": "mine-package/pages/works/works",
+   "appVersion": "416",
+   "dir": "mine-package__pages__works__works/default",
+   "counts": {
+    "wxView": 74,
+    "wxImage": 15,
+    "elements": 164,
+    "visibleElements": 124,
+    "hiddenElements": 40,
+    "textNodesInTree": 53,
+    "cssSheets": 6,
+    "cssRules": 2294,
+    "fontFaces": 12,
+    "assets": 70,
+    "pseudos": 2
+   },
+   "capturedAt": "2026-12-13T13:37:20.824Z",
+   "actions": [],
+   "note": "从「我的」→「我的作品」进入；mine-package 分包页面，只读列表。",
+   "screenshot": {
+    "bytes": 37035,
+    "sha256": "bf8ecb7ee0c0ef32cf499dd0bd2cbd1ae7518caec210c2e22b05ec8190fc84d3",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/audition-web/audition-web#default",
+   "page": "pages/audition-web/audition-web",
+   "state": "default",
+   "label": "高阶版（web-view 包装页）",
+   "route": "pages/audition-web/audition-web",
+   "appVersion": "416",
+   "dir": "pages__audition-web__audition-web/default",
+   "counts": {
+    "wxView": 0,
+    "wxImage": 0,
+    "elements": 18,
+    "visibleElements": 6,
+    "hiddenElements": 12,
+    "textNodesInTree": 13,
+    "cssSheets": 5,
+    "cssRules": 2180,
+    "fontFaces": 12,
+    "assets": 65,
+    "pseudos": 0
+   },
+   "capturedAt": "2026-12-13T13:34:03.899Z",
+   "actions": [],
+   "note": "高阶版 tab 进入。该页为 web-view 包装页：业务 frame 内 wx-view=0，实际内容由 web-view 远程 H5 渲染，不属于 WXML 结构，不能按 WXML 源码处理。",
+   "screenshot": {
+    "bytes": 14399,
+    "sha256": "f816c3f835b1d7a91d86100a1a46de7548ee21b83d9b5b8d5a3568703d861e28",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/editor/editor#default",
+   "page": "pages/editor/editor",
+   "state": "default",
+   "label": "默认态",
+   "route": "pages/editor/editor",
+   "appVersion": "416",
+   "dir": "pages__editor__editor/default",
+   "counts": {
+    "wxView": 281,
+    "wxImage": 44,
+    "elements": 475,
+    "visibleElements": 83,
+    "hiddenElements": 392,
+    "textNodesInTree": 121,
+    "cssSheets": 6,
+    "cssRules": 2481,
+    "fontFaces": 12,
+    "assets": 112,
+    "pseudos": 7
+   },
+   "capturedAt": "2026-12-13T13:18:16.774Z",
+   "actions": [],
+   "note": null,
+   "screenshot": {
+    "bytes": 64345,
+    "sha256": "66a1913357a4c6e6ca4509e7c3b7ecbe6f41845fdbb96955619f121b45cfb740",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/editor/editor#keyboard-collapsed",
+   "page": "pages/editor/editor",
+   "state": "keyboard-collapsed",
+   "label": "键盘收起态",
+   "route": "pages/editor/editor",
+   "appVersion": "416",
+   "dir": "pages__editor__editor/keyboard-collapsed",
+   "counts": {
+    "wxView": 282,
+    "wxImage": 45,
+    "elements": 479,
+    "visibleElements": 85,
+    "hiddenElements": 394,
+    "textNodesInTree": 122,
+    "cssSheets": 6,
+    "cssRules": 2481,
+    "fontFaces": 12,
+    "assets": 113,
+    "pseudos": 7
+   },
+   "capturedAt": "2026-12-13T13:24:22.732Z",
+   "actions": [],
+   "note": "通过工具条「收起键盘」按钮点按实现；多音字面板随之收起（sheets-polyphone 高度归 0），文案仍为 18 字。",
+   "screenshot": {
+    "bytes": 65925,
+    "sha256": "85bb0680f4c5f291a8df8c7d59e4bc97015f628f538aa8c8bd9dba0ccd7e6bf4",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/editor/editor#multi-pronunciation",
+   "page": "pages/editor/editor",
+   "state": "multi-pronunciation",
+   "label": "多音字面板",
+   "route": "pages/editor/editor",
+   "appVersion": "416",
+   "dir": "pages__editor__editor/multi-pronunciation",
+   "counts": {
+    "wxView": 282,
+    "wxImage": 45,
+    "elements": 479,
+    "visibleElements": 103,
+    "hiddenElements": 376,
+    "textNodesInTree": 122,
+    "cssSheets": 6,
+    "cssRules": 2481,
+    "fontFaces": 12,
+    "assets": 113,
+    "pseudos": 7
+   },
+   "capturedAt": "2026-12-13T13:23:27.548Z",
+   "actions": [],
+   "note": "面板由工具条「多音字」按钮点按打开；本状态直接采集（动作日志见 earlier actions）。面板 sheets-polyphone display:block, h=315；光标前内容为 []，add-polyphone 与自定义发音弹窗为 0x0（需光标落在多音字上才启用）。",
+   "screenshot": {
+    "bytes": 46009,
+    "sha256": "901a34f3ec0a781eb37acff36b7674e0a2388cbd9c3a410ec7f69fcc34fd3965",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/editor/editor#pause-panel",
+   "page": "pages/editor/editor",
+   "state": "pause-panel",
+   "label": "停顿调节面板",
+   "route": "pages/editor/editor",
+   "appVersion": "416",
+   "dir": "pages__editor__editor/pause-panel",
+   "counts": {
+    "wxView": 282,
+    "wxImage": 45,
+    "elements": 479,
+    "visibleElements": 108,
+    "hiddenElements": 371,
+    "textNodesInTree": 122,
+    "cssSheets": 6,
+    "cssRules": 2481,
+    "fontFaces": 12,
+    "assets": 113,
+    "pseudos": 7
+   },
+   "capturedAt": "2026-12-13T13:25:21.556Z",
+   "actions": [
+    {
+     "a": "tap",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 47077,
+    "sha256": "722993f20b1875ce622c682e1083e12a5f5770ad6296cec705b8fb7a153d01aa",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/editor/editor#text-input",
+   "page": "pages/editor/editor",
+   "state": "text-input",
+   "label": "输入测试文案",
+   "route": "pages/editor/editor",
+   "appVersion": "416",
+   "dir": "pages__editor__editor/text-input",
+   "counts": {
+    "wxView": 282,
+    "wxImage": 45,
+    "elements": 479,
+    "visibleElements": 87,
+    "hiddenElements": 392,
+    "textNodesInTree": 122,
+    "cssSheets": 6,
+    "cssRules": 2481,
+    "fontFaces": 12,
+    "assets": 113,
+    "pseudos": 7
+   },
+   "capturedAt": "2026-12-13T13:18:27.184Z",
+   "actions": [
+    {
+     "a": "type",
+     "ok": true
+    },
+    {
+     "a": "wait",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 63623,
+    "sha256": "02a6f3c0ddd6508acf14de680b0997c1f22f0276c100e763f8e1831da64c8075",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/editor/editor#voice-settings",
+   "page": "pages/editor/editor",
+   "state": "voice-settings",
+   "label": "声音设置弹窗（语速/语调/情绪）",
+   "route": "pages/editor/editor",
+   "appVersion": "416",
+   "dir": "pages__editor__editor/voice-settings",
+   "counts": {
+    "wxView": 282,
+    "wxImage": 45,
+    "elements": 479,
+    "visibleElements": 178,
+    "hiddenElements": 301,
+    "textNodesInTree": 122,
+    "cssSheets": 6,
+    "cssRules": 2481,
+    "fontFaces": 12,
+    "assets": 113,
+    "pseudos": 7
+   },
+   "capturedAt": "2026-12-13T13:26:56.755Z",
+   "actions": [],
+   "note": "由配音配置区「1.0x 语速」入口点开，弹窗标题为「声音设置」，同屏含语速滑块(1.0)、语调滑块(0)、情绪选择 11 项（默认/温柔/柔情/生气/娱乐/生动/恐惧/悲伤/惊讶/抒情/欢快）、重置与确认。",
+   "screenshot": {
+    "bytes": 39808,
+    "sha256": "02e0d3c543559182975d12ad67bcd65d740a8ad8dae00a49062d407ab9e28bfb",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/mine-new/mine-new#cdk-exchange",
+   "page": "pages/mine-new/mine-new",
+   "state": "cdk-exchange",
+   "label": "CDK兑换",
+   "route": "pages/mine-new/mine-new",
+   "appVersion": "416",
+   "dir": "pages__mine-new__mine-new/cdk-exchange",
+   "counts": {
+    "wxView": 89,
+    "wxImage": 28,
+    "elements": 201,
+    "visibleElements": 151,
+    "hiddenElements": 50,
+    "textNodesInTree": 43,
+    "cssSheets": 6,
+    "cssRules": 2307,
+    "fontFaces": 12,
+    "assets": 93,
+    "pseudos": 1
+   },
+   "capturedAt": "2026-12-18T10:53:22.040Z",
+   "actions": [
+    {
+     "a": "tap",
+     "ok": true
+    },
+    {
+     "a": "wait",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 52519,
+    "sha256": "4252e4df5467ec5df0fe818c84a370ec6ba843fdb8e45ef78f7fc4120b8fded6",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/mine-new/mine-new#default",
+   "page": "pages/mine-new/mine-new",
+   "state": "default",
+   "label": "我的 tab 默认态",
+   "route": "pages/mine-new/mine-new",
+   "appVersion": "416",
+   "dir": "pages__mine-new__mine-new/default",
+   "counts": {
+    "wxView": 73,
+    "wxImage": 26,
+    "elements": 172,
+    "visibleElements": 126,
+    "hiddenElements": 46,
+    "textNodesInTree": 37,
+    "cssSheets": 6,
+    "cssRules": 2307,
+    "fontFaces": 12,
+    "assets": 92,
+    "pseudos": 1
+   },
+   "capturedAt": "2026-12-13T13:44:10.020Z",
+   "actions": [
+    {
+     "a": "tap",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 121723,
+    "sha256": "3bdd5db500524eff716d4454598f411438ec471bb5f0b3f5cd30f55ff4c90cd2",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/mine-new/mine-new#records",
+   "page": "pages/mine-new/mine-new",
+   "state": "records",
+   "label": "消费记录",
+   "route": "tool-package/pages/order/index",
+   "appVersion": "416",
+   "dir": "pages__mine-new__mine-new/records",
+   "counts": {
+    "wxView": 0,
+    "wxImage": 0,
+    "elements": 18,
+    "visibleElements": 6,
+    "hiddenElements": 12,
+    "textNodesInTree": 13,
+    "cssSheets": 5,
+    "cssRules": 2180,
+    "fontFaces": 12,
+    "assets": 65,
+    "pseudos": 0
+   },
+   "capturedAt": "2026-12-18T10:51:28.890Z",
+   "actions": [
+    {
+     "a": "tap",
+     "ok": true
+    },
+    {
+     "a": "wait",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 24146,
+    "sha256": "d0275694850e71383ca7080bc02a50162b81afdb05486d420608d04b0d95cfd8",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/mine-new/mine-new#scrolled",
+   "page": "pages/mine-new/mine-new",
+   "state": "scrolled",
+   "label": "我的 tab 滚动至底部",
+   "route": "pages/mine-new/mine-new",
+   "appVersion": "416",
+   "dir": "pages__mine-new__mine-new/scrolled",
+   "counts": {
+    "wxView": 73,
+    "wxImage": 26,
+    "elements": 172,
+    "visibleElements": 126,
+    "hiddenElements": 46,
+    "textNodesInTree": 37,
+    "cssSheets": 6,
+    "cssRules": 2307,
+    "fontFaces": 12,
+    "assets": 92,
+    "pseudos": 1
+   },
+   "capturedAt": "2026-12-13T13:33:26.346Z",
+   "actions": [
+    {
+     "a": "scroll",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 76552,
+    "sha256": "1b22fcbfdf7338df561402779c8edb237a309339fc711e3a240d7d1e80e392f3",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/mine-new/mine-new#vip-center",
+   "page": "pages/mine-new/mine-new",
+   "state": "vip-center",
+   "label": "会员中心（关闭新人福利弹窗后）",
+   "route": "pages/recharge-vip/recharge-vip",
+   "appVersion": "416",
+   "dir": "pages__mine-new__mine-new/vip-center",
+   "counts": {
+    "wxView": 317,
+    "wxImage": 147,
+    "elements": 929,
+    "visibleElements": 139,
+    "hiddenElements": 790,
+    "textNodesInTree": 127,
+    "cssSheets": 6,
+    "cssRules": 2516,
+    "fontFaces": 12,
+    "assets": 96,
+    "pseudos": 1
+   },
+   "capturedAt": "2026-12-18T10:54:02.415Z",
+   "actions": [
+    {
+     "a": "tap",
+     "ok": true
+    },
+    {
+     "a": "wait",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 100191,
+    "sha256": "d5e03a25c14fa9edb68ae1ef0105ac1fc8dc8fe3fae8894ac35fc3e6382208b7",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/mine-new/mine-new#vip-service",
+   "page": "pages/mine-new/mine-new",
+   "state": "vip-service",
+   "label": "会员服务（成为会员页）",
+   "route": "pages/recharge-vip/recharge-vip",
+   "appVersion": "416",
+   "dir": "pages__mine-new__mine-new/vip-service",
+   "counts": {
+    "wxView": 317,
+    "wxImage": 147,
+    "elements": 929,
+    "visibleElements": 151,
+    "hiddenElements": 778,
+    "textNodesInTree": 127,
+    "cssSheets": 6,
+    "cssRules": 2516,
+    "fontFaces": 12,
+    "assets": 96,
+    "pseudos": 1
+   },
+   "capturedAt": "2026-12-18T10:44:09.513Z",
+   "actions": [
+    {
+     "a": "wait",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 114846,
+    "sha256": "c2b7e1b730c6eaf71b9c685eefa602195cedac2fab32f5b1a658a06887940290",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/mine-new/mine-new#wallet",
+   "page": "pages/mine-new/mine-new",
+   "state": "wallet",
+   "label": "我的钱包",
+   "route": "mine-package/pages/wallet/wallet",
+   "appVersion": "416",
+   "dir": "pages__mine-new__mine-new/wallet",
+   "counts": {
+    "wxView": 92,
+    "wxImage": 4,
+    "elements": 149,
+    "visibleElements": 134,
+    "hiddenElements": 15,
+    "textNodesInTree": 73,
+    "cssSheets": 6,
+    "cssRules": 2271,
+    "fontFaces": 12,
+    "assets": 69,
+    "pseudos": 0
+   },
+   "capturedAt": "2026-12-18T10:42:26.082Z",
+   "actions": [
+    {
+     "a": "tap",
+     "ok": true
+    },
+    {
+     "a": "wait",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 152157,
+    "sha256": "f2fd0b7f5ec12c7850a5ba89cb0a33e0d04f4a72a62a351707c32ab398d83d21",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/tool/tool#default",
+   "page": "pages/tool/tool",
+   "state": "default",
+   "label": "工具 tab 默认态",
+   "route": "pages/tool/tool",
+   "appVersion": "416",
+   "dir": "pages__tool__tool/default",
+   "counts": {
+    "wxView": 73,
+    "wxImage": 23,
+    "elements": 167,
+    "visibleElements": 121,
+    "hiddenElements": 46,
+    "textNodesInTree": 36,
+    "cssSheets": 6,
+    "cssRules": 2240,
+    "fontFaces": 12,
+    "assets": 82,
+    "pseudos": 0
+   },
+   "capturedAt": "2026-12-13T13:44:01.271Z",
+   "actions": [
+    {
+     "a": "tap",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 142429,
+    "sha256": "b9ab250900b99b84fbcc8d87db5b0c22d4028cf6f36d56ffffee76d0a951f1b8",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/tool/tool#file-extract-panel",
+   "page": "pages/tool/tool",
+   "state": "file-extract-panel",
+   "label": "文件提取文案弹层",
+   "route": "pages/webview/webview",
+   "appVersion": "416",
+   "dir": "pages__tool__tool/file-extract-panel",
+   "counts": {
+    "wxView": 1,
+    "wxImage": 0,
+    "elements": 19,
+    "visibleElements": 6,
+    "hiddenElements": 13,
+    "textNodesInTree": 13,
+    "cssSheets": 5,
+    "cssRules": 2180,
+    "fontFaces": 12,
+    "assets": 65,
+    "pseudos": 0
+   },
+   "capturedAt": "2026-12-18T10:46:44.072Z",
+   "actions": [
+    {
+     "a": "tap",
+     "ok": true
+    },
+    {
+     "a": "wait",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 14965,
+    "sha256": "1138462fa9f99fd2f16acf2a37434b0d70d21cf775635f555ecd7d3048952391",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/tool/tool#history-extract",
+   "page": "pages/tool/tool",
+   "state": "history-extract",
+   "label": "历史提取记录",
+   "route": "pages/webview/webview",
+   "appVersion": "416",
+   "dir": "pages__tool__tool/history-extract",
+   "counts": {
+    "wxView": 1,
+    "wxImage": 0,
+    "elements": 19,
+    "visibleElements": 6,
+    "hiddenElements": 13,
+    "textNodesInTree": 13,
+    "cssSheets": 5,
+    "cssRules": 2180,
+    "fontFaces": 12,
+    "assets": 65,
+    "pseudos": 0
+   },
+   "capturedAt": "2026-12-18T10:46:54.778Z",
+   "actions": [
+    {
+     "a": "tap",
+     "ok": true
+    },
+    {
+     "a": "wait",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 8158,
+    "sha256": "7e5e61592be82e00a3a308caed9efaf8707d3ba6307acea84acd765498f5d172",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/tool/tool#link-extract-panel",
+   "page": "pages/tool/tool",
+   "state": "link-extract-panel",
+   "label": "链接提取文案弹层",
+   "route": "pages/webview/webview",
+   "appVersion": "416",
+   "dir": "pages__tool__tool/link-extract-panel",
+   "counts": {
+    "wxView": 1,
+    "wxImage": 0,
+    "elements": 19,
+    "visibleElements": 6,
+    "hiddenElements": 13,
+    "textNodesInTree": 13,
+    "cssSheets": 5,
+    "cssRules": 2180,
+    "fontFaces": 12,
+    "assets": 65,
+    "pseudos": 0
+   },
+   "capturedAt": "2026-12-18T10:40:14.984Z",
+   "actions": [
+    {
+     "a": "tap",
+     "ok": true
+    },
+    {
+     "a": "wait",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 21360,
+    "sha256": "68480be7ace65ca185970380159eb24c18c80ba73787dabba1b3f7902d36a838",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/tool/tool#onekey-parse",
+   "page": "pages/tool/tool",
+   "state": "onekey-parse",
+   "label": "一键解析视频",
+   "route": "tool-package/pages/watermark/watermark",
+   "appVersion": "416",
+   "dir": "pages__tool__tool/onekey-parse",
+   "counts": {
+    "wxView": 41,
+    "wxImage": 3,
+    "elements": 76,
+    "visibleElements": 20,
+    "hiddenElements": 56,
+    "textNodesInTree": 34,
+    "cssSheets": 6,
+    "cssRules": 2306,
+    "fontFaces": 12,
+    "assets": 68,
+    "pseudos": 0
+   },
+   "capturedAt": "2026-12-18T10:49:38.896Z",
+   "actions": [
+    {
+     "a": "tap",
+     "ok": true
+    },
+    {
+     "a": "wait",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 13950,
+    "sha256": "f627531a8e6829167d93d50e6b4f14fe516ae1427bcdfea8fa719eba501402da",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/tool/tool#scrolled",
+   "page": "pages/tool/tool",
+   "state": "scrolled",
+   "label": "工具页滚动到底",
+   "route": "pages/tool/tool",
+   "appVersion": "416",
+   "dir": "pages__tool__tool/scrolled",
+   "counts": {
+    "wxView": 57,
+    "wxImage": 18,
+    "elements": 136,
+    "visibleElements": 95,
+    "hiddenElements": 41,
+    "textNodesInTree": 31,
+    "cssSheets": 6,
+    "cssRules": 2240,
+    "fontFaces": 12,
+    "assets": 79,
+    "pseudos": 0
+   },
+   "capturedAt": "2026-12-18T10:47:14.966Z",
+   "actions": [
+    {
+     "a": "scroll",
+     "ok": true
+    },
+    {
+     "a": "wait",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 135241,
+    "sha256": "d7138e708131d68bf59e058a6f8b49ab6c5796d2a7a978089b7854e498b7c856",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/voice-shop/voice-shop#default",
+   "page": "pages/voice-shop/voice-shop",
+   "state": "default",
+   "label": "找好声音（音色商店）默认态",
+   "route": "pages/voice-shop/voice-shop",
+   "appVersion": "416",
+   "dir": "pages__voice-shop__voice-shop/default",
+   "counts": {
+    "wxView": 299,
+    "wxImage": 64,
+    "elements": 531,
+    "visibleElements": 396,
+    "hiddenElements": 135,
+    "textNodesInTree": 126,
+    "cssSheets": 6,
+    "cssRules": 2732,
+    "fontFaces": 12,
+    "assets": 106,
+    "pseudos": 53
+   },
+   "capturedAt": "2026-12-13T13:42:44.450Z",
+   "actions": [
+    {
+     "a": "tap",
+     "ok": true
+    },
+    {
+     "a": "tap",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 74783,
+    "sha256": "c2cdd66100114170e2df15f6406cb28c79bf548c54727fec2a74acb107d40293",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/voice-shop/voice-shop#search-empty",
+   "page": "pages/voice-shop/voice-shop",
+   "state": "search-empty",
+   "label": "搜索无结果（zzzz）",
+   "route": "pages/voice-shop/voice-shop",
+   "appVersion": "416",
+   "dir": "pages__voice-shop__voice-shop/search-empty",
+   "counts": {
+    "wxView": 76,
+    "wxImage": 11,
+    "elements": 158,
+    "visibleElements": 76,
+    "hiddenElements": 82,
+    "textNodesInTree": 36,
+    "cssSheets": 6,
+    "cssRules": 2732,
+    "fontFaces": 12,
+    "assets": 89,
+    "pseudos": 5
+   },
+   "capturedAt": "2026-12-18T10:50:48.857Z",
+   "actions": [
+    {
+     "a": "type",
+     "ok": true
+    },
+    {
+     "a": "wait",
+     "ok": true
+    },
+    {
+     "a": "type",
+     "ok": true
+    },
+    {
+     "a": "wait",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 89056,
+    "sha256": "9e5371a80b05de6dfe4690949477c1be3bb262052778fadec6469ac696e188aa",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/voice-shop/voice-shop#search-focus",
+   "page": "pages/voice-shop/voice-shop",
+   "state": "search-focus",
+   "label": "搜索框聚焦",
+   "route": "pages/voice-shop/voice-shop",
+   "appVersion": "416",
+   "dir": "pages__voice-shop__voice-shop/search-focus",
+   "counts": {
+    "wxView": 302,
+    "wxImage": 68,
+    "elements": 551,
+    "visibleElements": 335,
+    "hiddenElements": 216,
+    "textNodesInTree": 126,
+    "cssSheets": 6,
+    "cssRules": 2732,
+    "fontFaces": 12,
+    "assets": 110,
+    "pseudos": 53
+   },
+   "capturedAt": "2026-12-18T10:44:58.695Z",
+   "actions": [
+    {
+     "a": "tap",
+     "ok": true
+    },
+    {
+     "a": "wait",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 134339,
+    "sha256": "4966914e2973e1806e845fd7ab71c2ac390b12e95b083e18de71a0e450d97321",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/voice-shop/voice-shop#tab-sound",
+   "page": "pages/voice-shop/voice-shop",
+   "state": "tab-sound",
+   "label": "声音 tab 入口（声音商店）",
+   "route": "pages/voice-shop/voice-shop",
+   "appVersion": "416",
+   "dir": "pages__voice-shop__voice-shop/tab-sound",
+   "counts": {
+    "wxView": 302,
+    "wxImage": 68,
+    "elements": 551,
+    "visibleElements": 335,
+    "hiddenElements": 216,
+    "textNodesInTree": 126,
+    "cssSheets": 6,
+    "cssRules": 2732,
+    "fontFaces": 12,
+    "assets": 110,
+    "pseudos": 53
+   },
+   "capturedAt": "2026-12-13T13:32:54.151Z",
+   "actions": [],
+   "note": "底部「声音」tab 直接进入，路由与「更换」入口同为 pages/voice-shop/voice-shop，但无返回箭头，分类 tab 为 抖音最火/特色声音/会员限免/声咖会/更多；同一路由两种入口形态，恢复工程需按入口区分。",
+   "screenshot": {
+    "bytes": 134263,
+    "sha256": "e1c4c99ab82510dda962606d510017c43886cdb3520c596e47b99a7ec111a033",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  },
+  {
+   "id": "pages/voice-shop/voice-shop#voice-detail",
+   "page": "pages/voice-shop/voice-shop",
+   "state": "voice-detail",
+   "label": "发音人详情",
+   "route": "pages/voice-shop/voice-shop",
+   "appVersion": "416",
+   "dir": "pages__voice-shop__voice-shop/voice-detail",
+   "counts": {
+    "wxView": 447,
+    "wxImage": 82,
+    "elements": 766,
+    "visibleElements": 536,
+    "hiddenElements": 230,
+    "textNodesInTree": 198,
+    "cssSheets": 6,
+    "cssRules": 2732,
+    "fontFaces": 12,
+    "assets": 122,
+    "pseudos": 54
+   },
+   "capturedAt": "2026-12-18T10:45:14.788Z",
+   "actions": [
+    {
+     "a": "type",
+     "ok": true
+    },
+    {
+     "a": "wait",
+     "ok": true
+    },
+    {
+     "a": "tap",
+     "ok": true
+    },
+    {
+     "a": "wait",
+     "ok": true
+    }
+   ],
+   "note": null,
+   "screenshot": {
+    "bytes": 92508,
+    "sha256": "873eda2a46cff6046495e55cdf51f22c9910c34f270d0272aeb79ecfb3f0b0a0",
+    "source": "windows-gdi（真实画面）"
+   },
+   "frameConsistent": true,
+   "filesOk": true
+  }
+ ],
+ "h5": {
+  "note": "高阶版：小程序 web-view 承载 m.moyin.com/#/article；xweb 内部 DOM 不可通过小程序帧树读取，本组为同源 H5 在标准 Chromium、同视口下的真实渲染采集。",
+  "states": [
+   {
+    "id": "h5:article#default",
+    "page": "article",
+    "state": "default",
+    "label": "高阶版默认态（空文本，冷加载）",
+    "route": "#/article",
+    "kind": "h5",
+    "source": "h5-direct（标准 Chromium CDP）",
+    "dir": "h5/article__default/default",
+    "counts": {
+     "elements": 336,
+     "visibleElements": 46,
+     "hiddenElements": 290,
+     "pseudoNodes": 3,
+     "cssSheets": 4,
+     "cssRules": 1275,
+     "fontFaces": 1,
+     "images": 27,
+     "perfEntries": 189,
+     "harEntries": 195
+    },
+    "capturedAt": "2026-12-13T14:23:20.714Z",
+    "actions": [],
+    "note": "先开监听再整页加载（一次性缓存参数保 token）；正文判断收紧、落地校验；CSS 由 CSSOM 全量获取。视口 414x781 DPR1，与小程序 web-view 一致。",
+    "screenshot": {
+     "bytes": 26215,
+     "sha256": "857fd307dedd0417da1db015a8672cffff0a00c839d0ec3929316b7662a297db",
+     "source": "h5-direct（标准 Chromium CDP）"
+    },
+    "filesOk": true
+   },
+   {
+    "id": "h5:article#emotion-picker",
+    "page": "article",
+    "state": "emotion-picker",
+    "label": "情绪选择器（17项）",
+    "route": "#/article",
+    "kind": "h5",
+    "source": "h5-direct（标准 Chromium CDP）",
+    "dir": "h5/article__emotion-picker/emotion-picker",
+    "counts": {
+     "elements": 382,
+     "visibleElements": 92,
+     "hiddenElements": 290,
+     "pseudoNodes": 3,
+     "cssSheets": 4,
+     "cssRules": 1275,
+     "fontFaces": 1,
+     "images": 44,
+     "perfEntries": 208,
+     "harEntries": 215
+    },
+    "capturedAt": "2026-12-13T14:22:46.825Z",
+    "actions": [
+     {
+      "a": "默认",
+      "ok": true
+     }
+    ],
+    "note": "点击「默认」打开「风格选择」：情绪 17 项（默认/抒情/新闻/欢快/亲切/恐惧/淑女/冷静/深情/生气/严肃/抱怨/悲伤/闲聊/客服/呢喃/助理），比小程序基础版多 6 项。未确认。",
+    "screenshot": {
+     "bytes": 76792,
+     "sha256": "f42491f3aa9f08acf3e1f0b9e31b1a8a243f7a0f4cb14363e616a11ed2390479",
+     "source": "h5-direct（标准 Chromium CDP）"
+    },
+    "filesOk": true
+   },
+   {
+    "id": "h5:article#header-expanded",
+    "page": "article",
+    "state": "header-expanded",
+    "label": "顶部工具栏展开态（含语调行）",
+    "route": "#/article",
+    "kind": "h5",
+    "source": "h5-direct（标准 Chromium CDP）",
+    "dir": "h5/article__header-expanded/header-expanded",
+    "counts": {
+     "elements": 336,
+     "visibleElements": 54,
+     "hiddenElements": 282,
+     "pseudoNodes": 3,
+     "cssSheets": 4,
+     "cssRules": 1275,
+     "fontFaces": 1,
+     "images": 27,
+     "perfEntries": 190,
+     "harEntries": 197
+    },
+    "capturedAt": "2026-12-13T14:21:37.643Z",
+    "actions": [
+     {
+      "a": ".more img",
+      "ok": true
+     }
+    ],
+    "note": null,
+    "screenshot": {
+     "bytes": 27308,
+     "sha256": "3829e0e379bd8f58e62df7bd407bdef1425b44fada490fd8fb474d2d77eafbd8",
+     "source": "h5-direct（标准 Chromium CDP）"
+    },
+    "filesOk": true
+   },
+   {
+    "id": "h5:article#pitch-picker",
+    "page": "article",
+    "state": "pitch-picker",
+    "label": "语调选择器",
+    "route": "#/article",
+    "kind": "h5",
+    "source": "h5-direct（标准 Chromium CDP）",
+    "dir": "h5/article__pitch-picker/pitch-picker",
+    "counts": {
+     "elements": 392,
+     "visibleElements": 110,
+     "hiddenElements": 282,
+     "pseudoNodes": 4,
+     "cssSheets": 4,
+     "cssRules": 1275,
+     "fontFaces": 1,
+     "images": 27,
+     "perfEntries": 191,
+     "harEntries": 198
+    },
+    "capturedAt": "2026-12-13T14:22:00.925Z",
+    "actions": [
+     {
+      "a": ".more img",
+      "ok": true
+     },
+     {
+      "a": "0语调",
+      "ok": true
+     }
+    ],
+    "note": null,
+    "screenshot": {
+     "bytes": 20204,
+     "sha256": "cc1198eb5c8d71f653415283a6d0a3284de999a6c12d38589bb8097d32113492",
+     "source": "h5-direct（标准 Chromium CDP）"
+    },
+    "filesOk": true
+   },
+   {
+    "id": "h5:article#speed-picker",
+    "page": "article",
+    "state": "speed-picker",
+    "label": "语速选择器（滚轮）",
+    "route": "#/article",
+    "kind": "h5",
+    "source": "h5-direct（标准 Chromium CDP）",
+    "dir": "h5/article__speed-picker/speed-picker",
+    "counts": {
+     "elements": 428,
+     "visibleElements": 138,
+     "hiddenElements": 290,
+     "pseudoNodes": 4,
+     "cssSheets": 4,
+     "cssRules": 1275,
+     "fontFaces": 1,
+     "images": 27,
+     "perfEntries": 191,
+     "harEntries": 198
+    },
+    "capturedAt": "2026-12-13T14:21:45.237Z",
+    "actions": [
+     {
+      "a": "1.0x语速",
+      "ok": true
+     }
+    ],
+    "note": null,
+    "screenshot": {
+     "bytes": 21525,
+     "sha256": "65c15967303b64c332722837a581ce3f76cb73c096227e131915d1fd6b7d5215",
+     "source": "h5-direct（标准 Chromium CDP）"
+    },
+    "filesOk": true
+   },
+   {
+    "id": "h5:article#text",
+    "page": "article",
+    "state": "text",
+    "label": "高阶版输入文案（16字，工具条展开）",
+    "route": "#/article",
+    "kind": "h5",
+    "source": "h5-direct（标准 Chromium CDP）",
+    "dir": "h5/article__text/text",
+    "counts": {
+     "elements": 336,
+     "visibleElements": 83,
+     "hiddenElements": 253,
+     "pseudoNodes": 2,
+     "cssSheets": 4,
+     "cssRules": 1275,
+     "fontFaces": 1,
+     "images": 27,
+     "perfEntries": 191,
+     "harEntries": 195
+    },
+    "capturedAt": "2026-12-13T14:22:57.346Z",
+    "actions": [],
+    "note": "原生 setter + input/change 写入 18 个字符（界面按汉字计 16 字），底部编辑工具条出现：键盘/播放/翻译/停顿/多音字/自定义/完成。未点配音与下载。",
+    "screenshot": {
+     "bytes": 23312,
+     "sha256": "e87b92031ab2dde563bb0fc472fe725f8ba9ebff2fcb709b6f78d80d0c9cc72a",
+     "source": "h5-direct（标准 Chromium CDP）"
+    },
+    "filesOk": true
+   },
+   {
+    "id": "h5:article#voice-picker",
+    "page": "article",
+    "state": "voice-picker",
+    "label": "找好声音（H5 版音色商店）",
+    "route": "#/article",
+    "kind": "h5",
+    "source": "h5-direct（标准 Chromium CDP）",
+    "dir": "h5/article__voice-picker/voice-picker",
+    "counts": {
+     "elements": 954,
+     "visibleElements": 664,
+     "hiddenElements": 290,
+     "pseudoNodes": 5,
+     "cssSheets": 4,
+     "cssRules": 1275,
+     "fontFaces": 1,
+     "images": 135,
+     "perfEntries": 246,
+     "harEntries": 254
+    },
+    "capturedAt": "2026-12-13T14:22:20.827Z",
+    "actions": [
+     {
+      "a": "小柔",
+      "ok": true
+     }
+    ],
+    "note": null,
+    "screenshot": {
+     "bytes": 113655,
+     "sha256": "1d2bc07d3c3eba9df1dce6fc828ecb823abb09b3e84939efe682bdf5737401d4",
+     "source": "h5-direct（标准 Chromium CDP）"
+    },
+    "filesOk": true
+   }
+  ]
+ },
+ "problems": []
+}

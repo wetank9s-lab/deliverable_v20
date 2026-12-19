@@ -1,0 +1,54 @@
+{
+ "emotion-picker": {
+  "component": "PanelEmotion",
+  "parentSel": [
+   "div.real-container",
+   "div.page-audition.content"
+  ],
+  "indexRange": [
+   2,
+   3
+  ],
+  "nodes": 63,
+  "topCount": 2
+ },
+ "pitch-picker": {
+  "component": "PanelPitch",
+  "parentSel": [
+   "div.real-container",
+   "div.page-audition.content"
+  ],
+  "indexRange": [
+   2,
+   3
+  ],
+  "nodes": 56,
+  "topCount": 2
+ },
+ "speed-picker": {
+  "component": "PanelSpeed",
+  "parentSel": [
+   "div.real-container",
+   "div.page-audition.content"
+  ],
+  "indexRange": [
+   2,
+   3
+  ],
+  "nodes": 92,
+  "topCount": 2
+ },
+ "voice-picker": {
+  "component": "PanelVoice",
+  "parentSel": [
+   "div.real-container",
+   "div.page-audition.content"
+  ],
+  "indexRange": [
+   2,
+   3
+  ],
+  "nodes": 618,
+  "topCount": 2
+ }
+}

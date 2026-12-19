@@ -1,0 +1,205 @@
+<!-- 由 tools/build_mp.py 从 live_capture 证据机械生成，请勿手改。
+     页面：pages/tool/tool（416 版本，状态 2 个）
+     证据等级：机械恢复（节点层级/class/文本/资源引用来自运行时 DOM）。
+     wx-image / wx-textarea / wx-swiper / wx-scroll-view 的宿主内部实现已剔除或透明展开。 -->
+<scroll-view scroll-y class="page-root page-scroll" id="pageScroll" scroll-top="{{scrollTopVal}}" bindscroll="onPageScroll" enhanced="{{true}}" show-scrollbar="{{false}}" style="height:100vh">
+  <view data-eid="n0" class="page-container mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+    <view data-eid="n1" class="h5-div tool-banner mn" style="margin-top: 20px;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+      <swiper data-eid="n2" class="banner-swipper mn" current="0" display-multiple-items="1" duration="500" easing-function="default" indicator-active-color="#333" indicator-color="#999" interval="5000" next-margin="0px" previous-margin="0px">
+        <swiper-item data-eid="n6" style="position: absolute; width: 100%; height: 100%; transform: translate(0%, 0px) translateZ(0px);" class="mn">
+          <view data-eid="n7" class="banners activity mn">
+            <image data-eid="n8" class="bg mn" mode="scaleToFill" src="/pkg-tool/assets/76cf914965615040c3ed0977b321d3e42bff8fca6ad8a48dbb5e157c2d300273.webp" />
+            <view data-eid="n11" class="indexs mn">
+              1/1
+            </view>
+          </view>
+        </swiper-item>
+      </swiper>
+    </view>
+    <view data-eid="n14" class="card-list mn">
+      <view data-eid="n15" class="h5-view card-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="goPage" data-to="pkg-tool/watermark/watermark">
+        <view data-eid="n16" class="card-title mn">
+          <image data-eid="n17" class="image mn" mode="scaleToFill" src="/pkg-tool/assets/a2f5b58a3115e2388dc88ffa27d04e1a6a1284fbe467d8e06cfa58100bef3760.webp" />
+          <view data-eid="n20" class="h1 mn">
+            一键解析视频
+            <view data-eid="n21" class="h2 mn">
+              请输入视频链接或图集链接
+            </view>
+          </view>
+          <view data-eid="n22" style="display: flex; align-items: center; height: 43px; margin-left: auto;" class="mn">
+            <image data-eid="n23" class="right-row mn" mode="scaleToFill" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAVFBMVEUAAAD///+AgIBAQJ9GRqJAQKo7O503SaRJSaRERKpAQJ9AQKY9PZ4+PqI+Pp85Pp88PJs8PJ86Pp05PJo5PJ45PZw6PZ05PJw7O506PJw6PZ05O5xiDB05AAAAHHRSTlMAAQIICwwNDg4PEBQVISUtM0BGTExQU1VbXWBnMeXgowAAAHFJREFUWMPt1zcOgEAQQ9Ehs+S8gO9/TxroERYSEnb/fj1jpn1+SUbxaATmlAj0ALAShQ1kwYMsNGALnQoqqKDC64XJ2EL+NNCeAUd6H3B+c6Qv5OXl/+Zr0l+H5mNvO+ltIL3FC+AJbxaWVaivS7uxA1q9Ki9H3cuuAAAAAElFTkSuQmCC" />
+          </view>
+        </view>
+        <view data-eid="n26" class="mn"></view>
+      </view>
+      <view data-eid="n27" class="h5-view card-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n28" class="card-title mn">
+          <image data-eid="n29" class="image mn" mode="scaleToFill" src="/pkg-tool/assets/ba2536a3e3672eebbfe5f7a78a321007f69582bcd42d7962dc5db38402a1bda8.webp" />
+          <view data-eid="n32" class="h1 mn">
+            文案提取
+          </view>
+          <view data-eid="n33" class="tag mn">
+            会员免费
+          </view>
+        </view>
+        <view data-eid="n34" class="mn">
+          <view data-eid="n35" class="h5-view view-h2 card mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <image data-eid="n36" class="image mn" mode="scaleToFill" src="/pkg-tool/assets/3f21f6ad399a0b269309a7f2e9dbc1215278dcd3f0a07dfa1b92c7077aa98256.webp" />
+            <view data-eid="n39" class="tools-content content-wrapper mn">
+              <view data-eid="n40" class="content-l mn">
+                <view data-eid="n41" class="h1 mn" hover-class="none" bindtap="goPage" data-to="pkg-tool/extract/extract?state=link-extract-panel&mode=link">
+                  链接提取文案
+                </view>
+                <view data-eid="n42" class="h2 mn">
+                  短视频链接，支持20多家视频网站
+                </view>
+              </view>
+            </view>
+            <view data-eid="n43" style="display: flex; align-items: center;" class="mn">
+              <image data-eid="n44" class="right-row mn" mode="scaleToFill" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAVFBMVEUAAAD///+AgIBAQJ9GRqJAQKo7O503SaRJSaRERKpAQJ9AQKY9PZ4+PqI+Pp85Pp88PJs8PJ86Pp05PJo5PJ45PZw6PZ05PJw7O506PJw6PZ05O5xiDB05AAAAHHRSTlMAAQIICwwNDg4PEBQVISUtM0BGTExQU1VbXWBnMeXgowAAAHFJREFUWMPt1zcOgEAQQ9Ehs+S8gO9/TxroERYSEnb/fj1jpn1+SUbxaATmlAj0ALAShQ1kwYMsNGALnQoqqKDC64XJ2EL+NNCeAUd6H3B+c6Qv5OXl/+Zr0l+H5mNvO+ltIL3FC+AJbxaWVaivS7uxA1q9Ki9H3cuuAAAAAElFTkSuQmCC" />
+            </view>
+          </view>
+          <view data-eid="n47" class="h5-view view-h2 card mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <image data-eid="n48" class="image mn" mode="scaleToFill" src="/pkg-tool/assets/e7f6ea09362a0ad3b34cae67482bab0ecfd8564c2b4c14ea1d0a871e4d987e64.webp" />
+            <view data-eid="n51" class="tools-content content-wrapper mn">
+              <view data-eid="n52" class="content-l mn">
+                <view data-eid="n53" class="h1 mn" hover-class="none" bindtap="goPage" data-to="pkg-tool/extract/extract?state=file-extract-panel&mode=file">
+                  文件提取文案
+                </view>
+                <view data-eid="n54" class="h2 mn">
+                  支持视频文件，格式MP4
+                </view>
+              </view>
+            </view>
+            <view data-eid="n55" style="display: flex; align-items: center;" class="mn">
+              <image data-eid="n56" class="right-row mn" mode="scaleToFill" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAVFBMVEUAAAD///+AgIBAQJ9GRqJAQKo7O503SaRJSaRERKpAQJ9AQKY9PZ4+PqI+Pp85Pp88PJs8PJ86Pp05PJo5PJ45PZw6PZ05PJw7O506PJw6PZ05O5xiDB05AAAAHHRSTlMAAQIICwwNDg4PEBQVISUtM0BGTExQU1VbXWBnMeXgowAAAHFJREFUWMPt1zcOgEAQQ9Ehs+S8gO9/TxroERYSEnb/fj1jpn1+SUbxaATmlAj0ALAShQ1kwYMsNGALnQoqqKDC64XJ2EL+NNCeAUd6H3B+c6Qv5OXl/+Zr0l+H5mNvO+ltIL3FC+AJbxaWVaivS7uxA1q9Ki9H3cuuAAAAAElFTkSuQmCC" />
+            </view>
+          </view>
+          <view data-eid="n59" class="h5-view view-h2 card mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <image data-eid="n60" class="image mn" mode="scaleToFill" src="/pkg-tool/assets/b2c4fe981d368abf0afe82e0b71866b579ebde34748c5ba9060fb940adb0eb60.webp" />
+            <view data-eid="n63" class="tools-content content-wrapper mn">
+              <view data-eid="n64" class="content-l mn">
+                <view data-eid="n65" class="h1 mn" hover-class="none" bindtap="goPage" data-to="pkg-tool/extract/extract?state=history-extract&mode=history">
+                  历史提取记录
+                </view>
+                <view data-eid="n66" class="h2 mn" hover-class="none" bindtap="goPage" data-to="pkg-tool/extract/extract?state=history-extract&mode=history">
+                  历史提取记录
+                </view>
+              </view>
+            </view>
+            <view data-eid="n67" style="display: flex; align-items: center;" class="mn">
+              <image data-eid="n68" class="right-row mn" mode="scaleToFill" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAVFBMVEUAAAD///+AgIBAQJ9GRqJAQKo7O503SaRJSaRERKpAQJ9AQKY9PZ4+PqI+Pp85Pp88PJs8PJ86Pp05PJo5PJ45PZw6PZ05PJw7O506PJw6PZ05O5xiDB05AAAAHHRSTlMAAQIICwwNDg4PEBQVISUtM0BGTExQU1VbXWBnMeXgowAAAHFJREFUWMPt1zcOgEAQQ9Ehs+S8gO9/TxroERYSEnb/fj1jpn1+SUbxaATmlAj0ALAShQ1kwYMsNGALnQoqqKDC64XJ2EL+NNCeAUd6H3B+c6Qv5OXl/+Zr0l+H5mNvO+ltIL3FC+AJbxaWVaivS7uxA1q9Ki9H3cuuAAAAAElFTkSuQmCC" />
+            </view>
+          </view>
+        </view>
+      </view>
+      <view data-eid="n71" class="h5-view card-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n72" class="card-title mn">
+          <image data-eid="n73" class="image mn" mode="scaleToFill" src="/pkg-tool/assets/c82e1475ac826f686ebd2045e2667293cae66176240a379ca9288f2fb9c38535.jpg" />
+          <view data-eid="n76" class="h1 mn">
+            一键生成
+          </view>
+        </view>
+        <view data-eid="n77" class="mn">
+          <view data-eid="n78" class="h5-view view-h2 card mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <image data-eid="n79" class="image mn" mode="scaleToFill" src="/pkg-tool/assets/cbfe7e1915af45666ce4482309dc22ff3db5b7e755db488376c4d84aa5cc7d6f.jpg" />
+            <view data-eid="n82" class="tools-content content-wrapper mn">
+              <view data-eid="n83" class="content-l mn">
+                <view data-eid="n84" class="h1 mn">
+                  一键生成文案
+                </view>
+                <view data-eid="n85" class="h2 mn">
+                  根据提供的描述智能生成优质文案内容
+                </view>
+              </view>
+            </view>
+            <view data-eid="n86" style="display: flex; align-items: center;" class="mn">
+              <image data-eid="n87" class="right-row mn" mode="scaleToFill" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAVFBMVEUAAAD///+AgIBAQJ9GRqJAQKo7O503SaRJSaRERKpAQJ9AQKY9PZ4+PqI+Pp85Pp88PJs8PJ86Pp05PJo5PJ45PZw6PZ05PJw7O506PJw6PZ05O5xiDB05AAAAHHRSTlMAAQIICwwNDg4PEBQVISUtM0BGTExQU1VbXWBnMeXgowAAAHFJREFUWMPt1zcOgEAQQ9Ehs+S8gO9/TxroERYSEnb/fj1jpn1+SUbxaATmlAj0ALAShQ1kwYMsNGALnQoqqKDC64XJ2EL+NNCeAUd6H3B+c6Qv5OXl/+Zr0l+H5mNvO+ltIL3FC+AJbxaWVaivS7uxA1q9Ki9H3cuuAAAAAElFTkSuQmCC" />
+            </view>
+          </view>
+          <view data-eid="n90" class="h5-view view-h2 card mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <image data-eid="n91" class="image mn" mode="scaleToFill" src="/pkg-tool/assets/3271dd870147ae395a2e162fdbb30fcef9550c70738635ec94b4e163aa866201.jpg" />
+            <view data-eid="n94" class="tools-content content-wrapper mn">
+              <view data-eid="n95" class="content-l mn">
+                <view data-eid="n96" class="h1 mn">
+                  历史生成记录
+                </view>
+                <view data-eid="n97" class="h2 mn">
+                  历史生成记录查询
+                </view>
+              </view>
+            </view>
+            <view data-eid="n98" style="display: flex; align-items: center;" class="mn">
+              <image data-eid="n99" class="right-row mn" mode="scaleToFill" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAVFBMVEUAAAD///+AgIBAQJ9GRqJAQKo7O503SaRJSaRERKpAQJ9AQKY9PZ4+PqI+Pp85Pp88PJs8PJ86Pp05PJo5PJ45PZw6PZ05PJw7O506PJw6PZ05O5xiDB05AAAAHHRSTlMAAQIICwwNDg4PEBQVISUtM0BGTExQU1VbXWBnMeXgowAAAHFJREFUWMPt1zcOgEAQQ9Ehs+S8gO9/TxroERYSEnb/fj1jpn1+SUbxaATmlAj0ALAShQ1kwYMsNGALnQoqqKDC64XJ2EL+NNCeAUd6H3B+c6Qv5OXl/+Zr0l+H5mNvO+ltIL3FC+AJbxaWVaivS7uxA1q9Ki9H3cuuAAAAAElFTkSuQmCC" />
+            </view>
+          </view>
+        </view>
+      </view>
+      <view data-eid="n102" class="h5-view card-p mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n103" class="card-title mn">
+          <image data-eid="n104" class="image mn" mode="scaleToFill" src="/pkg-tool/assets/cce8ada000b3c82869ab9a1c0f2ef30c98d10db64623323a1f6614b234787320.webp" />
+          <view data-eid="n107" class="h1 mn">
+            电脑版
+            <view data-eid="n108" class="h2 mn">
+              功能更多更强大，操作更便捷
+            </view>
+          </view>
+          <view data-eid="n109" style="display: flex; align-items: center; height: 43px; margin-left: auto;" class="mn">
+            <image data-eid="n110" class="right-row mn" mode="scaleToFill" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAVFBMVEUAAAD///+AgIBAQJ9GRqJAQKo7O503SaRJSaRERKpAQJ9AQKY9PZ4+PqI+Pp85Pp88PJs8PJ86Pp05PJo5PJ45PZw6PZ05PJw7O506PJw6PZ05O5xiDB05AAAAHHRSTlMAAQIICwwNDg4PEBQVISUtM0BGTExQU1VbXWBnMeXgowAAAHFJREFUWMPt1zcOgEAQQ9Ehs+S8gO9/TxroERYSEnb/fj1jpn1+SUbxaATmlAj0ALAShQ1kwYMsNGALnQoqqKDC64XJ2EL+NNCeAUd6H3B+c6Qv5OXl/+Zr0l+H5mNvO+ltIL3FC+AJbxaWVaivS7uxA1q9Ki9H3cuuAAAAAElFTkSuQmCC" />
+          </view>
+        </view>
+        <view data-eid="n113" class="mn"></view>
+      </view>
+    </view>
+    <view data-eid="n114" class="container container-new mn"></view>
+    <view data-eid="n115" class="fix-section mn">
+      <view data-eid="n116" class="container bottom-nav mn">
+        <view data-eid="n117" class="fix-section bottom-tabbar shadow mn">
+          <view data-eid="n118" class="item mn" hover-class="hover-class" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="goTab" data-to="pages/editor/editor">
+            <navigator data-eid="n119" style="cursor: pointer;" app-id="" delta="1" extra-data="null" hover-class="none" hover-start-time="50" hover-stay-time="600" open-type="redirect" path="" target="self" url="/pages/editor/editor" version="version" class="mn">
+              <image data-eid="n120" class="item-icon mn" mode="scaleToFill" src="/assets/ad3a824131899fdbd7977752ab57ec49f13006b064baec832218ca6a03f21bbd.png" />
+              <text data-eid="n123" class="item-name mn">
+                配音
+              </text>
+            </navigator>
+          </view>
+          <view data-eid="n125" class="item active mn" hover-class="hover-class" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="goTab" data-to="pkg-tool/tool/tool">
+            <image data-eid="n126" class="item-icon mn" mode="scaleToFill" src="/pkg-tool/assets/555cc3c262b2cef9e1d18bc82ecf614914d2f85c6bb03db614388b910bb1510f.png" />
+            <view data-eid="n129" class="item-name active mn">
+              工具
+            </view>
+          </view>
+          <view data-eid="n130" class="item item-voiceshop mn" hover-class="hover-class" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="goTab" data-to="pkg-shop/voice-shop/voice-shop">
+            <navigator data-eid="n131" style="cursor: pointer;" app-id="" delta="1" extra-data="null" hover-class="none" hover-start-time="50" hover-stay-time="600" open-type="redirect" path="" target="self" url="/pages/voice-shop/voice-shop" version="version" class="mn">
+              <image data-eid="n132" class="item-icon mn" mode="scaleToFill" src="/assets/6e625ee595ca08de2e75022311cc0d49aa9f0d4d5887a96c6da9a8c33a3aa546.png" />
+              <view data-eid="n135" class="item-name mn">
+                声音
+              </view>
+            </navigator>
+          </view>
+          <view data-eid="n136" class="item mn" hover-class="hover-class" hover-start-time="50" hover-stay-time="400" hover-class="none" bindtap="goTab" data-to="pkg-mine/mine-new/mine-new">
+            <navigator data-eid="n137" style="cursor: pointer;" app-id="" delta="1" extra-data="null" hover-class="none" hover-start-time="50" hover-stay-time="600" open-type="redirect" path="" target="self" url="/pages/mine-new/mine-new" version="version" class="mn">
+              <image data-eid="n138" class="item-icon mn" mode="scaleToFill" src="/assets/8b190a0bb1840f9272c793cc9b2b404fdbe612d66d7e58ee74a6aacb54c70796.png" />
+              <view data-eid="n141" class="item-name mn">
+                我的
+              </view>
+            </navigator>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n142" hover-class="none" hover-start-time="50" hover-stay-time="400" class="mn">
+      <view data-eid="n143" class="h5-view nut-overlay mn" style="animation-duration: 0.3s; z-index: 2000; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+      <view data-eid="n144" class="h5-view nut-popup round popup-center qr-popup-container mn" style="z-index: 2000; animation-duration: 0.3s; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n145" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n146" class="qr-popup mn">
+            <image data-eid="n147" class="qr-img mn" mode="scaleToFill" />
+          </view>
+          <view data-eid="n150" class="h5-view close-search-box mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <image data-eid="n151" class="h5-img close-pop-icon mn" mode="scaleToFill" src="/assets/ae5608e3dbe0d7761eb90b1afee823b5dd8fae8eeb57f19d92a23c670d66c9a4.png" />
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+</scroll-view>

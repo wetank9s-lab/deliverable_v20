@@ -1,0 +1,14 @@
+{
+ "key": "GET /moyin-account/v1/vipGuide/isShowGuide",
+ "fixture": {
+  "data": {
+   "show": false,
+   "moneyList": [],
+   "leftDays": null,
+   "vipType": null,
+   "isAllPackageVip": null
+  },
+  "code": 200,
+  "message": "OK"
+ }
+}

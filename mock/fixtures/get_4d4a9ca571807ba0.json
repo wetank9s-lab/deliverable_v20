@@ -1,0 +1,113 @@
+{
+ "key": "GET /moyin-account/v1/wallet/getWalletRecord",
+ "fixture": {
+  "data": [
+   {
+    "title": "流量",
+    "detail": "扫二维码次数",
+    "value": 0
+   },
+   {
+    "title": "交易笔数",
+    "detail": "扫二维码支付购买",
+    "value": 0
+   },
+   {
+    "title": "购买超级会员SVIP+全场声音",
+    "detail": [
+     {
+      "key": "***REDACTED***",
+      "value": "0"
+     },
+     {
+      "key": "***REDACTED***",
+      "value": "0"
+     },
+     {
+      "key": "***REDACTED***",
+      "value": "0"
+     }
+    ],
+    "value": 0
+   },
+   {
+    "title": "购买超级会员SVIP",
+    "detail": [
+     {
+      "key": "***REDACTED***",
+      "value": "0"
+     },
+     {
+      "key": "***REDACTED***",
+      "value": "0"
+     },
+     {
+      "key": "***REDACTED***",
+      "value": "0"
+     },
+     {
+      "key": "***REDACTED***",
+      "value": "0"
+     },
+     {
+      "key": "***REDACTED***",
+      "value": "0"
+     },
+     {
+      "key": "***REDACTED***",
+      "value": "0"
+     }
+    ],
+    "value": 0
+   },
+   {
+    "title": "购买体验会员VIP",
+    "detail": [
+     {
+      "key": "***REDACTED***",
+      "value": "0"
+     },
+     {
+      "key": "***REDACTED***",
+      "value": "0"
+     }
+    ],
+    "value": 0
+   },
+   {
+    "title": "购买声音",
+    "detail": [],
+    "value": 0
+   },
+   {
+    "title": "销售额",
+    "detail": [
+     {
+      "key": "***REDACTED***",
+      "value": "0.00"
+     },
+     {
+      "key": "***REDACTED***",
+      "value": "0.00"
+     },
+     {
+      "key": "***REDACTED***",
+      "value": "0.00"
+     },
+     {
+      "key": "***REDACTED***",
+      "value": "0.00"
+     }
+    ],
+    "value": 0
+   },
+   {
+    "title": "销售分成",
+    "detail": "",
+    "value": 0
+   }
+  ],
+  "code": 200,
+  "message": "OK"
+ }
+}

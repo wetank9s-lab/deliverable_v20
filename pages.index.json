@@ -1,0 +1,691 @@
+[
+ {
+  "page": "pages/editor/editor",
+  "id": "editor",
+  "title": "配音（基础版编辑器）",
+  "cap": "pages__editor__editor",
+  "pkg": "main",
+  "appVersion": "416",
+  "states": [
+   "default",
+   "keyboard-collapsed",
+   "multi-pronunciation",
+   "pause-panel",
+   "text-input",
+   "voice-settings"
+  ],
+  "compilePath": "pages/editor/editor",
+  "scrollable": false,
+  "baseNodes": 462,
+  "dynamicEids": [
+   "n16",
+   "n166",
+   "n168",
+   "n174",
+   "n175",
+   "n176",
+   "n179",
+   "n18",
+   "n180",
+   "n181",
+   "n194",
+   "n202",
+   "n203",
+   "n22",
+   "n232",
+   "n255",
+   "n256",
+   "n436"
+  ],
+  "cssRulesKept": 2129,
+  "cssRulesDroppedHost": 505,
+  "assetsCopied": 7,
+  "wxssInlinedAssets": [
+   "23daa9e1ddec2fd771fbd2d23657a6db3bc440a113bcea31f1c965bb93d93d43.png",
+   "3c99452c0354ffcdbd8d67bb33b32800975f9157904579728e9227ba91b8452a.png",
+   "420271182aa59f82f7f06a1878e37264bd773b9153b80baffa81f97f6b98876d.png",
+   "547abb1740ff6adc277f44e4cac765b5db7585cd4863f445a7baf7d56049c711.png",
+   "69fe027e4220a0f02b4d41246f3309b9ea0336d0b9b158dc9e573be79e21123c.png",
+   "72b139c517cdc193ff2c608385148389dd8f8af1318adce2a78667e205667b40.png",
+   "8557ff627f003da637ca77883d7ec8ce88031812bccc1321793f3b03ad9709ba.png",
+   "8de067dcddf73686be6a127754141c902be976b3b8b4e13b5891a0aec942dd30.png",
+   "8ec2f04ba7f499153dacbc3abd9ef181dcd2d171a4d681ade217b201a9b65c8b.png",
+   "ab4640ba5e35a134b3febe42567945f13ba72279ca917f3ae37a047093b9b055.png",
+   "ca49e4204bb4933fa983c2dea5fe2ee6cde3ed80c487140065a61e37b446266d.png",
+   "eff65054da2a5ebfc79bb94b360533b76fdda3675a23d3bfa559e8e519fb2466.png",
+   "fad02773b6aa17b31ce8618e5a5c2b797fc3201925d0efa8587f027fb13b9172.png"
+  ],
+  "wxssTooBigToInline": [
+   "2ca5256609cf95199510bfb21a01ce67ea2ecf164da080b9bd094794b99a7422.png",
+   "ce7d2b7039790b23c076c3adb0a1996c67470e290e609dd4352cca5d6fc35822.png"
+  ],
+  "remoteFonts": [
+   "https://mobvoi-backend-meishe-public.mobvoi.com/moyin-mp-cdn/cdnData/fonts/DouyinSansBold.otf",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Bold.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Light.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Medium.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Regular.woff2"
+  ],
+  "fontLocalMirror": {
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Regular.woff2": "/assets/ae3d156bfca4f50f2c451368070429ba74b1d299361d5801f1d2de861461103d.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Light.woff2": "/assets/08d0386cb6092413dcca7be16e68718ab516e36d4e04273366659726eee97238.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Medium.woff2": "/assets/a9b5836ea8c8fb7b75898c498ddaf70bb2c16538d7797c9791562369f3b4959d.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Bold.woff2": "/assets/0ce76c99bdf4ff4f694dc8b1ffc35c26e8deaca0bea0bf46e6d72e6db8c8a22c.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/moyin-mp-cdn/cdnData/fonts/DouyinSansBold.otf": "/assets/64ca83ed532c6e64f0c1344de1def681540b21e92f8e5e52482bf1b3cf8ee060.otf"
+  },
+  "missingAssets": [],
+  "viewportBasis": "414x781 DPR1（采集视口）",
+  "stateFragments": {
+   "keyboard-collapsed": 1,
+   "multi-pronunciation": 1,
+   "pause-panel": 1,
+   "text-input": 1,
+   "voice-settings": 1
+  },
+  "interaction": {
+   "tabbarLinks": 4,
+   "backLinks": 0,
+   "filterCards": 0,
+   "evidence": "推断（采集只记录 DOM 与几何，不记录事件绑定）"
+  },
+  "evidence": "机械恢复（运行时 DOM + CSSOM）"
+ },
+ {
+  "page": "pages/tool/tool",
+  "id": "tool",
+  "title": "工具",
+  "cap": "pages__tool__tool",
+  "pkg": "pkg-tool",
+  "appVersion": "416",
+  "states": [
+   "default",
+   "scrolled"
+  ],
+  "compilePath": "pkg-tool/tool/tool",
+  "scrollable": true,
+  "baseNodes": 154,
+  "dynamicEids": [],
+  "cssRulesKept": 1888,
+  "cssRulesDroppedHost": 505,
+  "assetsCopied": 11,
+  "wxssInlinedAssets": [
+   "1ecdcbbda058b9fcd90f5ccb22e3d3ed0615945d2a0d0e97113daa30ce01a221.png",
+   "23daa9e1ddec2fd771fbd2d23657a6db3bc440a113bcea31f1c965bb93d93d43.png",
+   "547abb1740ff6adc277f44e4cac765b5db7585cd4863f445a7baf7d56049c711.png",
+   "69fe027e4220a0f02b4d41246f3309b9ea0336d0b9b158dc9e573be79e21123c.png",
+   "72b139c517cdc193ff2c608385148389dd8f8af1318adce2a78667e205667b40.png",
+   "ab4640ba5e35a134b3febe42567945f13ba72279ca917f3ae37a047093b9b055.png",
+   "fad02773b6aa17b31ce8618e5a5c2b797fc3201925d0efa8587f027fb13b9172.png"
+  ],
+  "wxssTooBigToInline": [
+   "2ca5256609cf95199510bfb21a01ce67ea2ecf164da080b9bd094794b99a7422.png",
+   "ce7d2b7039790b23c076c3adb0a1996c67470e290e609dd4352cca5d6fc35822.png"
+  ],
+  "remoteFonts": [
+   "https://mobvoi-backend-meishe-public.mobvoi.com/moyin-mp-cdn/cdnData/fonts/DouyinSansBold.otf",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Bold.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Light.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Medium.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Regular.woff2"
+  ],
+  "fontLocalMirror": {
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Regular.woff2": "/assets/ae3d156bfca4f50f2c451368070429ba74b1d299361d5801f1d2de861461103d.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Light.woff2": "/assets/08d0386cb6092413dcca7be16e68718ab516e36d4e04273366659726eee97238.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Medium.woff2": "/assets/a9b5836ea8c8fb7b75898c498ddaf70bb2c16538d7797c9791562369f3b4959d.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Bold.woff2": "/assets/0ce76c99bdf4ff4f694dc8b1ffc35c26e8deaca0bea0bf46e6d72e6db8c8a22c.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/moyin-mp-cdn/cdnData/fonts/DouyinSansBold.otf": "/assets/64ca83ed532c6e64f0c1344de1def681540b21e92f8e5e52482bf1b3cf8ee060.otf"
+  },
+  "missingAssets": [],
+  "viewportBasis": "414x781 DPR1（采集视口）",
+  "stateFragments": {
+   "scrolled": 0
+  },
+  "interaction": {
+   "tabbarLinks": 4,
+   "backLinks": 0,
+   "filterCards": 0,
+   "evidence": "推断（采集只记录 DOM 与几何，不记录事件绑定）"
+  },
+  "evidence": "机械恢复（运行时 DOM + CSSOM）"
+ },
+ {
+  "page": "pages/voice-shop/voice-shop",
+  "id": "voice-shop",
+  "title": "找好声音（入口形态 A）",
+  "cap": "pages__voice-shop__voice-shop",
+  "pkg": "pkg-shop",
+  "appVersion": "416",
+  "states": [
+   "default"
+  ],
+  "compilePath": "pkg-shop/voice-shop/voice-shop",
+  "scrollable": false,
+  "baseNodes": 518,
+  "dynamicEids": [
+   "n106",
+   "n127",
+   "n148",
+   "n169",
+   "n190",
+   "n211",
+   "n232",
+   "n253",
+   "n274",
+   "n295",
+   "n315",
+   "n335",
+   "n355",
+   "n375",
+   "n395",
+   "n415",
+   "n435",
+   "n66",
+   "n86"
+  ],
+  "cssRulesKept": 2383,
+  "cssRulesDroppedHost": 505,
+  "assetsCopied": 20,
+  "wxssInlinedAssets": [
+   "060847609a99a1c6472f0a9336ca3b782d46d0f79b3498395fa1842ccfe7d29b.png",
+   "23daa9e1ddec2fd771fbd2d23657a6db3bc440a113bcea31f1c965bb93d93d43.png",
+   "420271182aa59f82f7f06a1878e37264bd773b9153b80baffa81f97f6b98876d.png",
+   "4323eb1bb96c58b7ba31332ebb794469067ee55a8853af041bd645e02bcf728c.png",
+   "547abb1740ff6adc277f44e4cac765b5db7585cd4863f445a7baf7d56049c711.png",
+   "69fe027e4220a0f02b4d41246f3309b9ea0336d0b9b158dc9e573be79e21123c.png",
+   "72b139c517cdc193ff2c608385148389dd8f8af1318adce2a78667e205667b40.png",
+   "744700ab2a76a88cbaf9d6d18ee6dcc287adf08704796de33b0aa5f45ca32d82.png",
+   "772d3162819322ac8df4af142cc5bb0658e889777b53e809a49e653267ae18a4.png",
+   "ab4640ba5e35a134b3febe42567945f13ba72279ca917f3ae37a047093b9b055.png",
+   "ad8685881a3d5d907c6dc06dc0c142196197e05912c2c03209a6db146f780513.png",
+   "e9bcc9b2ae52529e68b12abcb94ce1728bbf6b178706fc1a0b9be67b9b37d546.png",
+   "f641b1a4a4febeaa6c51d168d6f74748c924d87ddf916c8599367614957438d9.png",
+   "f7a6ebeb95adbe982edb275c5bbc50d8ad92b4ff27f1a2ae9c22130e45d63633.png",
+   "fad02773b6aa17b31ce8618e5a5c2b797fc3201925d0efa8587f027fb13b9172.png",
+   "fdf06a185a9646955f66ef3c9a5d0c9cbdbbb02506081dabe4c9406e83c25ddc.png"
+  ],
+  "wxssTooBigToInline": [
+   "2ca5256609cf95199510bfb21a01ce67ea2ecf164da080b9bd094794b99a7422.png",
+   "ce7d2b7039790b23c076c3adb0a1996c67470e290e609dd4352cca5d6fc35822.png",
+   "f8fbcb163afc8130c5d9e0dd98578e262da5e63e1ce7fd548124ac94b480c3ba.gif"
+  ],
+  "remoteFonts": [
+   "https://mobvoi-backend-meishe-public.mobvoi.com/moyin-mp-cdn/cdnData/fonts/DouyinSansBold.otf",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Bold.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Light.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Medium.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Regular.woff2"
+  ],
+  "fontLocalMirror": {
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Regular.woff2": "/assets/ae3d156bfca4f50f2c451368070429ba74b1d299361d5801f1d2de861461103d.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Light.woff2": "/assets/08d0386cb6092413dcca7be16e68718ab516e36d4e04273366659726eee97238.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Medium.woff2": "/assets/a9b5836ea8c8fb7b75898c498ddaf70bb2c16538d7797c9791562369f3b4959d.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Bold.woff2": "/assets/0ce76c99bdf4ff4f694dc8b1ffc35c26e8deaca0bea0bf46e6d72e6db8c8a22c.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/moyin-mp-cdn/cdnData/fonts/DouyinSansBold.otf": "/assets/64ca83ed532c6e64f0c1344de1def681540b21e92f8e5e52482bf1b3cf8ee060.otf"
+  },
+  "missingAssets": [],
+  "viewportBasis": "414x781 DPR1（采集视口）",
+  "stateFragments": {},
+  "interaction": {
+   "tabbarLinks": 0,
+   "backLinks": 1,
+   "filterCards": 19,
+   "evidence": "推断（采集只记录 DOM 与几何，不记录事件绑定）"
+  },
+  "evidence": "机械恢复（运行时 DOM + CSSOM）"
+ },
+ {
+  "page": "pages/voice-shop/voice-shop",
+  "id": "voice-shop-store",
+  "title": "声音商店（入口形态 B）",
+  "cap": "pages__voice-shop__voice-shop",
+  "pkg": "pkg-shop-store",
+  "appVersion": "416",
+  "states": [
+   "tab-sound",
+   "search-focus",
+   "search-empty",
+   "voice-detail"
+  ],
+  "compilePath": "pkg-shop-store/voice-shop-store/voice-shop-store",
+  "scrollable": false,
+  "baseNodes": 538,
+  "dynamicEids": [
+   "n0",
+   "n120",
+   "n14",
+   "n141",
+   "n15",
+   "n162",
+   "n17",
+   "n183",
+   "n204",
+   "n225",
+   "n246",
+   "n267",
+   "n288",
+   "n308",
+   "n328",
+   "n348",
+   "n368",
+   "n388",
+   "n408",
+   "n428",
+   "n448",
+   "n452",
+   "n51",
+   "n59",
+   "n79",
+   "n9",
+   "n99"
+  ],
+  "cssRulesKept": 2383,
+  "cssRulesDroppedHost": 505,
+  "assetsCopied": 6,
+  "wxssInlinedAssets": [
+   "060847609a99a1c6472f0a9336ca3b782d46d0f79b3498395fa1842ccfe7d29b.png",
+   "23daa9e1ddec2fd771fbd2d23657a6db3bc440a113bcea31f1c965bb93d93d43.png",
+   "420271182aa59f82f7f06a1878e37264bd773b9153b80baffa81f97f6b98876d.png",
+   "4323eb1bb96c58b7ba31332ebb794469067ee55a8853af041bd645e02bcf728c.png",
+   "547abb1740ff6adc277f44e4cac765b5db7585cd4863f445a7baf7d56049c711.png",
+   "69fe027e4220a0f02b4d41246f3309b9ea0336d0b9b158dc9e573be79e21123c.png",
+   "72b139c517cdc193ff2c608385148389dd8f8af1318adce2a78667e205667b40.png",
+   "744700ab2a76a88cbaf9d6d18ee6dcc287adf08704796de33b0aa5f45ca32d82.png",
+   "772d3162819322ac8df4af142cc5bb0658e889777b53e809a49e653267ae18a4.png",
+   "ab4640ba5e35a134b3febe42567945f13ba72279ca917f3ae37a047093b9b055.png",
+   "ad8685881a3d5d907c6dc06dc0c142196197e05912c2c03209a6db146f780513.png",
+   "e9bcc9b2ae52529e68b12abcb94ce1728bbf6b178706fc1a0b9be67b9b37d546.png",
+   "f641b1a4a4febeaa6c51d168d6f74748c924d87ddf916c8599367614957438d9.png",
+   "f7a6ebeb95adbe982edb275c5bbc50d8ad92b4ff27f1a2ae9c22130e45d63633.png",
+   "fad02773b6aa17b31ce8618e5a5c2b797fc3201925d0efa8587f027fb13b9172.png",
+   "fdf06a185a9646955f66ef3c9a5d0c9cbdbbb02506081dabe4c9406e83c25ddc.png"
+  ],
+  "wxssTooBigToInline": [
+   "2ca5256609cf95199510bfb21a01ce67ea2ecf164da080b9bd094794b99a7422.png",
+   "ce7d2b7039790b23c076c3adb0a1996c67470e290e609dd4352cca5d6fc35822.png",
+   "f8fbcb163afc8130c5d9e0dd98578e262da5e63e1ce7fd548124ac94b480c3ba.gif"
+  ],
+  "remoteFonts": [
+   "https://mobvoi-backend-meishe-public.mobvoi.com/moyin-mp-cdn/cdnData/fonts/DouyinSansBold.otf",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Bold.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Light.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Medium.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Regular.woff2"
+  ],
+  "fontLocalMirror": {
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Regular.woff2": "/assets/ae3d156bfca4f50f2c451368070429ba74b1d299361d5801f1d2de861461103d.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Light.woff2": "/assets/08d0386cb6092413dcca7be16e68718ab516e36d4e04273366659726eee97238.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Medium.woff2": "/assets/a9b5836ea8c8fb7b75898c498ddaf70bb2c16538d7797c9791562369f3b4959d.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Bold.woff2": "/assets/0ce76c99bdf4ff4f694dc8b1ffc35c26e8deaca0bea0bf46e6d72e6db8c8a22c.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/moyin-mp-cdn/cdnData/fonts/DouyinSansBold.otf": "/assets/64ca83ed532c6e64f0c1344de1def681540b21e92f8e5e52482bf1b3cf8ee060.otf"
+  },
+  "missingAssets": [
+   "https://mobvoi-backend-public.ticwear.com/image/moyingongfang/2021-06-08-depressed.png",
+   "https://mobvoi-backend-public.ticwear.com/image/moyingongfang/2021-06-08-embarrassed.png",
+   "https://mobvoi-search-public.mobvoi.com/video/cover/7b0225b7-573a-4375-b427-5449abcde98d.",
+   "https://mobvoi-search-public.mobvoi.com/videoDemo/moyingongfang/0977f23c9b3d4e53752fc58ce03c909f.png",
+   "https://mobvoi-search-public.mobvoi.com/videoDemo/moyingongfang/12cb1bbe5a9346679c06cb63c1511a67.jpeg",
+   "https://mobvoi-search-public.mobvoi.com/videoDemo/moyingongfang/722ee0ca4565a03fc52b76e6c051795d.jpeg",
+   "https://mobvoi-search-public.mobvoi.com/videoDemo/moyingongfang/74c31cead26cf84503675ea218cd343f.jpeg"
+  ],
+  "viewportBasis": "414x781 DPR1（采集视口）",
+  "stateFragments": {
+   "search-focus": 0,
+   "search-empty": 2,
+   "voice-detail": 1
+  },
+  "interaction": {
+   "tabbarLinks": 4,
+   "backLinks": 0,
+   "filterCards": 19,
+   "evidence": "推断（采集只记录 DOM 与几何，不记录事件绑定）"
+  },
+  "evidence": "机械恢复（运行时 DOM + CSSOM）"
+ },
+ {
+  "page": "pages/mine-new/mine-new",
+  "id": "mine-new",
+  "title": "我的",
+  "cap": "pages__mine-new__mine-new",
+  "pkg": "pkg-mine",
+  "appVersion": "416",
+  "states": [
+   "default",
+   "scrolled",
+   "cdk-exchange"
+  ],
+  "compilePath": "pkg-mine/mine-new/mine-new",
+  "scrollable": true,
+  "baseNodes": 159,
+  "dynamicEids": [
+   "n136",
+   "n143",
+   "n149",
+   "n79"
+  ],
+  "cssRulesKept": 1955,
+  "cssRulesDroppedHost": 505,
+  "assetsCopied": 18,
+  "wxssInlinedAssets": [
+   "23daa9e1ddec2fd771fbd2d23657a6db3bc440a113bcea31f1c965bb93d93d43.png",
+   "3053d5642a94808ecaa3db88106e74338c1218c46cd5dd1d436ae78b825666bd.png",
+   "547abb1740ff6adc277f44e4cac765b5db7585cd4863f445a7baf7d56049c711.png",
+   "69fe027e4220a0f02b4d41246f3309b9ea0336d0b9b158dc9e573be79e21123c.png",
+   "72b139c517cdc193ff2c608385148389dd8f8af1318adce2a78667e205667b40.png",
+   "9610bc00d0b07e0833123ca510af659bb110ebdaddeb7c7f969c716213d2415c.png",
+   "ab4640ba5e35a134b3febe42567945f13ba72279ca917f3ae37a047093b9b055.png",
+   "ae6752ed3bc277aa5e2b01727d27df3224a01f19cf678e00c5a515c47664503d.png",
+   "fad02773b6aa17b31ce8618e5a5c2b797fc3201925d0efa8587f027fb13b9172.png"
+  ],
+  "wxssTooBigToInline": [
+   "2ca5256609cf95199510bfb21a01ce67ea2ecf164da080b9bd094794b99a7422.png",
+   "ce7d2b7039790b23c076c3adb0a1996c67470e290e609dd4352cca5d6fc35822.png"
+  ],
+  "remoteFonts": [
+   "https://mobvoi-backend-meishe-public.mobvoi.com/moyin-mp-cdn/cdnData/fonts/DouyinSansBold.otf",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Bold.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Light.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Medium.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Regular.woff2"
+  ],
+  "fontLocalMirror": {
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Regular.woff2": "/assets/ae3d156bfca4f50f2c451368070429ba74b1d299361d5801f1d2de861461103d.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Light.woff2": "/assets/08d0386cb6092413dcca7be16e68718ab516e36d4e04273366659726eee97238.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Medium.woff2": "/assets/a9b5836ea8c8fb7b75898c498ddaf70bb2c16538d7797c9791562369f3b4959d.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Bold.woff2": "/assets/0ce76c99bdf4ff4f694dc8b1ffc35c26e8deaca0bea0bf46e6d72e6db8c8a22c.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/moyin-mp-cdn/cdnData/fonts/DouyinSansBold.otf": "/assets/64ca83ed532c6e64f0c1344de1def681540b21e92f8e5e52482bf1b3cf8ee060.otf"
+  },
+  "missingAssets": [],
+  "viewportBasis": "414x781 DPR1（采集视口）",
+  "stateFragments": {
+   "scrolled": 0,
+   "cdk-exchange": 2
+  },
+  "interaction": {
+   "tabbarLinks": 4,
+   "backLinks": 0,
+   "filterCards": 0,
+   "evidence": "推断（采集只记录 DOM 与几何，不记录事件绑定）"
+  },
+  "evidence": "机械恢复（运行时 DOM + CSSOM）"
+ },
+ {
+  "page": "mine-package/pages/works/works",
+  "id": "works",
+  "title": "我的作品",
+  "cap": "mine-package__pages__works__works",
+  "pkg": "pkg-works",
+  "appVersion": "416",
+  "states": [
+   "default"
+  ],
+  "compilePath": "pkg-works/works/works",
+  "scrollable": false,
+  "baseNodes": 151,
+  "dynamicEids": [],
+  "cssRulesKept": 1942,
+  "cssRulesDroppedHost": 505,
+  "assetsCopied": 2,
+  "wxssInlinedAssets": [
+   "23daa9e1ddec2fd771fbd2d23657a6db3bc440a113bcea31f1c965bb93d93d43.png",
+   "547abb1740ff6adc277f44e4cac765b5db7585cd4863f445a7baf7d56049c711.png",
+   "69fe027e4220a0f02b4d41246f3309b9ea0336d0b9b158dc9e573be79e21123c.png",
+   "72b139c517cdc193ff2c608385148389dd8f8af1318adce2a78667e205667b40.png",
+   "ab4640ba5e35a134b3febe42567945f13ba72279ca917f3ae37a047093b9b055.png",
+   "fad02773b6aa17b31ce8618e5a5c2b797fc3201925d0efa8587f027fb13b9172.png"
+  ],
+  "wxssTooBigToInline": [
+   "2ca5256609cf95199510bfb21a01ce67ea2ecf164da080b9bd094794b99a7422.png",
+   "ce7d2b7039790b23c076c3adb0a1996c67470e290e609dd4352cca5d6fc35822.png"
+  ],
+  "remoteFonts": [
+   "https://mobvoi-backend-meishe-public.mobvoi.com/moyin-mp-cdn/cdnData/fonts/DouyinSansBold.otf",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Bold.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Light.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Medium.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Regular.woff2"
+  ],
+  "fontLocalMirror": {
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Regular.woff2": "/assets/ae3d156bfca4f50f2c451368070429ba74b1d299361d5801f1d2de861461103d.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Light.woff2": "/assets/08d0386cb6092413dcca7be16e68718ab516e36d4e04273366659726eee97238.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Medium.woff2": "/assets/a9b5836ea8c8fb7b75898c498ddaf70bb2c16538d7797c9791562369f3b4959d.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Bold.woff2": "/assets/0ce76c99bdf4ff4f694dc8b1ffc35c26e8deaca0bea0bf46e6d72e6db8c8a22c.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/moyin-mp-cdn/cdnData/fonts/DouyinSansBold.otf": "/assets/64ca83ed532c6e64f0c1344de1def681540b21e92f8e5e52482bf1b3cf8ee060.otf"
+  },
+  "missingAssets": [],
+  "viewportBasis": "414x781 DPR1（采集视口）",
+  "stateFragments": {},
+  "interaction": {
+   "tabbarLinks": 0,
+   "backLinks": 0,
+   "filterCards": 0,
+   "evidence": "推断（采集只记录 DOM 与几何，不记录事件绑定）"
+  },
+  "evidence": "机械恢复（运行时 DOM + CSSOM）"
+ },
+ {
+  "page": "mine-package/pages/account/account",
+  "id": "account",
+  "title": "账号管理",
+  "cap": "mine-package__pages__account__account",
+  "pkg": "pkg-account",
+  "appVersion": "416",
+  "states": [
+   "default"
+  ],
+  "compilePath": "pkg-account/account/account",
+  "scrollable": false,
+  "baseNodes": 18,
+  "dynamicEids": [],
+  "cssRulesKept": 1834,
+  "cssRulesDroppedHost": 505,
+  "assetsCopied": 0,
+  "wxssInlinedAssets": [
+   "23daa9e1ddec2fd771fbd2d23657a6db3bc440a113bcea31f1c965bb93d93d43.png",
+   "547abb1740ff6adc277f44e4cac765b5db7585cd4863f445a7baf7d56049c711.png",
+   "69fe027e4220a0f02b4d41246f3309b9ea0336d0b9b158dc9e573be79e21123c.png",
+   "72b139c517cdc193ff2c608385148389dd8f8af1318adce2a78667e205667b40.png",
+   "ab4640ba5e35a134b3febe42567945f13ba72279ca917f3ae37a047093b9b055.png",
+   "fad02773b6aa17b31ce8618e5a5c2b797fc3201925d0efa8587f027fb13b9172.png"
+  ],
+  "wxssTooBigToInline": [
+   "2ca5256609cf95199510bfb21a01ce67ea2ecf164da080b9bd094794b99a7422.png",
+   "ce7d2b7039790b23c076c3adb0a1996c67470e290e609dd4352cca5d6fc35822.png"
+  ],
+  "remoteFonts": [
+   "https://mobvoi-backend-meishe-public.mobvoi.com/moyin-mp-cdn/cdnData/fonts/DouyinSansBold.otf",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Bold.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Light.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Medium.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Regular.woff2"
+  ],
+  "fontLocalMirror": {
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Regular.woff2": "/assets/ae3d156bfca4f50f2c451368070429ba74b1d299361d5801f1d2de861461103d.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Light.woff2": "/assets/08d0386cb6092413dcca7be16e68718ab516e36d4e04273366659726eee97238.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Medium.woff2": "/assets/a9b5836ea8c8fb7b75898c498ddaf70bb2c16538d7797c9791562369f3b4959d.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Bold.woff2": "/assets/0ce76c99bdf4ff4f694dc8b1ffc35c26e8deaca0bea0bf46e6d72e6db8c8a22c.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/moyin-mp-cdn/cdnData/fonts/DouyinSansBold.otf": "/assets/64ca83ed532c6e64f0c1344de1def681540b21e92f8e5e52482bf1b3cf8ee060.otf"
+  },
+  "missingAssets": [],
+  "viewportBasis": "414x781 DPR1（采集视口）",
+  "stateFragments": {},
+  "interaction": {
+   "tabbarLinks": 0,
+   "backLinks": 0,
+   "filterCards": 0,
+   "evidence": "推断（采集只记录 DOM 与几何，不记录事件绑定）"
+  },
+  "evidence": "机械恢复（运行时 DOM + CSSOM）"
+ },
+ {
+  "page": "pages/audition-web/audition-web",
+  "id": "audition-web",
+  "title": "高阶版 web-view 外壳（内部 H5 不在本工程）",
+  "cap": "pages__audition-web__audition-web",
+  "pkg": "pkg-audition",
+  "appVersion": "416",
+  "states": [
+   "default"
+  ],
+  "compilePath": "pkg-audition/audition-web/audition-web",
+  "scrollable": false,
+  "baseNodes": 6,
+  "dynamicEids": [],
+  "cssRulesKept": 1828,
+  "cssRulesDroppedHost": 505,
+  "assetsCopied": 0,
+  "wxssInlinedAssets": [
+   "23daa9e1ddec2fd771fbd2d23657a6db3bc440a113bcea31f1c965bb93d93d43.png",
+   "547abb1740ff6adc277f44e4cac765b5db7585cd4863f445a7baf7d56049c711.png",
+   "69fe027e4220a0f02b4d41246f3309b9ea0336d0b9b158dc9e573be79e21123c.png",
+   "72b139c517cdc193ff2c608385148389dd8f8af1318adce2a78667e205667b40.png",
+   "ab4640ba5e35a134b3febe42567945f13ba72279ca917f3ae37a047093b9b055.png",
+   "fad02773b6aa17b31ce8618e5a5c2b797fc3201925d0efa8587f027fb13b9172.png"
+  ],
+  "wxssTooBigToInline": [
+   "2ca5256609cf95199510bfb21a01ce67ea2ecf164da080b9bd094794b99a7422.png",
+   "ce7d2b7039790b23c076c3adb0a1996c67470e290e609dd4352cca5d6fc35822.png"
+  ],
+  "remoteFonts": [
+   "https://mobvoi-backend-meishe-public.mobvoi.com/moyin-mp-cdn/cdnData/fonts/DouyinSansBold.otf",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Bold.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Light.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Medium.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Regular.woff2"
+  ],
+  "fontLocalMirror": {
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Regular.woff2": "/assets/ae3d156bfca4f50f2c451368070429ba74b1d299361d5801f1d2de861461103d.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Light.woff2": "/assets/08d0386cb6092413dcca7be16e68718ab516e36d4e04273366659726eee97238.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Medium.woff2": "/assets/a9b5836ea8c8fb7b75898c498ddaf70bb2c16538d7797c9791562369f3b4959d.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/voice-maker-h5-cdn/font/HarmonyOS_Sans_SC_Bold.woff2": "/assets/0ce76c99bdf4ff4f694dc8b1ffc35c26e8deaca0bea0bf46e6d72e6db8c8a22c.woff2",
+   "https://mobvoi-backend-meishe-public.mobvoi.com/moyin-mp-cdn/cdnData/fonts/DouyinSansBold.otf": "/assets/64ca83ed532c6e64f0c1344de1def681540b21e92f8e5e52482bf1b3cf8ee060.otf"
+  },
+  "missingAssets": [
+   "https://m.moyin.com/#/?ww_token=<REDACTED>&wwid=anon_wwid_0000000000000000000000000000d&k=7536XA&wxMiniV=2&source=weapp&r=1&"
+  ],
+  "viewportBasis": "414x781 DPR1（采集视口）",
+  "stateFragments": {},
+  "interaction": {
+   "tabbarLinks": 0,
+   "backLinks": 0,
+   "filterCards": 0,
+   "evidence": "推断（采集只记录 DOM 与几何，不记录事件绑定）"
+  },
+  "evidence": "机械恢复（运行时 DOM + CSSOM）"
+ },
+ {
+  "page": "tool-package/pages/watermark/watermark",
+  "id": "watermark",
+  "title": "一键解析视频",
+  "cap": "custom:watermark",
+  "pkg": "pkg-tool",
+  "appVersion": "416",
+  "states": [
+   "onekey-parse"
+  ],
+  "compilePath": "pkg-tool/watermark/watermark",
+  "custom": true,
+  "webview": false,
+  "stateTrigger": {
+   "onekey-parse": "snapshot:onLoad(?state=)"
+  },
+  "baseNodes": 0,
+  "dynamicEids": [],
+  "interaction": {
+   "evidence": "V17 自建功能页（原创设计 + 本地 Mock）"
+  }
+ },
+ {
+  "page": "pages/webview/webview",
+  "id": "extract",
+  "title": "文案提取（H5 业务容器）",
+  "cap": "custom:extract",
+  "pkg": "pkg-tool",
+  "appVersion": "416",
+  "states": [
+   "link-extract-panel",
+   "file-extract-panel",
+   "history-extract"
+  ],
+  "compilePath": "pkg-tool/extract/extract",
+  "custom": true,
+  "webview": true,
+  "stateTrigger": {
+   "link-extract-panel": "webview-container:extract.html?mode=link",
+   "file-extract-panel": "webview-container:extract.html?mode=file",
+   "history-extract": "webview-container:extract.html?mode=history"
+  },
+  "baseNodes": 0,
+  "dynamicEids": [],
+  "interaction": {
+   "evidence": "V17 自建功能页（原创设计 + 本地 Mock）"
+  }
+ },
+ {
+  "page": "mine-package/pages/wallet/wallet",
+  "id": "wallet",
+  "title": "我的钱包",
+  "cap": "custom:wallet",
+  "pkg": "pkg-mine",
+  "appVersion": "416",
+  "states": [
+   "wallet"
+  ],
+  "compilePath": "pkg-mine/wallet/wallet",
+  "custom": true,
+  "webview": false,
+  "stateTrigger": {
+   "wallet": "snapshot:onLoad(?state=)+mock:/api/wallet"
+  },
+  "baseNodes": 0,
+  "dynamicEids": [],
+  "interaction": {
+   "evidence": "V17 自建功能页（原创设计 + 本地 Mock）"
+  }
+ },
+ {
+  "page": "pages/recharge-vip/recharge-vip",
+  "id": "recharge-vip",
+  "title": "会员中心",
+  "cap": "custom:recharge-vip",
+  "pkg": "pkg-mine",
+  "appVersion": "416",
+  "states": [
+   "vip-service",
+   "vip-center"
+  ],
+  "compilePath": "pkg-mine/recharge-vip/recharge-vip",
+  "custom": true,
+  "webview": false,
+  "stateTrigger": {
+   "vip-service": "snapshot:applyState(vip-service 新人福利弹窗)+mock:/api/vip/plans",
+   "vip-center": "snapshot:applyState(vip-center 关闭福利弹窗)+mock:/api/vip/plans"
+  },
+  "baseNodes": 0,
+  "dynamicEids": [],
+  "interaction": {
+   "evidence": "V17 自建功能页（原创设计 + 本地 Mock）"
+  }
+ },
+ {
+  "page": "tool-package/pages/order/index",
+  "id": "order",
+  "title": "消费记录（H5 业务容器）",
+  "cap": "custom:order",
+  "pkg": "pkg-mine",
+  "appVersion": "416",
+  "states": [
+   "records"
+  ],
+  "compilePath": "pkg-mine/order/order",
+  "custom": true,
+  "webview": true,
+  "stateTrigger": {
+   "records": "webview-container:order.html"
+  },
+  "baseNodes": 0,
+  "dynamicEids": [],
+  "interaction": {
+   "evidence": "V17 自建功能页（原创设计 + 本地 Mock）"
+  }
+ }
+]

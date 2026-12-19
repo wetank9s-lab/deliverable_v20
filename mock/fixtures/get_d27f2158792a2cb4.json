@@ -1,0 +1,11 @@
+{
+ "key": "GET /moyin-account/v1/synthesis-ticket/price",
+ "fixture": {
+  "data": {
+   "price": 1500,
+   "description": "合成次卡-单次"
+  },
+  "code": 200,
+  "message": "OK"
+ }
+}

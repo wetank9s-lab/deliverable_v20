@@ -1,0 +1,267 @@
+/* V18 WebView 内部业务页面（文案提取 / 提取历史 / 消费记录）视觉规范。
+   设计基准：live_capture/pages/**（V16 采集的 WebView 真实截图，414 宽，H5 内容区不含原生导航栏）。
+   取值来自参考截图逐像素测量（见 reports/V18_DELIVERY.md 设计基准表）：
+   页面底色 #f5f9ff / #f6f9ff；卡片白 + 16px 圆角；主蓝 #3583fb；渐变按钮 #8cdeff → #8cbcff。
+   仅本地静态资源（无外链字体/图片），图标与空态插画为内联原创 SVG。 */
+:root {
+  --wv-bg: #f5f9ff;
+  --wv-bg-order: #f6f9ff;
+  --wv-card: #ffffff;
+  --wv-blue: #3583fb;
+  --wv-blue-press: #2a6fe0;
+  --wv-text: #333333;
+  --wv-title: #001126;
+  --wv-sub: #596472;
+  --wv-muted: #9aa1ad;
+  --wv-placeholder: #c0c4cc;
+  --wv-line: #e5e5e5;
+  --wv-bar: #eff4fe;
+  --wv-pill-blue-bg: #e9f0fc;
+  --wv-pill-gray-bg: #eaeaea;
+  --wv-err: #e5484d;
+  --wv-card-shadow: 0 6px 18px rgba(125, 155, 255, 0.14);
+  /* V19：底部安全区（iPhone 刘海屏 env 生效；Android/浏览器为 0；测试可覆写该变量模拟 34px） */
+  --wv-sab: env(safe-area-inset-bottom, 0px);
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; padding: 0; }
+body.svc-body {
+  background: var(--wv-bg);
+  color: var(--wv-text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+button { font-family: inherit; }
+input, textarea { font-family: inherit; }
+
+/* ---------- 页面骨架 ---------- */
+.wv-page { position: relative; width: 100%; max-width: 480px; margin: 0 auto; min-height: 100vh; }
+.wv-extract { background: var(--wv-bg); padding: 13px 13px calc(36px + var(--wv-sab)); }
+.wv-order { background: var(--wv-bg-order); padding-bottom: calc(118px + var(--wv-sab)); }
+.wv-history { background: var(--wv-bg); min-height: 100vh; }
+
+/* ---------- 通用卡片 / 表单 ---------- */
+.wv-card { background: var(--wv-card); border-radius: 16px; box-shadow: var(--wv-card-shadow); }
+.wv-link-card { padding: 14px 13px 13px 18px; }
+.wv-textarea {
+  display: block; width: 100%; height: 110px; padding: 0; margin: 0;
+  border: 0; outline: none; resize: none; background: transparent;
+  font-size: 15px; line-height: 22px; color: var(--wv-text);
+}
+.wv-textarea::placeholder { color: var(--wv-placeholder); }
+.wv-row-end { display: flex; align-items: center; justify-content: flex-end; gap: 18px; margin-top: 9px; }
+.wv-pillbtn {
+  border: 0; cursor: pointer; height: 35px; padding: 0 14px; border-radius: 18px;
+  font-size: 15px; font-weight: 500; line-height: 35px; white-space: nowrap;
+}
+.wv-pillbtn.paste { background: var(--wv-pill-blue-bg); color: var(--wv-blue); padding: 0 17px; }
+.wv-pillbtn.paste:active { background: #dde9fb; }
+.wv-pillbtn.clear, .wv-pillbtn.gray { background: var(--wv-pill-gray-bg); color: #acacac; padding: 0 17px; }
+.wv-pillbtn.gray:active { background: #e0e0e0; }
+
+/* 主按钮：参考截图实测 414 宽下 x 35..378（宽 344）、y 276..321（高 46），纯横向渐变 */
+.wv-cta {
+  display: block; border: 0; cursor: pointer; color: #fff;
+  height: 46px; line-height: 46px; border-radius: 23px; padding: 0;
+  width: calc(100% - 44px); margin: 18px 22px 0;
+  background: linear-gradient(90deg, #8cdeff 0%, #8cbcff 100%);
+  font-size: 17px; font-weight: 600; letter-spacing: 1px;
+}
+.wv-cta:active { filter: brightness(0.97); }
+.wv-cta[disabled] { opacity: 0.72; cursor: default; }
+.wv-inline-err { margin: 8px 6px 0; color: var(--wv-err); font-size: 13px; text-align: center; }
+.wv-hidden { display: none; }
+
+/* 加载 / 错误 / 通用状态块 */
+.wv-state { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 26px 12px; color: var(--wv-sub); font-size: 14px; text-align: center; }
+.wv-state-err { margin: 14px 0 0; padding: 18px 14px; gap: 12px; }
+.wv-errmsg { margin: 0; color: var(--wv-err); font-size: 14px; line-height: 1.55; }
+.wv-spinner { width: 22px; height: 22px; border-radius: 50%; border: 2px solid #dfe7f6; border-top-color: var(--wv-blue); animation: wv-spin 0.8s linear infinite; }
+@keyframes wv-spin { to { transform: rotate(360deg); } }
+.wv-linkbtn { border: 0; background: transparent; padding: 4px 8px; color: var(--wv-blue); font-size: 15px; cursor: pointer; }
+.wv-backlink { display: inline-flex; align-items: center; gap: 2px; border: 0; background: transparent; color: var(--wv-blue); font-size: 14px; padding: 2px 0; cursor: pointer; }
+
+/* 结果卡片（提取成功态） */
+.wv-result { margin-top: 18px; padding: 16px 16px 14px; }
+.wv-result-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.wv-result-title { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: #1a1a1a; line-height: 1.4; word-break: break-all; }
+.wv-result-meta { margin: 0; font-size: 12px; color: var(--wv-muted); line-height: 1.5; }
+.wv-result-text { margin: 12px 0 0; font-size: 14px; line-height: 1.75; color: var(--wv-text); white-space: pre-wrap; word-break: break-word; }
+.wv-toast { margin: 10px 0 0; font-size: 12px; color: var(--wv-blue); }
+
+/* ---------- 文件提取 ---------- */
+.wv-file-card { padding: 13px 13px 22px; }
+.wv-upload {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  min-height: 146px; padding: 14px 10px 16px; text-align: center;
+  border: 1px dashed #cccccc; border-radius: 10px; cursor: pointer; background: #fff;
+}
+.wv-upload:active { background: #fafcff; }
+.wv-cloud { display: block; width: 70px; height: 50px; margin: 0 auto; }
+.wv-upload-lines { margin-top: 20px; }
+.wv-upload-line { margin: 0; font-size: 15px; line-height: 22px; color: var(--wv-placeholder); }
+.wv-file-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; padding: 0 6px; }
+.wv-file-chip { display: flex; align-items: center; gap: 10px; min-width: 0; text-align: left; }
+.wv-file-ico { flex: none; width: 38px; height: 38px; border-radius: 9px; background: linear-gradient(135deg, #6aa8f8, #4b8df6); color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; letter-spacing: 0.5px; }
+.wv-file-info { min-width: 0; }
+.wv-file-name { margin: 0; font-size: 14px; font-weight: 600; color: #1a1a1a; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 200px; }
+.wv-file-meta { margin: 2px 0 0; font-size: 12px; color: var(--wv-muted); }
+.wv-file-card .wv-inline-err { margin-top: 10px; color: var(--wv-err); }
+
+/* ---------- 提取历史 ---------- */
+.wv-filterbar { position: relative; z-index: 10; display: flex; align-items: stretch; height: 59px; background: #fff; }
+.wv-filter {
+  position: relative; flex: 1; display: flex; align-items: center; justify-content: center;
+  border: 0; background: transparent; padding: 0; cursor: pointer;
+  font-size: 15px; color: #333;
+}
+.wv-filter-label { position: relative; line-height: 22px; }
+.wv-filter-label::after {
+  content: ''; position: absolute; left: 100%; top: 50%; margin-left: 8px; margin-top: -2px;
+  width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 5px solid #c5cad3;
+}
+.wv-filter.open .wv-filter-label::after { border-top-color: var(--wv-blue); transform: rotate(180deg); margin-top: -4px; }
+.wv-filter.active-filter .wv-filter-label { color: var(--wv-blue); font-weight: 600; }
+.wv-filter-divider { width: 1px; height: 48px; margin: auto 0; background: #e0e0e0; }
+.wv-dropdown-mask { position: fixed; inset: 0; z-index: 11; background: transparent; }
+.wv-dropdown {
+  position: absolute; left: 0; right: 0; top: 59px; z-index: 12; background: #fff;
+  border-radius: 0 0 16px 16px; box-shadow: 0 12px 28px rgba(20, 40, 90, 0.12); padding: 6px 0 8px; overflow: hidden;
+}
+.wv-dropdown-item {
+  display: flex; align-items: center; justify-content: space-between; width: 100%;
+  border: 0; background: #fff; padding: 13px 24px; font-size: 15px; color: #333; cursor: pointer; text-align: left;
+}
+.wv-dropdown-item:active { background: #f6f9ff; }
+.wv-dropdown-item.active { color: var(--wv-blue); font-weight: 600; }
+.wv-check { color: var(--wv-blue); font-size: 14px; }
+
+.wv-histstate { padding-top: 90px; }
+.wv-histempty {
+  position: absolute; left: 0; right: 0; top: 59px; bottom: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 2px 0 0;
+}
+.wv-histempty-text { margin: 0; font-size: 14px; color: #b8bdc4; letter-spacing: 0.2px; }
+.wv-histempty-filtered { margin: 0 0 4px; font-size: 15px; color: #9aa1ad; }
+.wv-histlist { list-style: none; margin: 0; padding: 12px 13px calc(96px + var(--wv-sab)); display: flex; flex-direction: column; gap: 12px; }
+.wv-histitem { padding: 14px 16px; cursor: pointer; }
+.wv-histitem:active { background: #fbfdff; }
+.wv-histitem-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.wv-chip { display: inline-block; font-size: 11px; line-height: 18px; padding: 0 8px; border-radius: 9px; background: var(--wv-pill-blue-bg); color: var(--wv-blue); font-weight: 600; }
+.wv-histitem-date { font-size: 12px; color: var(--wv-muted); }
+.wv-histitem-title { margin: 9px 0 4px; font-size: 15px; font-weight: 600; color: #1a1a1a; line-height: 1.45; }
+.wv-histitem-sub { margin: 0; font-size: 13px; color: #7b8290; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.wv-histdetail { margin: 14px 13px calc(90px + var(--wv-sab)); padding: 14px 16px 18px; }
+.wv-histdetail .wv-result-title { margin-top: 10px; }
+.wv-histdetail .wv-result-text { color: var(--wv-text); }
+
+/* 右下角悬浮 + 号（参考截图实测直径 46、颜色 #3583fb、右边距 15） */
+.wv-fab {
+  /* V19：取消负 bottom 的人为裁切；固定在真实视口底边上方 22px + 安全区，完整 46x46 可点 */
+  position: fixed; right: 14px; bottom: calc(22px + var(--wv-sab)); z-index: 14;
+  touch-action: manipulation;
+  width: 46px; height: 46px; border-radius: 50%; border: 0; padding: 0; cursor: pointer;
+  background: var(--wv-blue); box-shadow: 0 6px 14px rgba(53, 131, 251, 0.35);
+  display: flex; align-items: center; justify-content: center;
+}
+.wv-fab:active { background: var(--wv-blue-press); }
+
+/* ---------- 底部弹层 ---------- */
+.wv-sheet-mask { position: fixed; inset: 0; z-index: 30; background: rgba(10, 22, 46, 0.42); display: flex; align-items: flex-end; justify-content: center; }
+.wv-sheet {
+  width: 100%; max-width: 480px; background: #fff; border-radius: 16px 16px 0 0; overflow: hidden;
+  padding-bottom: var(--wv-sab); animation: wv-sheet-up 0.18s ease-out;
+}
+@keyframes wv-sheet-up { from { transform: translateY(40px); opacity: 0.6; } to { transform: translateY(0); opacity: 1; } }
+.wv-sheet-title { padding: 16px 20px 10px; text-align: center; font-size: 15px; font-weight: 600; color: #1a1a1a; }
+.wv-sheet-body { padding: 0 0 4px; }
+.wv-sheet-opt {
+  display: flex; align-items: center; gap: 12px; width: 100%; border: 0; background: #fff;
+  padding: 15px 24px; font-size: 15px; color: #333; cursor: pointer; text-align: left;
+}
+.wv-sheet-opt:active { background: #f6f9ff; }
+.wv-sheet-opt + .wv-sheet-opt { border-top: 1px solid #f2f4f8; }
+.wv-sheet-ico { width: 30px; height: 30px; border-radius: 50%; background: var(--wv-pill-blue-bg); display: flex; align-items: center; justify-content: center; color: var(--wv-blue); }
+.wv-sheet-cancel { display: block; width: 100%; border: 0; border-top: 8px solid #f3f5f9; background: #fff; padding: 15px 0; font-size: 15px; color: #666; cursor: pointer; }
+.wv-sheet-cancel:active { background: #f6f9ff; }
+
+/* ---------- 消费记录 ---------- */
+/* 分段标签：参考截图实测容器 x 22..391（宽 370）、y 17..61（高 44），激活块 #3583fb 圆角 22，未激活 #333 15px */
+.wv-tabs {
+  display: flex; height: 44px; margin: 17px 22px 0;
+  background: #fff; border-radius: 22px; box-shadow: 0 4px 14px rgba(53, 131, 251, 0.16);
+}
+.wv-tab {
+  position: relative; flex: 1; border: 0; background: transparent; padding: 0; cursor: pointer;
+  font-size: 15px; font-weight: 500; color: #333; border-radius: 22px; line-height: 44px;
+}
+.wv-tab.active { background: var(--wv-blue); color: #fff; font-weight: 600; }
+.wv-tab + .wv-tab::before {
+  content: ''; position: absolute; left: 0; top: 50%; width: 1px; height: 20px; margin-top: -10px; background: var(--wv-line);
+}
+.wv-tab.active::before, .wv-tab.active + .wv-tab::before { opacity: 0; }
+
+.wv-month {
+  display: inline-flex; align-items: center; gap: 10px; margin: 16px 0 0 14px; padding: 0;
+  border: 0; background: transparent; cursor: pointer; color: var(--wv-title);
+  font-size: 17px; font-weight: 700; line-height: 24px;
+}
+.wv-caret { color: var(--wv-title); margin-top: -1px; }
+
+.wv-recstate { padding-top: 110px; }
+.wv-recempty { display: flex; flex-direction: column; align-items: center; padding-top: 179px; }
+.wv-empty-art { display: block; width: 140px; height: 104px; }
+.wv-recempty-msg { margin: 14px 0 0; font-size: 17px; color: var(--wv-sub); line-height: 24px; }
+.wv-recempty .wv-linkbtn { margin-top: 33px; }
+
+.wv-reclist { list-style: none; margin: 0; padding: 16px 13px calc(112px + var(--wv-sab)); display: flex; flex-direction: column; gap: 12px; }
+.wv-orderitem { padding: 14px 16px; cursor: pointer; }
+.wv-orderitem:active { background: #fbfdff; }
+.wv-orderitem-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.wv-orderitem-title { margin: 0; font-size: 15px; font-weight: 600; color: #1a1a1a; line-height: 1.45; }
+.wv-orderitem-amount { flex: none; font-size: 16px; font-weight: 700; color: #1a1a1a; }
+.wv-orderitem-sub { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 12px; color: var(--wv-muted); flex-wrap: wrap; }
+.wv-orderitem-status { color: var(--wv-blue); }
+.wv-orderdetail { margin-top: 10px; padding-top: 10px; border-top: 1px dashed #e3e8f2; font-size: 12px; line-height: 1.6; color: #6b7280; }
+.wv-orderdetail p { margin: 2px 0; }
+.wv-invdetail { border-top: 0; padding-top: 2px; margin-top: 6px; }
+.wv-orderitem-actions { display: flex; justify-content: flex-end; margin-top: 10px; }
+.wv-minibtn { border: 1px solid #bcd3fd; background: #fff; color: var(--wv-blue); height: 28px; padding: 0 14px; border-radius: 14px; font-size: 13px; font-weight: 600; cursor: pointer; }
+.wv-minibtn:active { background: var(--wv-pill-blue-bg); }
+
+/* 底部统计栏：参考截图实测 y 654..694（高 41）、底色 #eff4fe、左 22 右 24 */
+.wv-recfoot {
+  position: fixed; left: 50%; transform: translateX(-50%); bottom: 0; z-index: 12;
+  width: 100%; max-width: 480px; height: calc(63px + var(--wv-sab));
+  /* 参考截图实测：统计条本体 41px（#eff4fe，底部带 2px 淡阴影），其下 22px 白色留白 + 设备底部安全区 */
+  background: #ffffff;
+  display: flex; align-items: center; justify-content: space-between; padding: 0 24px calc(22px + var(--wv-sab)) 22px;
+}
+.wv-recfoot::before {
+  content: ''; position: absolute; left: 0; right: 0; top: 0; height: 41px; z-index: -1;
+  background: var(--wv-bar); box-shadow: 0 2px 3px rgba(30, 50, 90, 0.12);
+}
+.wv-recsum { margin: 0; font-size: 16px; color: #333; white-space: nowrap; }
+.wv-blue { color: var(--wv-blue); }
+.wv-recfoot-link { border: 0; background: transparent; padding: 4px 0; color: var(--wv-blue); font-size: 16px; font-weight: 600; cursor: pointer; }
+
+/* 月份选择弹层 */
+.wv-months { max-height: 300px; overflow-y: auto; padding: 0 0 6px; }
+.wv-month-opt { display: block; width: 100%; border: 0; background: #fff; padding: 13px 24px; text-align: center; font-size: 15px; color: #333; cursor: pointer; }
+.wv-month-opt:active { background: #f6f9ff; }
+.wv-month-opt.active { color: var(--wv-blue); font-weight: 600; }
+
+/* 开票历史子页 */
+.wv-invoices { padding-top: 0; }
+.wv-subhead { display: flex; align-items: center; gap: 4px; padding: 12px 14px 4px; }
+.wv-subtitle { margin: 0; font-size: 16px; font-weight: 600; color: #1a1a1a; }
+
+/* 轻提示（不影响真实数据） */
+.wv-tip {
+  position: fixed; left: 50%; bottom: calc(84px + var(--wv-sab)); transform: translateX(-50%); z-index: 40;
+  background: rgba(20, 30, 50, 0.86); color: #fff; font-size: 13px; line-height: 1.5;
+  padding: 8px 14px; border-radius: 8px; max-width: 78%; text-align: center;
+}

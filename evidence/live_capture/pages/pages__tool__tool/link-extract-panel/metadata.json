@@ -1,0 +1,157 @@
+{
+  "id": "pages/tool/tool#link-extract-panel",
+  "page": "pages/tool/tool",
+  "state": "link-extract-panel",
+  "label": "链接提取文案弹层",
+  "route": "pages/webview/webview",
+  "frameId": "CCD5AE63CF7A7101AB3068BF20FBA152",
+  "frameUrl": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+  "frameTitle": "Page-Frame",
+  "appVersion": "416",
+  "capturedAt": "2026-12-18T10:40:14.984Z",
+  "durationMs": 770,
+  "viewport": {
+    "iw": 414,
+    "ih": 717,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "scrollW": 414,
+    "scrollH": 717
+  },
+  "counts": {
+    "wxView": 1,
+    "wxImage": 0,
+    "elements": 19,
+    "visibleElements": 6,
+    "hiddenElements": 13,
+    "textNodesInTree": 13,
+    "cssSheets": 5,
+    "cssRules": 2180,
+    "fontFaces": 12,
+    "assets": 65,
+    "pseudos": 0
+  },
+  "otherFrames": [
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/tool/tool",
+      "wxView": 73
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/webview/webview",
+      "wxView": 1
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    }
+  ],
+  "screenshot": {
+    "file": "screenshot.png",
+    "bytes": 21360,
+    "sha256": "68480be7ace65ca185970380159eb24c18c80ba73787dabba1b3f7902d36a838",
+    "viewport": [
+      414,
+      717
+    ]
+  },
+  "shotFrameBodyIs": "pages/webview/webview",
+  "shotSource": "windows-gdi（真实画面）",
+  "visibleFrames": [
+    "pages/tool/tool",
+    "pages/webview/webview",
+    "pages/webview/webview"
+  ],
+  "frameTargetBasis": "top-most（遮挡关系判定）",
+  "frameVerdictChain": [
+    {
+      "marked": true,
+      "level": 1,
+      "index": 2,
+      "frames": 6,
+      "bodyIs": "pages/webview/webview",
+      "src": "page-frame.html",
+      "rect": [
+        0,
+        64,
+        414,
+        717
+      ],
+      "votes": [
+        [
+          2,
+          5
+        ]
+      ],
+      "hostBodyIs": null
+    },
+    {
+      "marked": false,
+      "reason": "no-iframe",
+      "hostBodyIs": "pages/webview/webview"
+    }
+  ],
+  "topFrameUnknown": false,
+  "frameConsistent": true,
+  "actions": [
+    {
+      "a": "tap",
+      "text": "链接提取文案",
+      "ok": true,
+      "at": {
+        "x": 161,
+        "y": 350
+      },
+      "el": {
+        "x": 161,
+        "y": 350,
+        "w": 180,
+        "h": 22,
+        "tag": "wx-view",
+        "cls": "h1",
+        "sid": "_Om"
+      },
+      "dispatch": {
+        "ok": true,
+        "mode": "all",
+        "events": [
+          "pointer",
+          "mouse",
+          "touch"
+        ],
+        "target": "wx-view",
+        "cls": "h1"
+      }
+    },
+    {
+      "a": "wait",
+      "ms": 911,
+      "ok": true
+    }
+  ],
+  "provenances": {
+    "tree": "业务 frame 内 DOM 遍历（层级/全属性/文本/内联样式）",
+    "computed": "业务 frame getComputedStyle + getBoundingClientRect（运行时生效值，含 ::before/::after）",
+    "css": "业务 frame CSSOM cssRules.cssText（保留选择器、顺序、@media、@font-face、CSS 变量）",
+    "domSnapshot": "CDP DOMSnapshot（交叉校验）",
+    "screenshot": "Windows GDI 屏幕截取（真实画面）；CDP captureScreenshot 仅作回退并标注可能为旧帧"
+  }
+}

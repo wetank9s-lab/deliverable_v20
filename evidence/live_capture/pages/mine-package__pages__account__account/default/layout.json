@@ -1,0 +1,361 @@
+{
+  "capturedAt": "2026-12-13T13:35:25.206Z",
+  "viewport": {
+    "iw": 414,
+    "ih": 717,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "scrollW": 414,
+    "scrollH": 717
+  },
+  "bodyRect": {
+    "x": 0,
+    "y": 22,
+    "w": 414,
+    "h": 169
+  },
+  "nodes": [
+    {
+      "i": 0,
+      "tag": "html",
+      "cls": null,
+      "sid": null,
+      "hidden": false,
+      "x": 0,
+      "y": 0,
+      "w": 414,
+      "h": 717
+    },
+    {
+      "i": 1,
+      "tag": "head",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 2,
+      "tag": "style",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 3,
+      "tag": "style",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 4,
+      "tag": "meta",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 5,
+      "tag": "title",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 6,
+      "tag": "meta",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 7,
+      "tag": "meta",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 8,
+      "tag": "style",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 9,
+      "tag": "style",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 10,
+      "tag": "style",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 11,
+      "tag": "style",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 12,
+      "tag": "body",
+      "cls": null,
+      "sid": null,
+      "hidden": false,
+      "x": 0,
+      "y": 22,
+      "w": 414,
+      "h": 169
+    },
+    {
+      "i": 13,
+      "tag": "wx-view",
+      "cls": "container",
+      "sid": "_CIP",
+      "hidden": false,
+      "x": 0,
+      "y": 22,
+      "w": 414,
+      "h": 169
+    },
+    {
+      "i": 14,
+      "tag": "wx-view",
+      "cls": "account",
+      "sid": "_CIQ",
+      "hidden": false,
+      "x": 22.5,
+      "y": 22,
+      "w": 369,
+      "h": 49
+    },
+    {
+      "i": 15,
+      "tag": "wx-view",
+      "cls": "h5-view delete-account account-li",
+      "sid": "_CIR",
+      "hidden": false,
+      "x": 44.5,
+      "y": 22,
+      "w": 325,
+      "h": 49
+    },
+    {
+      "i": 16,
+      "tag": "wx-view",
+      "cls": "left",
+      "sid": "_CIS",
+      "hidden": false,
+      "x": 44.5,
+      "y": 46,
+      "w": 90,
+      "h": 0
+    },
+    {
+      "i": 17,
+      "tag": "wx-view",
+      "cls": "h5-span",
+      "sid": "_CIT",
+      "hidden": false,
+      "x": 44.5,
+      "y": 46,
+      "w": 90,
+      "h": 0
+    },
+    {
+      "i": 18,
+      "tag": "wx-view",
+      "cls": "right",
+      "sid": "_CIV",
+      "hidden": false,
+      "x": 352.5,
+      "y": 38,
+      "w": 17,
+      "h": 20
+    },
+    {
+      "i": 19,
+      "tag": "wx-image",
+      "cls": "image32",
+      "sid": "_CIW",
+      "hidden": false,
+      "x": 352.5,
+      "y": 41,
+      "w": 17,
+      "h": 17
+    },
+    {
+      "i": 20,
+      "tag": "div",
+      "cls": null,
+      "sid": null,
+      "hidden": false,
+      "x": 352.5,
+      "y": 41,
+      "w": 17,
+      "h": 17
+    },
+    {
+      "i": 21,
+      "tag": "span",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 352.5,
+      "y": 58,
+      "w": 0,
+      "h": 0
+    },
+    {
+      "i": 22,
+      "tag": "wx-view",
+      "cls": "account",
+      "sid": "_CIY",
+      "hidden": false,
+      "x": 22.5,
+      "y": 93,
+      "w": 369,
+      "h": 98
+    },
+    {
+      "i": 23,
+      "tag": "wx-view",
+      "cls": "h5-view logout account-li",
+      "sid": "_CIZ",
+      "hidden": false,
+      "x": 44.5,
+      "y": 93,
+      "w": 325,
+      "h": 49
+    },
+    {
+      "i": 24,
+      "tag": "wx-view",
+      "cls": "h5-view delete-account account-li",
+      "sid": "_CIb",
+      "hidden": false,
+      "x": 44.5,
+      "y": 142,
+      "w": 325,
+      "h": 49
+    },
+    {
+      "i": 25,
+      "tag": "wx-view",
+      "cls": "left",
+      "sid": "_CIc",
+      "hidden": false,
+      "x": 44.5,
+      "y": 166,
+      "w": 60,
+      "h": 0
+    },
+    {
+      "i": 26,
+      "tag": "wx-view",
+      "cls": "h5-span",
+      "sid": "_CId",
+      "hidden": false,
+      "x": 44.5,
+      "y": 166,
+      "w": 60,
+      "h": 0
+    },
+    {
+      "i": 27,
+      "tag": "wx-view",
+      "cls": "right",
+      "sid": "_CIf",
+      "hidden": false,
+      "x": 352.5,
+      "y": 158,
+      "w": 17,
+      "h": 20
+    },
+    {
+      "i": 28,
+      "tag": "wx-image",
+      "cls": "image32",
+      "sid": "_CIg",
+      "hidden": false,
+      "x": 352.5,
+      "y": 161,
+      "w": 17,
+      "h": 17
+    },
+    {
+      "i": 29,
+      "tag": "div",
+      "cls": null,
+      "sid": null,
+      "hidden": false,
+      "x": 352.5,
+      "y": 161,
+      "w": 17,
+      "h": 17
+    },
+    {
+      "i": 30,
+      "tag": "span",
+      "cls": null,
+      "sid": null,
+      "hidden": true,
+      "x": 352.5,
+      "y": 178,
+      "w": 0,
+      "h": 0
+    }
+  ]
+}

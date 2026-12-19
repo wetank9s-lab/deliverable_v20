@@ -1,0 +1,8 @@
+{
+ "key": "GET /moyin-account/v1/coupon/usableCount",
+ "fixture": {
+  "data": 0,
+  "code": 200,
+  "message": "OK"
+ }
+}

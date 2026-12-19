@@ -1,0 +1,758 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WMPF 等价渲染 · keyboard-collapsed</title>
+<link rel="stylesheet" href="./editor.css">
+<style>
+/* 宿主垫片（非证据）：只补 WMPF/小程序组件在内核里的基础盒模型，
+   业务视觉一律来自 editor.wxss（采集 CSSOM）。 */
+/* 不在这里声明 font-family：字体族是业务样式（采集 CSS 里 body{font-family:system-ui}），
+   垫片若自带一套栈会覆盖它，导致字形与证据不一致、并把字体差异误算成布局差异。 */
+html, body { margin:0; padding:0; height:100%; width:100%; overflow:hidden; }
+view, div { display:block; }
+/* 证据：default 态 computed_styles.json 中 wx-image 44/44 为 block、wx-text 4/4 为 block，
+   因此宿主默认是块级，不能按 inline 处理（否则图标与文字会挤在同一行，Tab 高度会从 46 掉到 28）。 */
+text, span { display:block; }
+image, img { display:block; width:320px; height:240px; overflow:hidden; }
+img { object-fit:fill; }
+scroll-view, navigator, swiper, swiper-item { display:block; }
+textarea { display:block; }
+.navigator-like { display:block; cursor:pointer; }
+.page-root { height:100%; }
+
+/* 原生 slider 由 WMPF 内核绘制，宿主内部结构已从证据中取得（voice-settings/elements.html）：
+   wx-slider 273x18 @y312；.wx-slider-step 轨道 273x2 @y322；.wx-slider-thumb 16x16 居中于 y321。
+   这里按该几何复刻轨道的绘制位置，只用于像素比对（属「垫片近似」，不是业务 DOM）。 */
+slider { display:block; position:relative; height:18px; }
+slider::before { content:''; position:absolute; left:0; right:0; top:8px; height:2px;
+  background:linear-gradient(to right,
+    var(--sl-active,#006EFF) 0, var(--sl-active,#006EFF) var(--sl-pct,50%),
+    var(--sl-bg,#E9EEF7) var(--sl-pct,50%), var(--sl-bg,#E9EEF7) 100%); }
+slider::after { content:''; position:absolute; top:9px; left:var(--sl-pct,50%);
+  width:var(--sl-block,16px); height:var(--sl-block,16px); border-radius:50%;
+  background:var(--sl-block-color,#006EFF); transform:translate(-50%,-50%); }
+</style>
+</head><body>
+
+<view class="page-root">
+  <view class="h5-div editor-page">
+    <view class="h5-div fixed-top">
+      <view class="container container-new" style="height: 64px;">
+        <view style="height: 64px;">
+          <view class="status" style="height: 20px;"></view>
+          <view class="navbar" style="position: relative; height: 44px;">
+            <view class="h5-div type-tabs">
+              <view class="h5-div tab active">
+                基础版
+              </view>
+              <view class="h5-div tab">
+                高阶版
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <img class="h5-img bg-img" src="/assets/dc3106d8bd6da6e86aed7a794af657cef962dd64e73e0f51bd5926ae6fcf1eca.png"  style="object-fit:fill">
+    <view class="h5-div editor-box" style="top: 76px;">
+      <view class="h5-div editor-area">
+        <div class="h5-textarea text-area" placeholder="请输入配音文本" value="今天天气不错，我们一起去公园散步吧。" data-host="textarea"><span style="font-size:17px;color:#001126;line-height:20.4px;">今天天气不错，我们一起去公园散步吧。</span></div>
+        <view class="h5-div editor-bott">
+          <view class="h5-div nums" style="">
+            18/5000
+          </view>
+          <view class="h5-div notice">
+            含AI生成内容，仅供参考
+          </view>
+          <view class="h5-div btns">
+            <view class="h5-div btn paste">
+              <img class="h5-img btn-icon" src="/assets/ca85ca1cf8517714eb12e3e74326da910beea29e5aa4767f9cc67f00e4031711.png"  style="object-fit:fill">
+              粘贴
+            </view>
+            <div wx:if="{{state === 'keyboard-collapsed'}}">
+              <view class="h5-div btn delete">
+                <img class="h5-img btn-icon" src="/assets/cada15f51f104e449f0b54025813ec054dfba4239fb1f8637249f068bdb89fcd.png"  style="object-fit:fill">
+                删除
+              </view>
+            </div>
+            
+            
+            
+            
+          </view>
+        </view>
+      </view>
+      <view class="h5-div curr-speaker-area">
+        <view class="h5-div speaker-box">
+          <view class="h5-div avatar left default">
+            <img class="avatar-icon" src="/assets/e11583d7bfe22577b2de97e7d6c9d9baf27d5e994c3af087b9df237df121a579.png"  style="object-fit:fill">
+          </view>
+          <view class="h5-div center">
+            <view class="h5-div name">
+              魔殊琪
+              <img class="vip-speaker-icon" src="/assets/00b8095faddf743189f2d7a04186168193ca281e27c11f3c33046f4c0806b032.png"  style="object-fit:fill">
+            </view>
+            <view class="h5-div desc">
+              温柔御姐音，散文朗读绝绝子～
+            </view>
+          </view>
+          <view class="h5-div right">
+            <img class="h5-img" src="/assets/01dde365acef62ef3ced22a4fb781fe9dc8af48758c7d94c2641854c5a1fe2c0.png"  style="object-fit:fill">
+            更换
+          </view>
+        </view>
+        <view class="h5-div speaker-other">
+          <view class="h5-div left">
+            默认
+            <img class="h5-img img-icon" src="/assets/b154304634f5a616e327e9a9b76ff94647c3cac9770854b717d2ae397949d44e.png"  style="object-fit:fill">
+          </view>
+          <view class="h5-div center">
+            1.0x 语速
+            <img class="h5-img img-icon" src="/assets/b154304634f5a616e327e9a9b76ff94647c3cac9770854b717d2ae397949d44e.png"  style="object-fit:fill">
+          </view>
+          <view class="h5-div right">
+            0 语调
+            <img class="h5-img img-icon" src="/assets/b154304634f5a616e327e9a9b76ff94647c3cac9770854b717d2ae397949d44e.png"  style="object-fit:fill">
+          </view>
+        </view>
+      </view>
+      <view class="h5-div save-btn">
+        生成配音
+      </view>
+    </view>
+    <view>
+      <view class="h5-view nut-overlay" style="animation-duration: 0.3s; z-index: 2000; display: none;"></view>
+      <view class="h5-view nut-popup popup-center guide-popup" style="z-index: 2000; animation-duration: 0.3s; display: none;">
+        <view class="h5-div nutui-popup__content-wrapper">
+          <view class="h5-div guide-box">
+            <img class="h5-img guide-img-bg" src="/assets/5c8b18d33b4b01e22ef53b5e47c266bd4059a5c067bab3699650bee2c54e704e.png"  style="object-fit:fill">
+            <view class="h5-div guide-text-box">
+              <view class="h5-div guide-text">
+                仅需四步，轻松完成从文字到语音的华丽变身，点击「立即开始」，让每句话都动听起来吧！
+              </view>
+              <view class="h5-div btns">
+                <view class="h5-div btn start">
+                  立即开始
+                </view>
+                <view class="h5-div btn skip">
+                  暂时跳过
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view>
+      <view class="h5-view nut-overlay" style="animation-duration: 0.3s; z-index: 2000; display: none;"></view>
+      <view class="h5-view nut-popup popup-center guide-popup1" style="z-index: 2000; animation-duration: 0.3s; display: none;">
+        <view class="h5-div nutui-popup__content-wrapper">
+          <view class="h5-div step-desc">
+            <view class="h5-div title">
+              01 粘贴/输入配音文案
+            </view>
+            <view class="h5-div desc">
+              在这里输入您的文案，无论是影视解说，还是故事创意，让我们一起来探索声音的无限可能！
+            </view>
+            <view class="h5-div step-btns">
+              <view class="h5-div left">
+                1/4
+              </view>
+              <view class="h5-div right">
+                <view class="h5-div skip btn">
+                  跳过教学
+                </view>
+                <view class="h5-div next-step btn">
+                  下一步
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view>
+      <view class="h5-view nut-overlay" style="animation-duration: 0s; z-index: 2000; display: none;"></view>
+      <view class="h5-view nut-popup popup-center guide-popup2" style="z-index: 2000; animation-duration: initial; display: none;">
+        <view class="h5-div nutui-popup__content-wrapper">
+          <view class="h5-div step-desc">
+            <view class="h5-div step-close">
+              <img class="close_icon" src="/assets/1427924d066cc21a73cf37be92f68f82bc36684c5788277cdf6c59524a4a1986.png"  style="object-fit:fill">
+            </view>
+            <view class="h5-div title">
+              02 挑选匹配的声音
+            </view>
+            <view class="h5-div desc">
+              超过1600种声音风格供您选择，覆盖40余种语言和方言，满足您各类不同场景和文案题材的需求。
+            </view>
+            <view class="h5-div step-btns">
+              <view class="h5-div left">
+                2/4
+              </view>
+              <view class="h5-div right">
+                <view class="h5-div skip btn">
+                  上一步
+                </view>
+                <view class="h5-div next-step btn">
+                  下一步
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view>
+      <view class="h5-view nut-overlay" style="animation-duration: 0s; z-index: 2000; display: none;"></view>
+      <view class="h5-view nut-popup popup-top guide-popup3" style="z-index: 2000; animation-duration: initial; bottom: 80px; display: none;">
+        <view class="h5-div nutui-popup__content-wrapper">
+          <view class="h5-div step3-desc-box">
+            <view class="h5-div step-desc">
+              <view class="h5-div step-close">
+                <img class="close_icon" src="/assets/1427924d066cc21a73cf37be92f68f82bc36684c5788277cdf6c59524a4a1986.png"  style="object-fit:fill">
+              </view>
+              <view class="h5-div title">
+                03 个性化声音编辑
+              </view>
+              <view class="h5-div desc">
+                通过定位光标，可以对文案的发音、停顿进行个性化的编辑和调节，让配音更自然更流畅！
+              </view>
+              <view class="h5-div step-btns">
+                <view class="h5-div left">
+                  3/4
+                </view>
+                <view class="h5-div right">
+                  <view class="h5-div skip btn">
+                    上一步
+                  </view>
+                  <view class="h5-div next-step btn">
+                    下一步
+                  </view>
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view>
+      <view class="h5-view nut-overlay" style="animation-duration: 0.3s; z-index: 2000; display: none;"></view>
+      <view class="h5-view nut-popup popup-center guide-popup4" style="z-index: 2000; animation-duration: 0.3s; display: none;">
+        <view class="h5-div nutui-popup__content-wrapper">
+          <view class="h5-div step-desc">
+            <view class="h5-div step-close">
+              <img class="close_icon" src="/assets/1427924d066cc21a73cf37be92f68f82bc36684c5788277cdf6c59524a4a1986.png"  style="object-fit:fill">
+            </view>
+            <view class="h5-div title">
+              04 合成/下载配音
+            </view>
+            <view class="h5-div desc">
+              点击「生成配音」合成音频，合成后音频可下载，现在就开始探索配音的无限可能吧！
+            </view>
+            <view class="h5-div step-btns">
+              <view class="h5-div left">
+                4/4
+              </view>
+              <view class="h5-div right">
+                <view class="h5-div skip btn">
+                  上一步
+                </view>
+                <view class="h5-div next-step btn">
+                  生成配音
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view>
+      <view class="h5-view nut-overlay" style="animation-duration: 0s; z-index: 2000; display: none;"></view>
+      <view class="h5-view nut-popup round popup-bottom dubbing-list-popup self-popup" style="z-index: 2000; animation-duration: initial; display: none;">
+        <view class="h5-div nutui-popup__content-wrapper">
+          <view class="h5-div close-box">
+            <img class="close_icon" src="/assets/1427924d066cc21a73cf37be92f68f82bc36684c5788277cdf6c59524a4a1986.png"  style="object-fit:fill">
+          </view>
+          <view class="h5-div">
+            <view class="h5-div title">
+              配音清单
+            </view>
+            <view class="h5-div dubbing-list">
+              <view class="h5-div list-item">
+                <view class="h5-div item-name">
+                  合成字数
+                </view>
+                <view class="h5-div item-value">
+                  0字
+                </view>
+              </view>
+              <view class="h5-div list-item">
+                <view class="h5-div item-name">
+                  每个字消耗字符数
+                </view>
+                <view class="h5-div item-value">
+                  字符
+                </view>
+              </view>
+              <view class="h5-div list-item">
+                <view class="h5-div item-name">
+                  今日剩余次数
+                </view>
+                <view class="h5-div item-value">
+                  次
+                </view>
+              </view>
+              <view class="h5-div list-item">
+                <view class="h5-div item-name">
+                  配音师
+                </view>
+                <view class="h5-div item-value">
+                  魔殊琪
+                </view>
+              </view>
+              <view class="h5-div list-item">
+                <view class="h5-div item-name">
+                  合成速度
+                </view>
+                <view class="h5-div item-value">
+                  1.0X
+                </view>
+              </view>
+            </view>
+            <view class="h5-div bottom-btn">
+              <view class="h5-div btn">
+                会员免费合成
+              </view>
+              <view class="h5-div mark">
+                <img class="check-icon" src="/assets/b4c446effc9866abe7633f30ef51aeece4036cdd4600f6e449106064951b5a35.png"  style="object-fit:fill">
+                <view class="h5-div">
+                  添加魔音工坊水印
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view class="h5-div bottom-nav-goups" style="display: none;">
+      <view class="h5-div bottom-nav-wrapper fixed">
+        <view class="h5-div left tool-selected" style="">
+          <view class="h5-div nav-item">
+            <img class="h5-img nav-tool-icon" src="/assets/d1af6266a9e58ef0bcd67b99a364c39ad98d43cfe7949a6dcbf0782e3c1a4d98.png"  style="object-fit:fill">
+            <view class="h5-div">
+              收起键盘
+            </view>
+          </view>
+          <view class="h5-div nav-item tool-selected" style="">
+            <img class="nav-tool-icon" style="" src="/assets/738b60b6654536709f20941ec84a4f4d1f25c457e01b20f2c1432a8f44791889.png"  style="object-fit:fill">
+            <view class="h5-div">
+              多音字
+            </view>
+          </view>
+          <view class="h5-div nav-item" style="">
+            <img class="nav-tool-icon" style="" src="/assets/01bf4ec18acc483aabcea26e3d960c508096d26b4d1466b75b54573300818911.png"  style="object-fit:fill">
+            <view class="h5-div">
+              停顿调节
+            </view>
+          </view>
+        </view>
+        <view class="h5-div right">
+          <view class="h5-div nav-shadow">
+            <img class="h5-img shadow_icon" src="/assets/ba417c6720650033d1442b315df005bdc5f761c64301a6902fbeb74ddc574e03.png"  style="object-fit:fill">
+          </view>
+          <view class="h5-div confirm-icon">
+            <img class="h5-img done_icon" src="/assets/0b69868c39217444547bb9678564aa9e0b18dc6b66b9fc1dce27df2dff185f23.png"  style="object-fit:fill">
+          </view>
+        </view>
+      </view>
+      <view class="h5-div nav-item-box">
+        <view class="h5-div sheets sheets-polyphone" style="">
+          <view class="h5-div sheets-box polyphone-box">
+            <view class="h5-div menu-title">
+              <view class="h5-div nav-name">
+                多音字
+              </view>
+            </view>
+            <view class="h5-div sub-title">
+              光标定位到多音字后，点击设置发音
+            </view>
+            <view class="h5-div edit-group choose-group">
+              <view class="h5-div edit-option word-item">
+                <view class="h5-div">
+                  光标前：
+                </view>
+                <view class="h5-div word" style="">
+                  [。]
+                </view>
+              </view>
+              <view class="h5-div edit-option add-polyphone" style="">
+                <img class="h5-img add-icon" src="/assets/4aff9be3a5869db6d2d0b280712674954cd88e5b56de331aeab81c8742008ba1.png"  style="object-fit:fill">
+                自定义
+              </view>
+              <view class="h5-div edit-option del-polyphone disable">
+                <img class="del-icon" src="/assets/c845d6013db79a4ceea8e7561414cc15bca8a38133e24a8cbc162eecf0f5af52.png"  style="object-fit:fill">
+                移除
+              </view>
+            </view>
+          </view>
+          <view>
+            <view class="h5-view nut-overlay" style="animation-duration: 0.3s; z-index: 2000; display: none;"></view>
+            <view class="h5-view nut-popup round popup-bottom custom-input-popup" style="z-index: 2000; animation-duration: 0.3s; display: none;">
+              <view class="h5-div nutui-popup__content-wrapper">
+                <view class="h5-div close-box">
+                  <img class="close_icon" src="/assets/1427924d066cc21a73cf37be92f68f82bc36684c5788277cdf6c59524a4a1986.png"  style="object-fit:fill">
+                </view>
+                <view class="h5-div">
+                  <view class="h5-div title">
+                    自定义发音
+                  </view>
+                  <view class="h5-div search-box">
+                    <input class="h5-input search-input" placeholder="请输入拼音对应的英文字母" type="text" >
+                    <view class="h5-div close-search-box">
+                      <img class="h5-img close-icon" src="/assets/ae5608e3dbe0d7761eb90b1afee823b5dd8fae8eeb57f19d92a23c670d66c9a4.png"  style="object-fit:fill">
+                    </view>
+                  </view>
+                  <view class="h5-ul tone-list"></view>
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+        <view class="h5-div sheets sheets-pause" style="display: none;">
+          <view class="h5-div sheets-box">
+            <view class="h5-div menu-title">
+              <view class="h5-div nav-name">
+                停顿调节
+              </view>
+            </view>
+            <view class="h5-div sub-title">
+              光标处点击，设置左右词间的停顿级别
+            </view>
+            <view class="h5-ul edit-group choose-group">
+              <view class="h5-li edit-option menu-content-item">
+                <view class="h5-div edit-option-content">
+                  <view class="h5-span">
+                    无停顿
+                  </view>
+                </view>
+              </view>
+              <view class="h5-li edit-option menu-content-item">
+                <view class="h5-div edit-option-content">
+                  <view class="h5-span">
+                    短
+                  </view>
+                </view>
+              </view>
+              <view class="h5-li edit-option menu-content-item">
+                <view class="h5-div edit-option-content">
+                  <view class="h5-span">
+                    中
+                  </view>
+                </view>
+              </view>
+              <view class="h5-li edit-option menu-content-item">
+                <view class="h5-div edit-option-content">
+                  <view class="h5-span">
+                    长
+                  </view>
+                </view>
+              </view>
+              <view class="h5-li edit-option del-polyphone disable">
+                <img class="del-icon" src="/assets/c845d6013db79a4ceea8e7561414cc15bca8a38133e24a8cbc162eecf0f5af52.png"  style="object-fit:fill">
+                移除
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view>
+      <view class="h5-view nut-overlay" style="animation-duration: 0s; z-index: 2000; display: none;"></view>
+      <view class="h5-view nut-popup round popup-bottom set-voice-popup self-popup" style="z-index: 2000; animation-duration: initial; display: none;">
+        <view class="h5-div nutui-popup__content-wrapper">
+          <view class="h5-div close-box">
+            <img class="close_icon" src="/assets/1427924d066cc21a73cf37be92f68f82bc36684c5788277cdf6c59524a4a1986.png"  style="object-fit:fill">
+          </view>
+          <view class="h5-div set-voice-popup-content">
+            <view class="h5-div title">
+              声音设置
+            </view>
+            <view class="h5-div reset">
+              重置
+            </view>
+            <view class="h5-div set-lists">
+              <view class="h5-div speed-pitch-box">
+                <view class="h5-div speed-bar bar">
+                  <view class="h5-div bar-name">
+                    语速
+                  </view>
+                  <slider class="self-slider" active-color="#006EFF" background-color="#E9EEF7" block-color="#006EFF" block-size="16" color="#F5F6F7" max="2" aria-valuemin="0" aria-valuemax="2" aria-valuenow="1" min="0" selected-color="#1aad19" step="0.05" value="1" style="--sl-pct:50.00%;--sl-active:#006EFF;--sl-bg:#E9EEF7;--sl-block-color:#006EFF;--sl-block:16px"></slider>
+                  <view class="h5-div bar-value">
+                    1.0
+                  </view>
+                </view>
+                <view class="h5-div pitch-bar bar">
+                  <view class="h5-div bar-name">
+                    语调
+                  </view>
+                  <slider class="self-slider" active-color="#006EFF" background-color="#E9EEF7" block-color="#006EFF" block-size="16" color="#F5F6F7" max="10" aria-valuemin="-10" aria-valuemax="10" aria-valuenow="0" min="-10" selected-color="#1aad19" step="1" value="0" style="--sl-pct:50.00%;--sl-active:#006EFF;--sl-bg:#E9EEF7;--sl-block-color:#006EFF;--sl-block:16px"></slider>
+                  <view class="h5-div bar-value">
+                    0
+                  </view>
+                </view>
+              </view>
+              <view class="h5-div emotion-box">
+                <view class="h5-div subtitle">
+                  情绪选择
+                </view>
+                <view class="h5-div style-list-main voice-test">
+                  <view class="h5-view audio-item current">
+                    <view class="h5-div audio-main">
+                      <img class="audio-btn mood-btn" src="/assets/cde79597efb2ed700b23a33ddd9a62be416907f8ae95ccb16a412d71b9f841e3.png"  style="object-fit:fill">
+                    </view>
+                    <view class="audio-type">
+                      默认
+                    </view>
+                  </view>
+                  <view class="audio-item">
+                    <view class="h5-div audio-main">
+                      <img class="audio-btn mood-btn" src="/assets/5e2a6a3a27bc3e640415e51c06660b2faeb7f3c2f59f3ecde980905a3f9d1ecb.png"  style="object-fit:fill">
+                    </view>
+                    <view class="audio-type">
+                      温柔
+                    </view>
+                  </view>
+                  <view class="audio-item">
+                    <view class="h5-div audio-main">
+                      <img class="audio-btn mood-btn" src="/assets/81f1ffec96fac36829343aafe88d129a7f8afffe57a2bade6a7c230470507849.png"  style="object-fit:fill">
+                    </view>
+                    <view class="audio-type">
+                      柔情
+                    </view>
+                  </view>
+                  <view class="audio-item">
+                    <view class="h5-div audio-main">
+                      <img class="audio-btn mood-btn" src="/assets/53973b8f1b43abc9c9e2853600dd34c4902931f476558ab485c79d1a0ab4b0ff.png"  style="object-fit:fill">
+                    </view>
+                    <view class="audio-type">
+                      生气
+                    </view>
+                  </view>
+                  <view class="audio-item">
+                    <view class="h5-div audio-main">
+                      <img class="audio-btn mood-btn" src="/assets/e241956c3c2cca3a72f83f1211e962822c329220f0428a0125ca824338b2c10e.png"  style="object-fit:fill">
+                    </view>
+                    <view class="audio-type">
+                      娱乐
+                    </view>
+                  </view>
+                  <view class="audio-item">
+                    <view class="h5-div audio-main">
+                      <img class="audio-btn mood-btn" src="/assets/eb4d8e13d6cfda1e0fa45abea0ff832a73fadc6c4972403bc63f6de7aaf9f94f.png"  style="object-fit:fill">
+                    </view>
+                    <view class="audio-type">
+                      生动
+                    </view>
+                  </view>
+                  <view class="audio-item">
+                    <view class="h5-div audio-main">
+                      <img class="audio-btn mood-btn" src="/assets/af24637b312c44b256bd2a1a9ed1eb57a41b3abaee8bfdca0c52f8c7b19c9e5f.png"  style="object-fit:fill">
+                    </view>
+                    <view class="audio-type">
+                      恐惧
+                    </view>
+                  </view>
+                  <view class="audio-item">
+                    <view class="h5-div audio-main">
+                      <img class="audio-btn mood-btn" src="/assets/315e4af84753e29756bd07585b8f34d06f44d313119e091c19718cc8a4df1e88.png"  style="object-fit:fill">
+                    </view>
+                    <view class="audio-type">
+                      悲伤
+                    </view>
+                  </view>
+                  <view class="audio-item">
+                    <view class="h5-div audio-main">
+                      <img class="audio-btn mood-btn" src="/assets/f080fe75d5620666e2754b4e285bdfc46ec984b7d6ae1d59a5f68a49acc78849.png"  style="object-fit:fill">
+                    </view>
+                    <view class="audio-type">
+                      惊讶
+                    </view>
+                  </view>
+                  <view class="audio-item">
+                    <view class="h5-div audio-main">
+                      <img class="audio-btn mood-btn" src="/assets/91516e698f64d7227eb9489b33a60f6e2ea435f3c3466b83183b46273933563c.png"  style="object-fit:fill">
+                    </view>
+                    <view class="audio-type">
+                      抒情
+                    </view>
+                  </view>
+                  <view class="audio-item">
+                    <view class="h5-div audio-main">
+                      <img class="audio-btn mood-btn" src="/assets/847031839ffec5193f90419e0b4e198ca19c7b3098bab005f0de4c17a652a929.png"  style="object-fit:fill">
+                    </view>
+                    <view class="audio-type">
+                      欢快
+                    </view>
+                  </view>
+                </view>
+              </view>
+            </view>
+            <view class="h5-div voice-bottom-box">
+              <view class="h5-div btn">
+                确认
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view class="h5-view">
+      <view class="h5-view nut-overlay" style="animation-duration: 0.3s; z-index: 2000; display: none;"></view>
+      <view class="h5-view nut-popup popup-center vip-guide-popup" style="z-index: 2000; animation-duration: 0.3s; display: none;">
+        <view class="h5-div nutui-popup__content-wrapper">
+          <view class="vip-guide">
+            <img class="vip-guide-bg" style="height: 0px;" src="/assets/db4ff13b5b59a4756613a93787c011b094e26eeda510807ae27f7be3c63efb8c.png"  style="object-fit:contain">
+            <img class="bvd-title-img" src="/assets/b835485514929e7701a929061f4ba0fe0952ca310a0f3b37319c5681be63c9dc.png"  style="object-fit:fill">
+            <view class="h5-view vip-guide-content">
+              <view class="h5-view vip-option vip-option-primary">
+                <view class="vip-option-left">
+                  <text class="vip-option-title"></text>
+                  <view class="vip-option-tag">
+                    推荐
+                  </view>
+                </view>
+                <text class="vip-option-desc"></text>
+                <img class="vip-option-btn-img vip-option-btn-primary" style="height: 0px;" src="/assets/790d61866e791debbdd9d380c451c2920aa09ecb0ae672170cd6c6a82525a391.png"  style="object-fit:contain">
+              </view>
+              <view class="h5-view vip-option vip-option-secondary">
+                <view class="vip-option-left">
+                  <text class="vip-option-title"></text>
+                </view>
+                <text class="vip-option-desc"></text>
+                <view class="vip-option-btn vip-option-btn-secondary">
+                  立即购买 ＞
+                </view>
+              </view>
+            </view>
+            <view class="h5-view vip-guide-close"></view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view>
+      <view class="h5-view nut-overlay" style="animation-duration: 0.3s; z-index: 2000; display: none;"></view>
+      <view class="h5-view nut-popup round popup-center" style="z-index: 2000; animation-duration: 0.3s; display: none;">
+        <view class="h5-div nutui-popup__content-wrapper">
+          <view class="nut-dialog nut-cusDialog">
+            <view class="nut-dialog__header">
+              温馨提示
+            </view>
+            <view class="nut-dialog__content" style="text-align: center;">
+              <view></view>
+            </view>
+            <view class="nut-dialog__footer horizontal">
+              <div class="h5-button nut-button nut-button--primary nut-button--small nut-button--round nut-button--plain nut-dialog__footer-cancel" size="default" aria-disabled="false">
+                <view class="nut-button__warp">
+                  <view>
+                    取消
+                  </view>
+                </view>
+              </div>
+              <div class="h5-button nut-button nut-button--primary nut-button--small nut-button--round nut-dialog__footer-ok" size="default" aria-disabled="false">
+                <view class="nut-button__warp">
+                  <view>
+                    知道了
+                  </view>
+                </view>
+              </div>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view>
+      <view class="h5-view nut-overlay" style="animation-duration: 0.3s; z-index: 2000; display: none;"></view>
+      <view class="h5-view nut-popup round popup-center" style="z-index: 2000; animation-duration: 0.3s; display: none;">
+        <view class="h5-div nutui-popup__content-wrapper">
+          <view class="nut-dialog nut-cusDialog">
+            <view class="nut-dialog__header">
+              温馨提示
+            </view>
+            <view class="nut-dialog__content" style="text-align: center;">
+              <view>
+                检测到你有0次单次合成的权益，是否使用？
+              </view>
+            </view>
+            <view class="nut-dialog__footer horizontal">
+              <div class="h5-button nut-button nut-button--primary nut-button--small nut-button--round nut-button--plain nut-dialog__footer-cancel" size="default" aria-disabled="false">
+                <view class="nut-button__warp">
+                  <view>
+                    取消
+                  </view>
+                </view>
+              </div>
+              <div class="h5-button nut-button nut-button--primary nut-button--small nut-button--round nut-dialog__footer-ok" size="default" aria-disabled="false">
+                <view class="nut-button__warp">
+                  <view>
+                    使用
+                  </view>
+                </view>
+              </div>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view class="h5-view">
+      <view class="h5-view nut-overlay" style="animation-duration: 0.3s; z-index: 2000; display: none;"></view>
+      <view class="h5-view nut-popup popup-center low-word-popup" style="z-index: 2000; animation-duration: 0.3s; display: none;">
+        <view class="h5-div nutui-popup__content-wrapper">
+          <view class="h5-view low-word">
+            <img class="low-word-bg" style="height: 0px;" src="/assets/b487cf492e120c10f16a33975458c9ea51d840a838e09f33968bef7b37f8aef6.png"  style="object-fit:contain">
+            <view class="h5-view low-word-btn">
+              立即续费
+            </view>
+            <view class="h5-view low-word-close"></view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view class="container bottom-nav" style="">
+      <view class="fix-section bottom-tabbar shadow">
+        <view class="item active">
+          <img class="item-icon" src="/assets/73f636fb3490e72c6757dc0e5eab7fa06c5d9a296f2e3f7f79dee08ba3e86eac.png"  style="object-fit:fill">
+          <view class="item-name active">
+            配音
+          </view>
+        </view>
+        <view class="item">
+          <navigator style="cursor: pointer;" extra-data="null" url="/pages/tool/tool">
+            <img class="item-icon" src="/assets/7f42b10298f352d2a06781e17ac63e8fc0807fd2fef6ab1eacd3b1638fc526da.png"  style="object-fit:fill">
+            <view class="item-name">
+              工具
+            </view>
+          </navigator>
+        </view>
+        <view class="item item-voiceshop">
+          <navigator style="cursor: pointer;" extra-data="null" url="/pages/voice-shop/voice-shop">
+            <img class="item-icon" src="/assets/6e625ee595ca08de2e75022311cc0d49aa9f0d4d5887a96c6da9a8c33a3aa546.png"  style="object-fit:fill">
+            <view class="item-name">
+              声音
+            </view>
+          </navigator>
+        </view>
+        <view class="item">
+          <navigator style="cursor: pointer;" extra-data="null" url="/pages/mine-new/mine-new">
+            <img class="item-icon" src="/assets/8b190a0bb1840f9272c793cc9b2b404fdbe612d66d7e58ee74a6aacb54c70796.png"  style="object-fit:fill">
+            <view class="item-name">
+              我的
+            </view>
+          </navigator>
+        </view>
+      </view>
+    </view>
+    <view class="container container-new"></view>
+  </view>
+</view>
+
+</body></html>

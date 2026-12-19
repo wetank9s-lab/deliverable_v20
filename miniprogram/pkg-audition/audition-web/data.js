@@ -1,0 +1,2 @@
+// 由 tools/build_mp.py 生成：采集状态数据（小程序不能 require JSON，故用 JS 导出）
+module.exports = {"baseline": {"cls": {"n0": "", "n1": "", "n2": "", "n3": "web_view_wrapper", "n4": "web_view", "n5": "process_bar"}, "sty": {"n0": "width: 414px; height: 716px;", "n1": "", "n2": "", "n3": "background-color: rgb(255, 255, 255);", "n4": "", "n5": "transform: scaleX(1); display: none;"}, "txt": {}, "src": {}, "textEid": null}, "states": {"default": {"overrides": {}, "nodes": 6, "textValue": ""}}, "cards": []}

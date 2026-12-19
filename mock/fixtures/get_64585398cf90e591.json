@@ -1,0 +1,8 @@
+{
+ "key": "GET /moyin-account/v1/channel/checkUserChannelProperty",
+ "fixture": {
+  "data": false,
+  "code": 200,
+  "message": "OK"
+ }
+}

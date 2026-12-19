@@ -1,0 +1,52 @@
+<!-- V17 自建功能页：我的钱包（原创设计 + 本地离线 Mock） -->
+<view class="v17-page">
+  <view wx:if="{{loading}}" class="v17-state mn" data-eid="wl-loading">
+    <view class="v17-spinner"></view><text>正在加载钱包数据（本地 Mock）…</text>
+  </view>
+  <view wx:elif="{{error}}" class="v17-state err mn" data-eid="wl-error">
+    <text class="v17-errmsg">{{error}}</text>
+    <view class="v17-btn ghost small mn" data-eid="wl-retry" bindtap="loadWallet">重试</view>
+  </view>
+  <block wx:else>
+    <view class="v17-card v17-balance mn" data-eid="wl-balance">
+      <view class="v17-bal-top">
+        <view>
+          <view class="v17-bal-label">{{wallet.accountLabel}} · 可提现余额（示例）</view>
+          <view class="v17-bal-amount mn" data-eid="wl-amount">{{wallet.balanceText}}</view>
+        </view>
+        <view class="v17-badge">{{wallet.member.level}}</view>
+      </view>
+      <view class="v17-bal-sub">积分 {{wallet.points}} · 数据为匿名测试数据（本地 Mock）</view>
+    </view>
+
+    <view class="v17-card">
+      <view class="v17-grid">
+        <view wx:for="{{wallet.entries}}" wx:key="id" class="v17-grid-item mn" data-eid="wl-entry-{{item.id}}" data-id="{{item.id}}" bindtap="onEntry">
+          <view class="v17-grid-name">{{item.name}}</view>
+          <view class="v17-grid-hint">{{item.hint}}</view>
+        </view>
+      </view>
+    </view>
+
+    <view class="v17-tabs">
+      <view class="v17-tab {{tab === 'coupons' ? 'active' : ''}} mn" data-eid="wl-tab-coupons" data-tab="coupons" bindtap="onTab">优惠券（{{wallet.coupons.length}}）</view>
+      <view class="v17-tab {{tab === 'bills' ? 'active' : ''}} mn" data-eid="wl-tab-bills" data-tab="bills" bindtap="onTab">账单明细（{{wallet.transactions.length}}）</view>
+    </view>
+
+    <view wx:if="{{tab === 'coupons'}}" class="v17-card" data-testid="wl-coupons">
+      <view wx:if="{{wallet.coupons.length === 0}}" class="v17-state mn" data-eid="wl-coupons-empty">暂无优惠券</view>
+      <view wx:for="{{wallet.coupons}}" wx:key="id" class="v17-listitem mn" data-eid="wl-coupon-{{index}}">
+        <view class="v17-listtop"><text class="v17-li-title">{{item.name}}</text><text class="v17-amount">{{item.amountText}}</text></view>
+        <view class="v17-li-sub">{{item.thresholdText}} · 有效期至 {{item.expireAt}}</view>
+      </view>
+    </view>
+
+    <view wx:if="{{tab === 'bills'}}" class="v17-card" data-testid="wl-bills">
+      <view wx:for="{{wallet.transactions}}" wx:key="id" class="v17-listitem mn" data-eid="wl-tx-{{index}}">
+        <view class="v17-listtop"><text class="v17-li-title">{{item.title}}</text><text class="v17-amount">{{item.amountText}}</text></view>
+        <view class="v17-li-sub">{{item.createdAt}}</view>
+      </view>
+    </view>
+    <view class="v17-foot">钱包、优惠券、账单均为离线 Mock 匿名数据；不提供真实充值/提现/支付</view>
+  </block>
+</view>

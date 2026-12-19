@@ -1,0 +1,17 @@
+{
+ "key": "GET /moyin-account/v1/wallet/getWalletInfo",
+ "fixture": {
+  "data": {
+   "walletId": 8147541,
+   "channelType": "toC",
+   "usableAmount": 0,
+   "cashAmount": 0,
+   "usableTransferAmount": 0,
+   "level": 1,
+   "saleAmount": 0,
+   "nextAmount": 500
+  },
+  "code": 200,
+  "message": "OK"
+ }
+}

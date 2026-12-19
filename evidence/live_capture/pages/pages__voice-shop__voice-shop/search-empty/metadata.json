@@ -1,0 +1,153 @@
+{
+  "id": "pages/voice-shop/voice-shop#search-empty",
+  "page": "pages/voice-shop/voice-shop",
+  "state": "search-empty",
+  "label": "搜索无结果（zzzz）",
+  "route": "pages/voice-shop/voice-shop",
+  "frameId": "8456137580A672F86B557FD5D0380D15",
+  "frameUrl": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+  "frameTitle": "Page-Frame",
+  "appVersion": "416",
+  "capturedAt": "2026-12-18T10:50:48.857Z",
+  "durationMs": 821,
+  "viewport": {
+    "iw": 414,
+    "ih": 781,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "scrollW": 414,
+    "scrollH": 781
+  },
+  "counts": {
+    "wxView": 76,
+    "wxImage": 11,
+    "elements": 158,
+    "visibleElements": 76,
+    "hiddenElements": 82,
+    "textNodesInTree": 36,
+    "cssSheets": 6,
+    "cssRules": 2732,
+    "fontFaces": 12,
+    "assets": 89,
+    "pseudos": 5
+  },
+  "otherFrames": [
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": "pages/editor/editor",
+      "wxView": 281
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    }
+  ],
+  "screenshot": {
+    "file": "screenshot.png",
+    "bytes": 89056,
+    "sha256": "9e5371a80b05de6dfe4690949477c1be3bb262052778fadec6469ac696e188aa",
+    "viewport": [
+      414,
+      781
+    ]
+  },
+  "shotFrameBodyIs": "pages/voice-shop/voice-shop",
+  "shotSource": "windows-gdi（真实画面）",
+  "visibleFrames": [
+    "pages/editor/editor",
+    "pages/voice-shop/voice-shop"
+  ],
+  "frameTargetBasis": "top-most（遮挡关系判定）",
+  "frameVerdictChain": [
+    {
+      "marked": true,
+      "level": 1,
+      "index": 1,
+      "frames": 5,
+      "bodyIs": "pages/voice-shop/voice-shop",
+      "src": "page-frame.html",
+      "rect": [
+        0,
+        0,
+        414,
+        781
+      ],
+      "votes": [
+        [
+          1,
+          6
+        ]
+      ],
+      "hostBodyIs": null
+    },
+    {
+      "marked": false,
+      "reason": "no-iframe",
+      "hostBodyIs": "pages/voice-shop/voice-shop"
+    }
+  ],
+  "topFrameUnknown": false,
+  "frameConsistent": true,
+  "actions": [
+    {
+      "a": "type",
+      "css": ".search-input",
+      "text": "",
+      "ok": true,
+      "typed": "",
+      "detail": {
+        "ok": true,
+        "field": "input",
+        "len": 0,
+        "value": ""
+      }
+    },
+    {
+      "a": "wait",
+      "ms": 1010,
+      "ok": true
+    },
+    {
+      "a": "type",
+      "css": ".search-input",
+      "text": "zzzz",
+      "ok": true,
+      "typed": "zzzz",
+      "detail": {
+        "ok": true,
+        "field": "input",
+        "len": 4,
+        "value": "zzzz"
+      }
+    },
+    {
+      "a": "wait",
+      "ms": 3805,
+      "ok": true
+    }
+  ],
+  "provenances": {
+    "tree": "业务 frame 内 DOM 遍历（层级/全属性/文本/内联样式）",
+    "computed": "业务 frame getComputedStyle + getBoundingClientRect（运行时生效值，含 ::before/::after）",
+    "css": "业务 frame CSSOM cssRules.cssText（保留选择器、顺序、@media、@font-face、CSS 变量）",
+    "domSnapshot": "CDP DOMSnapshot（交叉校验）",
+    "screenshot": "Windows GDI 屏幕截取（真实画面）；CDP captureScreenshot 仅作回退并标注可能为旧帧"
+  }
+}

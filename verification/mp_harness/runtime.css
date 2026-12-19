@@ -1,0 +1,60 @@
+/* 宿主垫片（非证据）：只补 WMPF/小程序组件在浏览器内核里的默认盒模型与表单外观。
+   业务视觉一律来自 <page>.wxss（采集 CSSOM），这里不写任何业务颜色/尺寸。
+   不声明 font-family：字体族是业务样式（body{font-family:system-ui}），垫片若自带
+   一套栈会覆盖它，把字体差异误算成布局差异。 */
+
+html, body {
+  margin: 0; padding: 0; width: 100%; min-height: 100%;
+  overflow-x: hidden; overflow-y: auto;
+}
+body { -webkit-font-smoothing: antialiased; }
+.page-root { min-height: 100%; }
+
+/* 证据：default 态 computed_styles.json 中 wx-view / wx-text / wx-image 的 display 全为 block，
+   因此宿主默认是块级（写成 inline 会让底部 Tab 从 46px 掉到 28px）。 */
+view, div, text, span, navigator, scroll-view, swiper, swiper-item { display: block; }
+image, img { display: block; width: 320px; height: 240px; overflow: hidden; }
+img { object-fit: fill; }
+
+/* 表单类：抹掉浏览器默认外观，尺寸交给业务 CSS */
+textarea, input {
+  display: block; border: 0; outline: none; resize: none;
+  background: transparent; color: inherit; font: inherit; padding: 0; margin: 0;
+  box-sizing: border-box; -webkit-appearance: none; appearance: none;
+}
+textarea { overflow: hidden; }
+button {
+  display: block; border: 0; padding: 0; margin: 0; background: transparent;
+  font: inherit; color: inherit; text-align: inherit; line-height: inherit;
+  -webkit-appearance: none; appearance: none;
+}
+button::after { border: 0; }
+
+/* 原生 slider 由 WMPF 内核绘制，宿主内部结构已从证据取得（voice-settings/elements.html）：
+   wx-slider 273x18；轨道 273x2 居中；滑块 16x16 居中于轨道。属「垫片近似」，不是业务 DOM。 */
+slider { display: block; position: relative; height: 18px; }
+slider::before {
+  content: ''; position: absolute; left: 0; right: 0; top: 8px; height: 2px;
+  background: linear-gradient(to right,
+    var(--sl-active, #006EFF) 0, var(--sl-active, #006EFF) var(--sl-pct, 50%),
+    var(--sl-bg, #E9EEF7) var(--sl-pct, 50%), var(--sl-bg, #E9EEF7) 100%);
+}
+slider::after {
+  content: ''; position: absolute; top: 9px; left: var(--sl-pct, 50%);
+  width: var(--sl-block, 16px); height: var(--sl-block, 16px);
+  border-radius: 50%; background: var(--sl-block-color, #006EFF);
+  transform: translate(-50%, -50%);
+}
+
+/* swiper：WMPF 的 slide 在 frame 内绝对定位铺满（证据：swiper 414x150 / item 414x150），
+   生成时 wrapper/slides/frame 已透明展开，这里只补定位语义 */
+swiper { position: relative; overflow: hidden; }
+swiper-item { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+
+/* scroll-view：宿主内部是三层 div + 滚动容器，这里用同名元素 + overflow 复刻 */
+scroll-view { overflow: hidden; }
+scroll-view[scroll-y] { overflow-y: auto; }
+.webview-mirror { background: #fff; }
+
+/* V17：真实滚动容器（scroll-view→自定义标签）在浏览器垫片中的等价样式 */
+scroll-view.page-scroll,.page-root.page-scroll{display:block;width:100%;height:100vh;overflow-y:auto}

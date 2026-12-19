@@ -1,0 +1,122 @@
+{
+  "state": "pages/editor/editor#speed-panel",
+  "capturedAt": "2026-12-13T13:26:38.047Z",
+  "entries": [
+    {
+      "method": "GET",
+      "url": "https://tc-nj-backend-ms-pub-cdn.mobvoi.com/moyin-mp-cdn/cdnData/images/editor/round_blackbg_close.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": true,
+      "bodyBytes": 1684
+    },
+    {
+      "method": "GET",
+      "url": "https://tc-nj-backend-ms-pub-cdn.mobvoi.com/rd2-cdn/moyin-mini/voice-shop-img/default-play.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": true,
+      "bodyBytes": 736
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-backend-public.ticwear.com/image/moyingongfang/2021-06-08-warm.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": true,
+      "bodyBytes": 1280
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-speech-public.mobvoi.com/headerImage/44228ec410cf4802a8408776d6267dea.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": true,
+      "bodyBytes": 4104
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-backend-public.ticwear.com/image/moyingongfang/2021-06-08-angry.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": true,
+      "bodyBytes": 3348
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-speech-public.mobvoi.com/headerImage/2b0a12dff3524d4ca278e079214ca993.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": true,
+      "bodyBytes": 4696
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-speech-public.mobvoi.com/headerImage/b4cd197c2ad942c5b5fc40692b165b19.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": true,
+      "bodyBytes": 2956
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-backend-public.ticwear.com/image/moyingongfang/2021-06-08-fearful.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": true,
+      "bodyBytes": 4036
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-speech-public.mobvoi.com/headerImage/c2df5e7a265e4e78ba5867275ed51f00.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": true,
+      "bodyBytes": 4000
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-backend-public.ticwear.com/image/moyingongfang/2021-06-08-surprise.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": true,
+      "bodyBytes": 3528
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-backend-public.ticwear.com/image/moyingongfang/2021-06-08-lyrical.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": true,
+      "bodyBytes": 4020
+    },
+    {
+      "method": "GET",
+      "url": "https://mobvoi-backend-public.ticwear.com/image/moyingongfang/2021-06-08-cheerful.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": true,
+      "bodyBytes": 3496
+    }
+  ],
+  "summary": {
+    "entries": 12,
+    "sanitized": true,
+    "bodyRecorded": 0,
+    "mimeTypes": {
+      "image/png": 12
+    }
+  }
+}

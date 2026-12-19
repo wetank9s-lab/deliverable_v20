@@ -1,0 +1,240 @@
+<!-- 由 tools/build_mp.py 从 live_capture 证据机械生成，请勿手改。
+     页面：mine-package/pages/works/works（416 版本，状态 1 个）
+     证据等级：机械恢复（节点层级/class/文本/资源引用来自运行时 DOM）。
+     wx-image / wx-textarea / wx-swiper / wx-scroll-view 的宿主内部实现已剔除或透明展开。 -->
+<view class="page-root">
+  <view data-eid="n0" class="workWrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+    <view data-eid="n1" class="tab-content heihei mn">
+      <view data-eid="n2" class="works-wrapper mn">
+        <view data-eid="n3" class="works-list mn">
+          <view data-eid="n4" class="item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <view data-eid="n5" class="item-header mn">
+              <text data-eid="n6" class="status-text mn">
+                未生成音频
+              </text>
+              <image data-eid="n8" class="del-icon mn" mode="scaleToFill" src="data:image/webp;base64,UklGRt4BAABXRUJQVlA4WAoAAAAQAAAAKQAAKQAAQUxQSAsBAAABkGttmylWE9u27VSpbNtOqlyEzcq2b8G2k8rJsW19xT6ZPXPYRsQEkP9dicylNz9ufTkdzUNqCiJbOJQBnxcnb137BhQyU3qHl26E0ucT7kuw8geKCHUb4MgqFYijKwR8xFmkpKWlpTUDjWnUPUBFWlpaWrIBzV1w3qK54rVOYxAZzTVCi0ZoGClNGMrHaBGGFyhj0YUVBpLAKIs5PP4jBPv+RCLUm1sg4CmIwA9nXllAhKAACPz/SgdCBbmAHy/Tox0tgeXJpjov0b+bxHdMsljAAwbkAU4lxcm+wC6LfqBBSozCAFDNwuYd8HRpkXr1BfBElwUJewOGT7wIW5Om/Xv3qe9uV+qQ/1sAVlA4IKwAAAAQBgCdASoqACoAPj0Wh0OiIQ4wEAHiWkAFcAFoAfyDfACy84xrCmj5uAFAN7ljR1gX3vPvB2cqXAAA/vtMKoEjYLs0nObAGdL3/1O5Rn5mM4Fz3+pKnFbQUn78zq09tN+Cs4bax9juk6Pk2YCbx6tVBu3IMl7eNiY031DiUEY0n3rSKmTzt0sHnT7AEw0YQuxP//1J//9Ppf/9Qmh9fsoziLrU63yPqVuVQAAA" />
+            </view>
+            <view data-eid="n11" class="update-time mn">
+              更新于2026.12.12 17:19 | 共89字
+            </view>
+            <view data-eid="n12" class="top-setction mn">
+              <view data-eid="n13" class="author mn">
+                <image data-eid="n14" class="cover-image mn" mode="aspectFill" src="/pkg-works/assets/719bf2f4c4b0ade21fe82f573be39144d3a3f47ebbb5ad517e0702f4c04fc2c2.webp" />
+                <text data-eid="n17" class="speaker-name mn">
+                  魔殊琪
+                </text>
+              </view>
+              <view data-eid="n19" class="title mn">
+                我知道有时候生活中会
+              </view>
+            </view>
+            <view data-eid="n20" class="bottom-section mn">
+              <view data-eid="n21" class="h5-view play-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <image data-eid="n22" class="play-icon mn" mode="scaleToFill" src="data:image/webp;base64,UklGRm4BAABXRUJQVlA4WAoAAAAQAAAAKwAAKwAAQUxQSMcAAAABYFpbe5NfkzEYJtGo7EPZgB1iY5kCxxCoDq6X8CaICAZuGylKdo8ZOn+QLyNd+KZd17bxhY7kl8bN26uzM+Ek9RZgnYQRV1ugVRyA7bZgO/tJuv0y/aDcflp+T1OTdgO0zxN1BF18p9oQq/ur3yCTi5qiFhGzYRoRx+FEzRyz0huoLkgKT+IbkqYlaVeSlYWdYTdhD8R+A+y3hX6zEfovsP8Y+u+ymYBmDZthaDaimYtmOVoj0NqD1jSyVqI1+JfqvbYr+VAAAFZQOCCAAAAA0AUAnQEqLAAsAD5JHIxDoqGhGqlcACgEhLSAAFaOYjzZHEnEqmIWlKL23htjU3tTMYILcOAlAAD++ciT7jopCumc7c/7yhwlla1/1kmHo7HFEhUBFuvScHZA+yYgX+s29vk8b+zNO56Dar24h3RzRl/9pCRFkh0Oi1n//QcGoAA=" />
+                <text data-eid="n25" class="play-text play-text-has mn">
+                  播放
+                </text>
+              </view>
+              <view data-eid="n27" class="operate-wrapper mn">
+                <view data-eid="n28" class="h5-view operate-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  配音
+                </view>
+                <view data-eid="n29" class="h5-view operate-item operate-disbale mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  下载
+                </view>
+              </view>
+            </view>
+          </view>
+          <view data-eid="n30" class="item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <view data-eid="n31" class="item-header mn">
+              <text data-eid="n32" class="status-text mn">
+                未生成音频
+              </text>
+              <image data-eid="n34" class="del-icon mn" mode="scaleToFill" src="data:image/webp;base64,UklGRt4BAABXRUJQVlA4WAoAAAAQAAAAKQAAKQAAQUxQSAsBAAABkGttmylWE9u27VSpbNtOqlyEzcq2b8G2k8rJsW19xT6ZPXPYRsQEkP9dicylNz9ufTkdzUNqCiJbOJQBnxcnb137BhQyU3qHl26E0ucT7kuw8geKCHUb4MgqFYijKwR8xFmkpKWlpTUDjWnUPUBFWlpaWrIBzV1w3qK54rVOYxAZzTVCi0ZoGClNGMrHaBGGFyhj0YUVBpLAKIs5PP4jBPv+RCLUm1sg4CmIwA9nXllAhKAACPz/SgdCBbmAHy/Tox0tgeXJpjov0b+bxHdMsljAAwbkAU4lxcm+wC6LfqBBSozCAFDNwuYd8HRpkXr1BfBElwUJewOGT7wIW5Om/Xv3qe9uV+qQ/1sAVlA4IKwAAAAQBgCdASoqACoAPj0Wh0OiIQ4wEAHiWkAFcAFoAfyDfACy84xrCmj5uAFAN7ljR1gX3vPvB2cqXAAA/vtMKoEjYLs0nObAGdL3/1O5Rn5mM4Fz3+pKnFbQUn78zq09tN+Cs4bax9juk6Pk2YCbx6tVBu3IMl7eNiY031DiUEY0n3rSKmTzt0sHnT7AEw0YQuxP//1J//9Ppf/9Qmh9fsoziLrU63yPqVuVQAAA" />
+            </view>
+            <view data-eid="n37" class="update-time mn">
+              更新于2026.11.04 17:53 | 共261字
+            </view>
+            <view data-eid="n38" class="top-setction mn">
+              <view data-eid="n39" class="author mn">
+                <image data-eid="n40" class="cover-image mn" mode="aspectFill" src="/pkg-works/assets/719bf2f4c4b0ade21fe82f573be39144d3a3f47ebbb5ad517e0702f4c04fc2c2.webp" />
+                <text data-eid="n43" class="speaker-name mn">
+                  魔云熙
+                </text>
+              </view>
+              <view data-eid="n45" class="title mn">
+                在巴蜀大地的西南，峨
+              </view>
+            </view>
+            <view data-eid="n46" class="bottom-section mn">
+              <view data-eid="n47" class="h5-view play-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <image data-eid="n48" class="play-icon mn" mode="scaleToFill" src="data:image/webp;base64,UklGRm4BAABXRUJQVlA4WAoAAAAQAAAAKwAAKwAAQUxQSMcAAAABYFpbe5NfkzEYJtGo7EPZgB1iY5kCxxCoDq6X8CaICAZuGylKdo8ZOn+QLyNd+KZd17bxhY7kl8bN26uzM+Ek9RZgnYQRV1ugVRyA7bZgO/tJuv0y/aDcflp+T1OTdgO0zxN1BF18p9oQq/ur3yCTi5qiFhGzYRoRx+FEzRyz0huoLkgKT+IbkqYlaVeSlYWdYTdhD8R+A+y3hX6zEfovsP8Y+u+ymYBmDZthaDaimYtmOVoj0NqD1jSyVqI1+JfqvbYr+VAAAFZQOCCAAAAA0AUAnQEqLAAsAD5JHIxDoqGhGqlcACgEhLSAAFaOYjzZHEnEqmIWlKL23htjU3tTMYILcOAlAAD++ciT7jopCumc7c/7yhwlla1/1kmHo7HFEhUBFuvScHZA+yYgX+s29vk8b+zNO56Dar24h3RzRl/9pCRFkh0Oi1n//QcGoAA=" />
+                <text data-eid="n51" class="play-text play-text-has mn">
+                  播放
+                </text>
+              </view>
+              <view data-eid="n53" class="operate-wrapper mn">
+                <view data-eid="n54" class="h5-view operate-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  配音
+                </view>
+                <view data-eid="n55" class="h5-view operate-item operate-disbale mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  下载
+                </view>
+              </view>
+            </view>
+          </view>
+          <view data-eid="n56" class="item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <view data-eid="n57" class="item-header mn">
+              <text data-eid="n58" class="status-text mn">
+                未生成音频
+              </text>
+              <image data-eid="n60" class="del-icon mn" mode="scaleToFill" src="data:image/webp;base64,UklGRt4BAABXRUJQVlA4WAoAAAAQAAAAKQAAKQAAQUxQSAsBAAABkGttmylWE9u27VSpbNtOqlyEzcq2b8G2k8rJsW19xT6ZPXPYRsQEkP9dicylNz9ufTkdzUNqCiJbOJQBnxcnb137BhQyU3qHl26E0ucT7kuw8geKCHUb4MgqFYijKwR8xFmkpKWlpTUDjWnUPUBFWlpaWrIBzV1w3qK54rVOYxAZzTVCi0ZoGClNGMrHaBGGFyhj0YUVBpLAKIs5PP4jBPv+RCLUm1sg4CmIwA9nXllAhKAACPz/SgdCBbmAHy/Tox0tgeXJpjov0b+bxHdMsljAAwbkAU4lxcm+wC6LfqBBSozCAFDNwuYd8HRpkXr1BfBElwUJewOGT7wIW5Om/Xv3qe9uV+qQ/1sAVlA4IKwAAAAQBgCdASoqACoAPj0Wh0OiIQ4wEAHiWkAFcAFoAfyDfACy84xrCmj5uAFAN7ljR1gX3vPvB2cqXAAA/vtMKoEjYLs0nObAGdL3/1O5Rn5mM4Fz3+pKnFbQUn78zq09tN+Cs4bax9juk6Pk2YCbx6tVBu3IMl7eNiY031DiUEY0n3rSKmTzt0sHnT7AEw0YQuxP//1J//9Ppf/9Qmh9fsoziLrU63yPqVuVQAAA" />
+            </view>
+            <view data-eid="n63" class="update-time mn">
+              更新于2026.10.29 14:03 | 共4字
+            </view>
+            <view data-eid="n64" class="top-setction mn">
+              <view data-eid="n65" class="author mn">
+                <image data-eid="n66" class="cover-image mn" mode="aspectFill" src="/pkg-works/assets/719bf2f4c4b0ade21fe82f573be39144d3a3f47ebbb5ad517e0702f4c04fc2c2.webp" />
+                <text data-eid="n69" class="speaker-name mn">
+                  魔殊琪
+                </text>
+              </view>
+              <view data-eid="n71" class="title mn">
+                魔音工坊
+              </view>
+            </view>
+            <view data-eid="n72" class="bottom-section mn">
+              <view data-eid="n73" class="h5-view play-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <image data-eid="n74" class="play-icon mn" mode="scaleToFill" src="data:image/webp;base64,UklGRm4BAABXRUJQVlA4WAoAAAAQAAAAKwAAKwAAQUxQSMcAAAABYFpbe5NfkzEYJtGo7EPZgB1iY5kCxxCoDq6X8CaICAZuGylKdo8ZOn+QLyNd+KZd17bxhY7kl8bN26uzM+Ek9RZgnYQRV1ugVRyA7bZgO/tJuv0y/aDcflp+T1OTdgO0zxN1BF18p9oQq/ur3yCTi5qiFhGzYRoRx+FEzRyz0huoLkgKT+IbkqYlaVeSlYWdYTdhD8R+A+y3hX6zEfovsP8Y+u+ymYBmDZthaDaimYtmOVoj0NqD1jSyVqI1+JfqvbYr+VAAAFZQOCCAAAAA0AUAnQEqLAAsAD5JHIxDoqGhGqlcACgEhLSAAFaOYjzZHEnEqmIWlKL23htjU3tTMYILcOAlAAD++ciT7jopCumc7c/7yhwlla1/1kmHo7HFEhUBFuvScHZA+yYgX+s29vk8b+zNO56Dar24h3RzRl/9pCRFkh0Oi1n//QcGoAA=" />
+                <text data-eid="n77" class="play-text play-text-has mn">
+                  播放
+                </text>
+              </view>
+              <view data-eid="n79" class="operate-wrapper mn">
+                <view data-eid="n80" class="h5-view operate-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  配音
+                </view>
+                <view data-eid="n81" class="h5-view operate-item operate-disbale mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  下载
+                </view>
+              </view>
+            </view>
+          </view>
+          <view data-eid="n82" class="item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <view data-eid="n83" class="item-header mn">
+              <text data-eid="n84" class="status-text mn">
+                未生成音频
+              </text>
+              <image data-eid="n86" class="del-icon mn" mode="scaleToFill" src="data:image/webp;base64,UklGRt4BAABXRUJQVlA4WAoAAAAQAAAAKQAAKQAAQUxQSAsBAAABkGttmylWE9u27VSpbNtOqlyEzcq2b8G2k8rJsW19xT6ZPXPYRsQEkP9dicylNz9ufTkdzUNqCiJbOJQBnxcnb137BhQyU3qHl26E0ucT7kuw8geKCHUb4MgqFYijKwR8xFmkpKWlpTUDjWnUPUBFWlpaWrIBzV1w3qK54rVOYxAZzTVCi0ZoGClNGMrHaBGGFyhj0YUVBpLAKIs5PP4jBPv+RCLUm1sg4CmIwA9nXllAhKAACPz/SgdCBbmAHy/Tox0tgeXJpjov0b+bxHdMsljAAwbkAU4lxcm+wC6LfqBBSozCAFDNwuYd8HRpkXr1BfBElwUJewOGT7wIW5Om/Xv3qe9uV+qQ/1sAVlA4IKwAAAAQBgCdASoqACoAPj0Wh0OiIQ4wEAHiWkAFcAFoAfyDfACy84xrCmj5uAFAN7ljR1gX3vPvB2cqXAAA/vtMKoEjYLs0nObAGdL3/1O5Rn5mM4Fz3+pKnFbQUn78zq09tN+Cs4bax9juk6Pk2YCbx6tVBu3IMl7eNiY031DiUEY0n3rSKmTzt0sHnT7AEw0YQuxP//1J//9Ppf/9Qmh9fsoziLrU63yPqVuVQAAA" />
+            </view>
+            <view data-eid="n89" class="update-time mn">
+              更新于2023.05.23 13:45 | 共249字
+            </view>
+            <view data-eid="n90" class="top-setction mn">
+              <view data-eid="n91" class="author mn">
+                <image data-eid="n92" class="cover-image mn" mode="aspectFill" src="/pkg-works/assets/719bf2f4c4b0ade21fe82f573be39144d3a3f47ebbb5ad517e0702f4c04fc2c2.webp" />
+                <text data-eid="n95" class="speaker-name mn">
+                  小柔
+                </text>
+              </view>
+              <view data-eid="n97" class="title mn">
+                各位游客您好，欢迎您来到佳飞国
+              </view>
+            </view>
+            <view data-eid="n98" class="bottom-section mn">
+              <view data-eid="n99" class="h5-view play-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <image data-eid="n100" class="play-icon mn" mode="scaleToFill" src="data:image/webp;base64,UklGRm4BAABXRUJQVlA4WAoAAAAQAAAAKwAAKwAAQUxQSMcAAAABYFpbe5NfkzEYJtGo7EPZgB1iY5kCxxCoDq6X8CaICAZuGylKdo8ZOn+QLyNd+KZd17bxhY7kl8bN26uzM+Ek9RZgnYQRV1ugVRyA7bZgO/tJuv0y/aDcflp+T1OTdgO0zxN1BF18p9oQq/ur3yCTi5qiFhGzYRoRx+FEzRyz0huoLkgKT+IbkqYlaVeSlYWdYTdhD8R+A+y3hX6zEfovsP8Y+u+ymYBmDZthaDaimYtmOVoj0NqD1jSyVqI1+JfqvbYr+VAAAFZQOCCAAAAA0AUAnQEqLAAsAD5JHIxDoqGhGqlcACgEhLSAAFaOYjzZHEnEqmIWlKL23htjU3tTMYILcOAlAAD++ciT7jopCumc7c/7yhwlla1/1kmHo7HFEhUBFuvScHZA+yYgX+s29vk8b+zNO56Dar24h3RzRl/9pCRFkh0Oi1n//QcGoAA=" />
+                <text data-eid="n103" class="play-text play-text-has mn">
+                  播放
+                </text>
+              </view>
+              <view data-eid="n105" class="operate-wrapper mn">
+                <view data-eid="n106" class="h5-view operate-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  配音
+                </view>
+                <view data-eid="n107" class="h5-view operate-item operate-disbale mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  下载
+                </view>
+              </view>
+            </view>
+          </view>
+          <view data-eid="n108" class="item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+            <view data-eid="n109" class="item-header mn">
+              <text data-eid="n110" class="status-text status-text-has mn">
+                已生成音频
+              </text>
+              <image data-eid="n112" class="del-icon mn" mode="scaleToFill" src="data:image/webp;base64,UklGRt4BAABXRUJQVlA4WAoAAAAQAAAAKQAAKQAAQUxQSAsBAAABkGttmylWE9u27VSpbNtOqlyEzcq2b8G2k8rJsW19xT6ZPXPYRsQEkP9dicylNz9ufTkdzUNqCiJbOJQBnxcnb137BhQyU3qHl26E0ucT7kuw8geKCHUb4MgqFYijKwR8xFmkpKWlpTUDjWnUPUBFWlpaWrIBzV1w3qK54rVOYxAZzTVCi0ZoGClNGMrHaBGGFyhj0YUVBpLAKIs5PP4jBPv+RCLUm1sg4CmIwA9nXllAhKAACPz/SgdCBbmAHy/Tox0tgeXJpjov0b+bxHdMsljAAwbkAU4lxcm+wC6LfqBBSozCAFDNwuYd8HRpkXr1BfBElwUJewOGT7wIW5Om/Xv3qe9uV+qQ/1sAVlA4IKwAAAAQBgCdASoqACoAPj0Wh0OiIQ4wEAHiWkAFcAFoAfyDfACy84xrCmj5uAFAN7ljR1gX3vPvB2cqXAAA/vtMKoEjYLs0nObAGdL3/1O5Rn5mM4Fz3+pKnFbQUn78zq09tN+Cs4bax9juk6Pk2YCbx6tVBu3IMl7eNiY031DiUEY0n3rSKmTzt0sHnT7AEw0YQuxP//1J//9Ppf/9Qmh9fsoziLrU63yPqVuVQAAA" />
+            </view>
+            <view data-eid="n115" class="update-time mn">
+              更新于2023.04.26 13:24 | 共249字
+            </view>
+            <view data-eid="n116" class="top-setction mn">
+              <view data-eid="n117" class="author mn">
+                <image data-eid="n118" class="cover-image mn" mode="aspectFill" src="/pkg-works/assets/486bde7cb32b103ee48404ee9863616959d86db0e027ea7ae2112128a3c421cf.webp" />
+                <text data-eid="n121" class="speaker-name mn">
+                  杨婧|欢快
+                </text>
+              </view>
+              <view data-eid="n123" class="title mn">
+                各位游客您好，欢迎您来到佳飞国
+              </view>
+            </view>
+            <view data-eid="n124" class="bottom-section mn">
+              <view data-eid="n125" class="h5-view play-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                <image data-eid="n126" class="play-icon mn" mode="scaleToFill" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAMAAAApWqozAAAAAXNSR0IArs4c6QAAANVQTFRFAAAAM5n/Lov/LIr/K4j/Lor/L4n/Loj/LYj/LYr/Lon/LIn/Lon/LYn/LYn/LIn/LYr/Lon/LIr/LYn/LYn/LYn/Lon/L4r/Moz/M4z/NI3/OpD/O5H/PpL/QJP/RJX/RJb/Up7/VJ//VqD/V6D/W6P/YKX/Y6f/Z6n/ca//dLD/ebP/g7n/hbr/iLz/j8D/ksH/lcP/lsT/msb/nMf/q9D/rtH/t9b/vdn/v9v/xN7/0uX/0+b/3+3/4e7/6vP/7PT/9Pj/9fn/+vz/+/3//v7/////bc2J2AAAABV0Uk5TAAoLI0dIUliDg4aVqLG60Nfr8fb4NV1PZgAAAUhJREFUOMuVledywkAMhOUCJsY2bkpII733Xglp6P0fKWNIMr5qa3+evrm5u92TAEQ5fhinWVlmaRz6DtjUiQqsqYg6RrQ7QEWDrhb1EtQq8VQ2yNGgPJDZHlrUE9k+WtVvva+0d4CN+j+3lzfD+d+bJNhCya8X2Epzd0TfRheXG1p4MMuDsLQ+Ifo8X9LRVU4iYeWUKr1saeAIwBVyhtczmL5ulhW4cMFHHUw03ldoH0IDTNO7VQkOITbBRJMjsRZDaoaJHkf1WgqZDabxsFbLoLTCdFirlU3wngDbj/GAwjFsF/w4WxQvaHm6p0356YymvB+jYorB7un9msZuKUhXc/btQE1d4cgRPanQ79sVfUSl8A+fiV630RR+6Vvh7g6avxXvw7JaAa/JsNoXwAKjMfJaLq+Z88YEbwDxRhtzaFZy6+PYlYo/6QWhlErvMVAAAAAASUVORK5CYII=" />
+                <text data-eid="n129" class="play-text mn">
+                  播放
+                </text>
+              </view>
+              <view data-eid="n131" class="operate-wrapper mn">
+                <view data-eid="n132" class="h5-view operate-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  配音
+                </view>
+                <view data-eid="n133" class="h5-view operate-item mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+                  下载
+                </view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view data-eid="n134" id="poster" class="mn">
+      <view data-eid="n135" class="h5-view mn" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+    </view>
+    <view data-eid="n136" hover-class="none" hover-start-time="50" hover-stay-time="400" class="mn">
+      <view data-eid="n137" class="h5-view nut-overlay mn" style="animation-duration: 0.3s; z-index: 2000; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400"></view>
+      <view data-eid="n138" class="h5-view nut-popup round popup-center mn" style="z-index: 2000; animation-duration: 0.3s; display: none;" hover-class="none" hover-start-time="50" hover-stay-time="400">
+        <view data-eid="n139" class="h5-div nutui-popup__content-wrapper mn" hover-class="none" hover-start-time="50" hover-stay-time="400">
+          <view data-eid="n140" class="nut-dialog delete-dialog mn">
+            <view data-eid="n141" class="nut-dialog__header mn">
+              删除提醒
+            </view>
+            <view data-eid="n142" class="nut-dialog__content mn" style="text-align: center;">
+              <view data-eid="n143" class="mn">
+                是否要删除此作品，删除后不可恢复
+              </view>
+            </view>
+            <view data-eid="n144" class="nut-dialog__footer horizontal mn">
+              <button data-eid="n145" class="h5-button nut-button nut-button--primary nut-button--small nut-button--round nut-button--plain nut-dialog__footer-cancel mn" hover-class="button-hover" hover-start-time="20" hover-stay-time="70" open-type="" size="default" aria-disabled="false">
+                <view data-eid="n146" class="nut-button__warp mn">
+                  <view data-eid="n147" class="mn">
+                    取消
+                  </view>
+                </view>
+              </button>
+              <button data-eid="n148" class="h5-button nut-button nut-button--primary nut-button--small nut-button--round nut-dialog__footer-ok mn" hover-class="button-hover" hover-start-time="20" hover-stay-time="70" open-type="" size="default" aria-disabled="false">
+                <view data-eid="n149" class="nut-button__warp mn">
+                  <view data-eid="n150" class="mn">
+                    确定删除
+                  </view>
+                </view>
+              </button>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

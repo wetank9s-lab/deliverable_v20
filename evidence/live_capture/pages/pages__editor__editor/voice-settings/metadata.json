@@ -1,0 +1,80 @@
+{
+  "id": "pages/editor/editor#voice-settings",
+  "page": "pages/editor/editor",
+  "state": "voice-settings",
+  "label": "声音设置弹窗（语速/语调/情绪）",
+  "route": "pages/editor/editor",
+  "frameId": "31476CCC1400C85E3D87358BC72459CC",
+  "frameUrl": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+  "frameTitle": "Page-Frame",
+  "appVersion": "416",
+  "capturedAt": "2026-12-13T13:26:56.755Z",
+  "durationMs": 911,
+  "viewport": {
+    "iw": 414,
+    "ih": 781,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "scrollW": 414,
+    "scrollH": 781
+  },
+  "counts": {
+    "wxView": 282,
+    "wxImage": 45,
+    "elements": 479,
+    "visibleElements": 178,
+    "hiddenElements": 301,
+    "textNodesInTree": 122,
+    "cssSheets": 6,
+    "cssRules": 2481,
+    "fontFaces": 12,
+    "assets": 113,
+    "pseudos": 7
+  },
+  "otherFrames": [
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/context.html",
+      "bodyIs": null,
+      "wxView": 0
+    },
+    {
+      "url": "https://servicewechat.com/wxeaf08774d5cc2d58/416/page-frame.html",
+      "bodyIs": null,
+      "wxView": 0
+    }
+  ],
+  "screenshot": {
+    "file": "screenshot.png",
+    "bytes": 39808,
+    "sha256": "02e0d3c543559182975d12ad67bcd65d740a8ad8dae00a49062d407ab9e28bfb",
+    "viewport": [
+      414,
+      781
+    ]
+  },
+  "shotFrameBodyIs": "pages/editor/editor",
+  "shotSource": "windows-gdi（真实画面）",
+  "visibleFrames": [
+    "pages/editor/editor"
+  ],
+  "frameConsistent": true,
+  "note": "由配音配置区「1.0x 语速」入口点开，弹窗标题为「声音设置」，同屏含语速滑块(1.0)、语调滑块(0)、情绪选择 11 项（默认/温柔/柔情/生气/娱乐/生动/恐惧/悲伤/惊讶/抒情/欢快）、重置与确认。",
+  "provenances": {
+    "tree": "业务 frame 内 DOM 遍历（层级/全属性/文本/内联样式）",
+    "computed": "业务 frame getComputedStyle + getBoundingClientRect（运行时生效值，含 ::before/::after）",
+    "css": "业务 frame CSSOM cssRules.cssText（保留选择器、顺序、@media、@font-face、CSS 变量）",
+    "domSnapshot": "CDP DOMSnapshot（交叉校验）",
+    "screenshot": "CDP Page.captureScreenshot"
+  }
+}

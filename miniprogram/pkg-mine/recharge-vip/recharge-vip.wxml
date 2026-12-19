@@ -1,0 +1,59 @@
+<!-- V17 自建功能页：会员中心（原创设计 + 本地离线 Mock；不发起真实下单/支付/会员开通） -->
+<view class="v17-page">
+  <view wx:if="{{loading}}" class="v17-state mn" data-eid="vip-loading">
+    <view class="v17-spinner"></view><text>正在加载会员套餐（本地 Mock）…</text>
+  </view>
+  <view wx:elif="{{error}}" class="v17-state err mn" data-eid="vip-error">
+    <text class="v17-errmsg">{{error}}</text>
+    <view class="v17-btn ghost small mn" data-eid="vip-retry" bindtap="loadPlans">重试</view>
+  </view>
+  <block wx:else>
+    <view class="v17-card v17-member mn" data-eid="vip-member">
+      <view class="v17-member-left">
+        <view class="v17-member-name">魔音工坊 · 会员中心</view>
+        <view class="v17-member-sub">当前：{{vip.member.level}} · 套餐与权益为匿名测试数据</view>
+      </view>
+      <view class="v17-badge">本地 Mock</view>
+    </view>
+
+    <view class="v17-groups">
+      <view wx:for="{{groups}}" wx:key="id" class="v17-group {{selectedGroup === item.id ? 'active' : ''}} mn"
+            data-eid="vip-group-{{item.id}}" data-id="{{item.id}}" bindtap="onGroup">{{item.label}}</view>
+    </view>
+
+    <view class="v17-plans">
+      <view wx:for="{{plans}}" wx:key="id" class="v17-plan {{selectedPlan.id === item.id ? 'active' : ''}} mn"
+            data-eid="vip-plan-{{item.id}}" data-id="{{item.id}}" bindtap="onSelectPlan">
+        <view class="v17-plan-head">
+          <text class="v17-plan-name">{{item.name}}</text>
+          <text wx:if="{{item.badge}}" class="v17-plan-badge">{{item.badge}}</text>
+        </view>
+        <view class="v17-plan-price"><text class="v17-price">{{item.priceText}}</text><text class="v17-unit">{{item.unit}}</text></view>
+      </view>
+    </view>
+
+    <view wx:if="{{selectedPlan}}" class="v17-card mn" data-eid="vip-detail">
+      <view class="v17-detail-title">{{selectedPlan.name}} 权益（示例）</view>
+      <view wx:for="{{selectedPlan.features}}" wx:key="*this" class="v17-feature">· {{item}}</view>
+      <view class="v17-row">
+        <view class="v17-btn ghost mn" data-eid="vip-compare" bindtap="onCompare">查看权益对比</view>
+        <view class="v17-btn primary mn" data-eid="vip-buy" bindtap="onBuy">立即开通（演示）</view>
+      </view>
+      <view class="v17-tip">{{vip.note}}</view>
+    </view>
+  </block>
+
+  <!-- 新人福利弹窗（state = vip-service 时显示；点「放弃福利」关闭进入 vip-center） -->
+  <view wx:if="{{showWelfare}}" class="v17-mask mn" data-eid="vip-welfare">
+    <view class="v17-sheet" catchtap="noop">
+      <view class="v17-welfare-title">{{vip.welfare.title}}</view>
+      <view class="v17-welfare-sub">{{vip.welfare.subtitle}}</view>
+      <view class="v17-welfare-item">· 新人专享价格（示例）</view>
+      <view class="v17-welfare-item">· 可随时在会员中心查看套餐（示例）</view>
+      <view class="v17-row">
+        <view class="v17-btn ghost mn" data-eid="vip-welfare-view" bindtap="onGiveUpWelfare">查看套餐</view>
+        <view class="v17-btn primary mn" data-eid="vip-giveup" bindtap="onGiveUpWelfare">放弃福利</view>
+      </view>
+    </view>
+  </view>
+</view>

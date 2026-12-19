@@ -1,0 +1,120 @@
+{
+  "capturedAt": "2026-12-13T14:22:46.825Z",
+  "source": "h5-direct（标准 Chromium CDP）",
+  "host": "m.moyin.com",
+  "route": "#/article",
+  "url": "https://m.moyin.com/?_cb=1797171758399#/article?ww_token=<REDACTED>&wwid=<redacted>&k=<redacted>&wxMiniV=2&source=weapp&r=1",
+  "title": "魔音工坊",
+  "label": "情绪选择器（17项）",
+  "note": "点击「默认」打开「风格选择」：情绪 17 项（默认/抒情/新闻/欢快/亲切/恐惧/淑女/冷静/深情/生气/严肃/抱怨/悲伤/闲聊/客服/呢喃/助理），比小程序基础版多 6 项。未确认。",
+  "appVersion": null,
+  "viewport": {
+    "iw": 414,
+    "ih": 781,
+    "dpr": 1,
+    "scrollX": 0,
+    "scrollY": 0,
+    "scrollW": 414,
+    "scrollH": 781
+  },
+  "bodyRect": {
+    "x": 0,
+    "y": 0,
+    "w": 414,
+    "h": 781
+  },
+  "counts": {
+    "elements": 382,
+    "visibleElements": 92,
+    "hiddenElements": 290,
+    "pseudoNodes": 3,
+    "cssSheets": 4,
+    "cssRules": 1275,
+    "fontFaces": 1,
+    "images": 44,
+    "perfEntries": 208,
+    "harEntries": 215
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "bytes": 76792,
+    "sha256": "f42491f3aa9f08acf3e1f0b9e31b1a8a243f7a0f4cb14363e616a11ed2390479",
+    "viewport": [
+      414,
+      781
+    ]
+  },
+  "typed": null,
+  "actions": [
+    {
+      "text": "默认",
+      "wait": 1800,
+      "ok": true,
+      "at": {
+        "x": 181.1,
+        "y": 17.7,
+        "button": "left",
+        "clickCount": 1
+      },
+      "tag": "span",
+      "cls": "item-txt",
+      "ms": 3129
+    }
+  ],
+  "landRetries": 0,
+  "har": {
+    "entries": 215,
+    "sanitized": true,
+    "bodyRecorded": 34,
+    "bodiesOmittedBinary": 0,
+    "mimeTypes": {
+      "text/html": 1,
+      "text/css": 72,
+      "application/javascript": 29,
+      "application/x-javascript": 2,
+      "text/plain": 50,
+      "application/octet-stream": 3,
+      "image/png": 23,
+      "image/svg+xml": 18,
+      "application/json": 15,
+      "unknown": 2
+    },
+    "textualBodyTried": 34,
+    "textualBodyCaptured": 34,
+    "textualBodyMissed": 0,
+    "bodyRetryAttempts": 0,
+    "cacheDisabled": true
+  },
+  "domSnapshot": {
+    "supported": true
+  },
+  "files": [
+    "elements.html",
+    "dom_snapshot.json",
+    "computed_styles.json",
+    "layout.json",
+    "styles.css",
+    "styles_manifest.json",
+    "resources.json",
+    "network.sanitized.har",
+    "screenshot.png",
+    "metadata.json"
+  ],
+  "provenance": {
+    "dom": "document.documentElement 自洽一次遍历（树与计算样式同源对齐）",
+    "css": "CSSOM cssRules × 全部 styleSheets，保持顺序；跨域失败逐表标注",
+    "computed": "getComputedStyle 全量逐元素（含 ::before/::after）",
+    "screenshot": "Page.captureScreenshot（headless，无遮挡，真实当前帧）",
+    "har": "Network 域事件聚合，正文按 MIME 取回并脱敏，二进制只标注不写入",
+    "crossCheck": "DOMSnapshot.captureSnapshot（浏览器端支持 computedStyles）"
+  },
+  "limits": [
+    "本产物是同源 H5 在标准 Chromium 中的渲染，不是小程序 web-view 内部 xweb 的实时 DOM（该内核不暴露 DOM 调试接口）。",
+    "H5 与小程序基础版是两套实现，界面元素不相同，不能与小程序的 wx-view 结构互相替代。",
+    "未点击「配音 / 下载 / 会员」等工作流入口，不产生合成订单与付费。",
+    "URL 中的登录凭据已脱敏，原始地址仅存于 live_capture/h5/_private/，不入库。"
+  ],
+  "page": "article",
+  "state": "emotion-picker",
+  "id": "h5:article#emotion-picker"
+}

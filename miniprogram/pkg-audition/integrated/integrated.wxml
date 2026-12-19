@@ -1,0 +1,7 @@
+<!-- V16 P0-5：基础版 ↔ 高阶版集成页。web-view 加载重建的高阶版 H5。
+     V20：地址由集中环境配置 env.js 注入——A 离线版为本地 H5(5180, urlCheck:false)；
+     B 真机测试版为授权 HTTPS 业务域名（走平台域名校验）；未配置/不在白名单时显示受阻提示，不加载任意 URL。 -->
+<view class="page-root">
+  <view wx:if="{{blocked}}" class="env-blocked">{{blockedReason}}</view>
+  <web-view wx:elif="{{h5Url}}" src="{{h5Url}}"></web-view>
+</view>

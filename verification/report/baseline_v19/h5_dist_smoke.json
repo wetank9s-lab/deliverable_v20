@@ -1,0 +1,250 @@
+{
+ "at": "2026-12-18T13:18:04.908Z",
+ "version": "V19",
+ "servedFrom": "h5/dist (static, pruned)",
+ "distFiles": 4,
+ "checks": [
+  {
+   "group": "advanced-h5",
+   "name": "state=default: dist 与 dev 渲染一致（badPct<=0.5%）",
+   "ok": true,
+   "detail": {
+    "sameSize": true,
+    "badPct": 0,
+    "mae": 0,
+    "distSha": "cc6e799edd789eee",
+    "devSha": "cc6e799edd789eee"
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=default: 无失败请求 / 404 / console.error / pageerror",
+   "ok": true,
+   "detail": {
+    "fails": [],
+    "errs": [],
+    "perrs": []
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=default: #app 已挂载",
+   "ok": true,
+   "detail": {
+    "htmlLen": 17828
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=text: dist 与 dev 渲染一致（badPct<=0.5%）",
+   "ok": true,
+   "detail": {
+    "sameSize": true,
+    "badPct": 0,
+    "mae": 0,
+    "distSha": "dbc10ce35929b1ed",
+    "devSha": "8e71569e0320156a"
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=text: 无失败请求 / 404 / console.error / pageerror",
+   "ok": true,
+   "detail": {
+    "fails": [],
+    "errs": [],
+    "perrs": []
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=text: #app 已挂载",
+   "ok": true,
+   "detail": {
+    "htmlLen": 17859
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=header-expanded: dist 与 dev 渲染一致（badPct<=0.5%）",
+   "ok": true,
+   "detail": {
+    "sameSize": true,
+    "badPct": 0,
+    "mae": 0,
+    "distSha": "3990567db2822a0b",
+    "devSha": "3990567db2822a0b"
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=header-expanded: 无失败请求 / 404 / console.error / pageerror",
+   "ok": true,
+   "detail": {
+    "fails": [],
+    "errs": [],
+    "perrs": []
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=header-expanded: #app 已挂载",
+   "ok": true,
+   "detail": {
+    "htmlLen": 17806
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=emotion-picker: dist 与 dev 渲染一致（badPct<=0.5%）",
+   "ok": true,
+   "detail": {
+    "sameSize": true,
+    "badPct": 0,
+    "mae": 0,
+    "distSha": "61ecfa38fb1c0be4",
+    "devSha": "61ecfa38fb1c0be4"
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=emotion-picker: 无失败请求 / 404 / console.error / pageerror",
+   "ok": true,
+   "detail": {
+    "fails": [],
+    "errs": [],
+    "perrs": []
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=emotion-picker: #app 已挂载",
+   "ok": true,
+   "detail": {
+    "htmlLen": 23463
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=pitch-picker: dist 与 dev 渲染一致（badPct<=0.5%）",
+   "ok": true,
+   "detail": {
+    "sameSize": true,
+    "badPct": 0,
+    "mae": 0,
+    "distSha": "f8eca956ec93425c",
+    "devSha": "f8eca956ec93425c"
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=pitch-picker: 无失败请求 / 404 / console.error / pageerror",
+   "ok": true,
+   "detail": {
+    "fails": [],
+    "errs": [],
+    "perrs": []
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=pitch-picker: #app 已挂载",
+   "ok": true,
+   "detail": {
+    "htmlLen": 23030
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=speed-picker: dist 与 dev 渲染一致（badPct<=0.5%）",
+   "ok": true,
+   "detail": {
+    "sameSize": true,
+    "badPct": 0,
+    "mae": 0,
+    "distSha": "179a79866395a63a",
+    "devSha": "179a79866395a63a"
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=speed-picker: 无失败请求 / 404 / console.error / pageerror",
+   "ok": true,
+   "detail": {
+    "fails": [],
+    "errs": [],
+    "perrs": []
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=speed-picker: #app 已挂载",
+   "ok": true,
+   "detail": {
+    "htmlLen": 26421
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=voice-picker: dist 与 dev 渲染一致（badPct<=0.5%）",
+   "ok": true,
+   "detail": {
+    "sameSize": true,
+    "badPct": 0,
+    "mae": 0,
+    "distSha": "87a3a7d39f6e10be",
+    "devSha": "a718014cc19a5422"
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=voice-picker: 无失败请求 / 404 / console.error / pageerror",
+   "ok": true,
+   "detail": {
+    "fails": [],
+    "errs": [],
+    "perrs": []
+   }
+  },
+  {
+   "group": "advanced-h5",
+   "name": "state=voice-picker: #app 已挂载",
+   "ok": true,
+   "detail": {
+    "htmlLen": 76463
+   }
+  },
+  {
+   "group": "services",
+   "name": "extract.html: 无失败资源请求/异常，页面挂载出提取历史",
+   "ok": true,
+   "detail": {
+    "exInfo": {
+     "len": 145,
+     "h1": "",
+     "fab": true
+    },
+    "fails": [],
+    "errs": [],
+    "perrs": []
+   }
+  },
+  {
+   "group": "services",
+   "name": "order.html: 无失败资源请求/异常，页面挂载出消费记录",
+   "ok": true,
+   "detail": {
+    "orInfo": {
+     "len": 76,
+     "text": "可开票订单 | 已开票订单 | 其他订单 | 2026 (12月) |  | 没有找到 2026-12 的相关记录 |  | 重新选择时间 |  | 0 个"
+    },
+    "fails": [],
+    "errs": [],
+    "perrs": []
+   }
+  }
+ ],
+ "total": 23,
+ "failed": 0,
+ "verdict": "PASS"
+}

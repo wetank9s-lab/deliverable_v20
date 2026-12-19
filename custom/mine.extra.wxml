@@ -1,0 +1,1 @@
+<view wx:if="{{state === 'cdk-exchange' && (cdkErr || cdkMsg)}}" class="v17-cdk-msg {{cdkErr ? 'is-err' : 'is-ok'}}" data-testid="cdk-msg">{{cdkErr || cdkMsg}}</view>

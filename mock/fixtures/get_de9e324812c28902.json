@@ -1,0 +1,417 @@
+{
+ "key": "GET /tts-web-api/v5/speaker/store/search-criteria",
+ "fixture": {
+  "data": {
+   "主题:theme": [
+    {
+     "name": "抖音最火",
+     "value": "20"
+    },
+    {
+     "name": "特色声音",
+     "value": "22"
+    },
+    {
+     "name": "会员限免",
+     "value": "23"
+    },
+    {
+     "name": "声咖合集",
+     "value": "24"
+    },
+    {
+     "name": "魔音新声",
+     "value": "25"
+    }
+   ],
+   "资费:vipAuth": [
+    {
+     "name": "VIP",
+     "value": "1"
+    },
+    {
+     "name": "SVIP",
+     "value": "3"
+    }
+   ],
+   "情绪:mainEmotion": [
+    {
+     "name": "儒雅",
+     "value": "ruya"
+    },
+    {
+     "name": "惊讶",
+     "value": "surprise"
+    },
+    {
+     "name": "伤感",
+     "value": "sentimental"
+    },
+    {
+     "name": "生气",
+     "value": "angry"
+    },
+    {
+     "name": "激情",
+     "value": "passion"
+    },
+    {
+     "name": "甜美",
+     "value": "sweet"
+    },
+    {
+     "name": "淳朴",
+     "value": "original"
+    },
+    {
+     "name": "严谨",
+     "value": "yanjin"
+    },
+    {
+     "name": "客服",
+     "value": "customerservice"
+    },
+    {
+     "name": "欢快",
+     "value": "cheerful"
+    },
+    {
+     "name": "大气",
+     "value": "daqi"
+    },
+    {
+     "name": "导游",
+     "value": "daoyou"
+    },
+    {
+     "name": "读书",
+     "value": "dushu"
+    },
+    {
+     "name": "恐怖",
+     "value": "kongbu"
+    },
+    {
+     "name": "搞笑",
+     "value": "gaoxiao"
+    },
+    {
+     "name": "温情",
+     "value": "warm"
+    },
+    {
+     "name": "其他",
+     "value": "others"
+    }
+   ],
+   "年龄:age": [
+    {
+     "name": "儿童",
+     "value": "-1,8"
+    },
+    {
+     "name": "少年、少女",
+     "value": "8,14"
+    },
+    {
+     "name": "青年",
+     "value": "15,25"
+    },
+    {
+     "name": "壮年",
+     "value": "25,34"
+    },
+    {
+     "name": "中年",
+     "value": "35,59"
+    },
+    {
+     "name": "老年",
+     "value": "60,-1"
+    }
+   ],
+   "性别:gender": [
+    {
+     "name": "男声",
+     "value": "MALE"
+    },
+    {
+     "name": "女声",
+     "value": "FEMALE"
+    }
+   ],
+   "类型:voiceType": [
+    {
+     "name": "AI配音",
+     "value": "0"
+    },
+    {
+     "name": "真人配音",
+     "value": "1"
+    },
+    {
+     "name": "至臻",
+     "value": "2"
+    }
+   ],
+   "领域:domainId": [
+    {
+     "name": "影视",
+     "value": 9
+    },
+    {
+     "name": "小说",
+     "value": 5
+    },
+    {
+     "name": "情感",
+     "value": 10
+    },
+    {
+     "name": "rap",
+     "value": 31
+    },
+    {
+     "name": "纪录片",
+     "value": 26
+    },
+    {
+     "name": "广告",
+     "value": 25
+    },
+    {
+     "name": "娱乐",
+     "value": 24
+    },
+    {
+     "name": "宣传片",
+     "value": 27
+    },
+    {
+     "name": "快板",
+     "value": 28
+    },
+    {
+     "name": "朗诵",
+     "value": 29
+    },
+    {
+     "name": "直播",
+     "value": 32
+    },
+    {
+     "name": "书单",
+     "value": 30
+    },
+    {
+     "name": "助理",
+     "value": 33
+    },
+    {
+     "name": "游戏",
+     "value": 14
+    },
+    {
+     "name": "动漫",
+     "value": 15
+    },
+    {
+     "name": "美食",
+     "value": 16
+    },
+    {
+     "name": "方言",
+     "value": 8
+    },
+    {
+     "name": "体育",
+     "value": 22
+    },
+    {
+     "name": "百科",
+     "value": 17
+    },
+    {
+     "name": "童声",
+     "value": 18
+    },
+    {
+     "name": "评书",
+     "value": 23
+    },
+    {
+     "name": "资讯",
+     "value": 2
+    },
+    {
+     "name": "外语",
+     "value": 12
+    },
+    {
+     "name": "名人",
+     "value": 4
+    },
+    {
+     "name": "角色",
+     "value": 11
+    },
+    {
+     "name": "其他",
+     "value": 13
+    },
+    {
+     "name": "闲聊",
+     "value": 34
+    }
+   ],
+   "语言:specificLanguage": [
+    {
+     "name": "普通话",
+     "value": "普通话"
+    },
+    {
+     "name": "台湾腔",
+     "value": "台湾腔"
+    },
+    {
+     "name": "粤语",
+     "value": "粤语"
+    },
+    {
+     "name": "四川话",
+     "value": "四川话"
+    },
+    {
+     "name": "湖南话",
+     "value": "湖南话"
+    },
+    {
+     "name": "东北话",
+     "value": "东北话"
+    },
+    {
+     "name": "英文",
+     "value": "英文"
+    },
+    {
+     "name": "北京话",
+     "value": "北京话"
+    },
+    {
+     "name": "天津话",
+     "value": "天津话"
+    },
+    {
+     "name": "说唱腔",
+     "value": "说唱腔"
+    },
+    {
+     "name": "河南话",
+     "value": "河南话"
+    },
+    {
+     "name": "日语",
+     "value": "日语"
+    },
+    {
+     "name": "港台腔",
+     "value": "港台腔"
+    },
+    {
+     "name": "浙普",
+     "value": "浙普"
+    },
+    {
+     "name": "湖北话",
+     "value": "湖北话"
+    },
+    {
+     "name": "泰语",
+     "value": "泰语"
+    },
+    {
+     "name": "南非",
+     "value": "南非"
+    },
+    {
+     "name": "法语",
+     "value": "法语"
+    },
+    {
+     "name": "土耳其语",
+     "value": "土耳其语"
+    },
+    {
+     "name": "马来西亚",
+     "value": "马来西亚"
+    },
+    {
+     "name": "越南语",
+     "value": "越南语"
+    },
+    {
+     "name": "山东话",
+     "value": "山东话"
+    },
+    {
+     "name": "德语",
+     "value": "德语"
+    },
+    {
+     "name": "俄语",
+     "value": "俄语"
+    },
+    {
+     "name": "韩语",
+     "value": "韩语"
+    },
+    {
+     "name": "西班牙语",
+     "value": "西班牙语"
+    },
+    {
+     "name": "印尼语",
+     "value": "印尼语"
+    },
+    {
+     "name": "意大利语",
+     "value": "意大利语"
+    },
+    {
+     "name": "广西话",
+     "value": "广西话"
+    },
+    {
+     "name": "陕西话",
+     "value": "陕西话"
+    },
+    {
+     "name": "吴语",
+     "value": "吴语"
+    },
+    {
+     "name": "葡萄牙语",
+     "value": "葡萄牙语"
+    },
+    {
+     "name": "菲律宾语",
+     "value": "菲律宾语"
+    },
+    {
+     "name": "荷兰语",
+     "value": "荷兰语"
+    },
+    {
+     "name": "阿拉伯语",
+     "value": "阿拉伯语"
+    },
+    {
+     "name": "湖北语",
+     "value": "湖北语"
+    }
+   ]
+  },
+  "code": 200,
+  "message": "OK"
+ }
+}

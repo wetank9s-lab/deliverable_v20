@@ -1,0 +1,21 @@
+{
+  "name": "moyin-article-h5-rebuild",
+  "private": true,
+  "version": "14.0.0",
+  "type": "module",
+  "description": "魔音工坊高阶版 H5 编辑器 —— 基于 416 版本真实运行时证据重建（V14 C 线）",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5180",
+    "build": "vite build",
+    "postbuild": "python ../tools/prune_h5_dist.py",
+    "preview": "vite preview --host 127.0.0.1 --port 5181",
+    "regen": "python ../tools/build_h5.py"
+  },
+  "dependencies": {
+    "vue": "^3.4.38"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.1.4",
+    "vite": "^5.4.8"
+  }
+}

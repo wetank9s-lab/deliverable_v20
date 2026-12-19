@@ -1,0 +1,8 @@
+{
+ "key": "GET /tts-web-api/v1/wallet/getQrCode",
+ "fixture": {
+  "data": "https://secretary.ticstore.com/moyin/tts/miniprogram/qr-code?scene=8184_3778150&page=/mine-package/pages/moyin-code/moyin-code&width=400&userId=3778150&channelType=toC",
+  "code": 200,
+  "message": "OK"
+ }
+}

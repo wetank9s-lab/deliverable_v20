@@ -1,0 +1,22 @@
+{
+ "key": "GET /tts-web-api/v1/history",
+ "fixture": {
+  "data": {
+   "wwid": "anon_wwid_0000000000000000000000000000d",
+   "speaker": "[{\"speakerId\":22409,\"speed\":\"1\",\"pitch\":\"0\",\"quality\":\"false\"},{\"speakerId\":22418,\"speed\":\"1\",\"pitch\":\"0\",\"quality\":\"false\"},{\"speakerId\":22322,\"speed\":\"1\",\"pitch\":\"0\",\"quality\":\"false\"},{\"speakerId\":22458,\"speed\":\"1\",\"pitch\":\"0\",\"quality\":\"false\"},{\"speakerId\":22324,\"speed\":\"1\",\"pitch\":\"0\",\"quality\":\"false\"},{\"speakerId\":22137,\"speed\":\"1\",\"pitch\":\"0\",\"quality\":\"false\"},{\"speakerId\":4345,\"speed\":\"1\",\"pitch\":\"0\",\"quality\":\"false\"},{\"speakerId\":3052,\"speed\":\"1\",\"pitch\":\"0\",\"quality\":\"true\"},{\"speakerId\":22116,\"speed\":\"1\",\"pitch\":\"0\",\"quality\":\"true\"},{\"speakerId\":21843,\"speed\":\"1\",\"pitch\":\"0\",\"quality\":\"false\"}]",
+   "bgm": "[{\"bgmId\":39,\"volume\":\"80\"},{\"bgmId\":30,\"volume\":\"80\"}]",
+   "company": null,
+   "specialMusic": null,
+   "other": null,
+   "album": null,
+   "volume": null,
+   "playerStatus": "NORMAL",
+   "multipleSpeaker": null,
+   "playerLocation": "top: 477px; right: 714px",
+   "editorPosition": null,
+   "editorScale": null
+  },
+  "code": 200,
+  "message": "OK"
+ }
+}

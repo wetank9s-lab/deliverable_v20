@@ -1,0 +1,30 @@
+/*
+ * 重建工程宿主约束（不属于还原内容）：
+ * 1) 采集视口 414×781 DPR1，这里只负责让文档铺满视口，不引入任何视觉参数；
+ * 2) 原页面 html 有内联 font-size: 55.2px（414/750*100），CSS 中无 rem，保留仅为对齐 documentElement。
+ * 3) body 的 background 来自采集 inline style，这里不覆盖。
+ */
+html.app-container-html {
+  font-size: 55.2px;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+#app {
+  height: 100%;
+  width: 100%;
+  position: relative;
+  z-index: 0;
+}
+
+/* 采集态辅助：用于 Playwright 校验时禁用字体差异（?nofont=1 时由脚本注入） */
+.verify-nofont * {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica,
+    'Segoe UI', Arial, Roboto, 'PingFang SC', 'Microsoft Yahei', sans-serif !important;
+}

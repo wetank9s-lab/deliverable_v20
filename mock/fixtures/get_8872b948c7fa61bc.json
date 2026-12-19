@@ -1,0 +1,19 @@
+{
+ "key": "GET /moyin-account/v1/user/personalSetting/get",
+ "fixture": {
+  "data": [
+   {
+    "modelId": 1,
+    "featureId": 15,
+    "setting": null
+   },
+   {
+    "modelId": 1,
+    "featureId": 24,
+    "setting": null
+   }
+  ],
+  "code": 200,
+  "message": "OK"
+ }
+}

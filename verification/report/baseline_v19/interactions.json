@@ -1,0 +1,120 @@
+{
+  "probedAt": "2026-12-18T11:42:51.296Z",
+  "cases": {
+    "textInput": [
+      {
+        "input": "",
+        "len": 0,
+        "text": "",
+        "count": 0,
+        "ok": true
+      },
+      {
+        "input": "hello world",
+        "len": 11,
+        "text": "hello world",
+        "count": 11,
+        "ok": true
+      },
+      {
+        "input": "今天天气不错ABC123",
+        "len": 12,
+        "text": "今天天气不错ABC123",
+        "count": 12,
+        "ok": true
+      },
+      {
+        "input": "😀台词测试",
+        "len": 6,
+        "text": "😀台词测试",
+        "count": 6,
+        "ok": true
+      },
+      {
+        "input": "xxxxxxxxxxxxxxxxxxxx",
+        "len": 100,
+        "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "count": 100,
+        "ok": true
+      }
+    ],
+    "clear": {
+      "text": "",
+      "count": 0,
+      "ok": true
+    },
+    "stateSwitch": [
+      {
+        "want": "default",
+        "ok": true,
+        "state": "default",
+        "text": "",
+        "count": 0
+      },
+      {
+        "want": "keyboard-collapsed",
+        "ok": true,
+        "state": "keyboard-collapsed",
+        "text": "今天天气不错，我们一起去公园散步吧。",
+        "count": 18
+      },
+      {
+        "want": "multi-pronunciation",
+        "ok": true,
+        "state": "multi-pronunciation",
+        "text": "今天天气不错，我们一起去公园散步吧。",
+        "count": 18
+      },
+      {
+        "want": "pause-panel",
+        "ok": true,
+        "state": "pause-panel",
+        "text": "今天天气不错，我们一起去公园散步吧。",
+        "count": 18
+      },
+      {
+        "want": "text-input",
+        "ok": true,
+        "state": "text-input",
+        "text": "今天天气不错，我们一起去公园散步吧。",
+        "count": 18
+      },
+      {
+        "want": "voice-settings",
+        "ok": true,
+        "state": "voice-settings",
+        "text": "今天天气不错，我们一起去公园散步吧。",
+        "count": 18
+      }
+    ],
+    "search": [
+      {
+        "query": "魔云熙",
+        "q": "魔云熙",
+        "hits": 1,
+        "ok": true
+      },
+      {
+        "query": "不存在的发音人XYZ",
+        "q": "不存在的发音人XYZ",
+        "hits": 0,
+        "ok": true
+      },
+      {
+        "query": "",
+        "q": "",
+        "hits": 19,
+        "ok": true
+      }
+    ],
+    "tabNav": {
+      "to": "pkg-tool/tool/tool",
+      "ok": true
+    }
+  },
+  "summary": {
+    "total": 16,
+    "passed": 16,
+    "verdict": "PASS"
+  }
+}

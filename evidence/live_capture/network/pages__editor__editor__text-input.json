@@ -1,0 +1,23 @@
+{
+  "state": "pages/editor/editor#text-input",
+  "capturedAt": "2026-12-13T13:18:27.184Z",
+  "entries": [
+    {
+      "method": "GET",
+      "url": "https://tc-nj-backend-ms-pub-cdn.mobvoi.com/moyin-mp-cdn/cdnData/images/editor/dele_icon.png",
+      "status": 200,
+      "type": "Image",
+      "mimeType": "image/png",
+      "bodyAvailable": true,
+      "bodyBytes": 1320
+    }
+  ],
+  "summary": {
+    "entries": 1,
+    "sanitized": true,
+    "bodyRecorded": 0,
+    "mimeTypes": {
+      "image/png": 1
+    }
+  }
+}
